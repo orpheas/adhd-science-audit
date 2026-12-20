@@ -1,0 +1,7 @@
+Records, abstracts, papers with matches, intervals, flags
+1141 1124 201 588 9
+Flagged PMIDs 27073011 30986731 35191798 36977764 37576338 39389122 40084538 40661882 41283992
+Exercise SMD from Figure 3 weights -0.4578
+Polygenic score variance percentages 3.6 4.0
+CBT waiting list approximate two-sided p 0.0068
+CBT active control approximate two-sided p 0.0031
