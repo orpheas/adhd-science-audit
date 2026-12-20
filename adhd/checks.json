@@ -1,0 +1,4688 @@
+[
+  {
+    "pmcid": "PMC12534422",
+    "title": "Cortical gyrification predicts initial treatment response in adults with ADHD.",
+    "doi": "10.1038/s41398-025-03681-0",
+    "pmid": "41107253",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12534422.1/PMC12534422.1.xml",
+    "sha256": "33b0a125d0e22d57ff166b8af2725b0d0e0322c23c8c2905c6badc9e4d734ed5",
+    "checks": [
+      {
+        "location": "body paragraph 17",
+        "test_type": "F",
+        "raw": "F (8, 110) = 1.458, p = 0.181",
+        "params": {
+          "df1": 8.0,
+          "df2": 110.0,
+          "stat": 1.458
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.181,
+        "computed_p_two_tailed": 0.180892,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000108
+      },
+      {
+        "location": "body paragraph 18",
+        "test_type": "F",
+        "raw": "F (8, 110) = 2.476, p = 0.017",
+        "params": {
+          "df1": 8.0,
+          "df2": 110.0,
+          "stat": 2.476
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.017,
+        "computed_p_two_tailed": 0.016552,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000448
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12642372",
+    "title": "Effects of kefir on symptoms, sleep, and gut microbiota in children with ADHD: a randomised controlled trial.",
+    "doi": "10.1186/s12888-025-07568-8",
+    "pmid": "41286799",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12642372.1/PMC12642372.1.xml",
+    "sha256": "fef14be66fc1d528ec22341ac5c1efb8829ac8e7f36efec0628815949aaa12bf",
+    "checks": [
+      {
+        "location": "body paragraph 37",
+        "test_type": "t",
+        "raw": "t (32) = 2.11, p = 0.04",
+        "params": {
+          "df": 32.0,
+          "stat": 2.11
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.04,
+        "computed_p_two_tailed": 0.042769,
+        "computed_p_one_tailed": 0.021384,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002769
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "t",
+        "raw": "t (48) = 2.42, p = 0.02",
+        "params": {
+          "df": 48.0,
+          "stat": 2.42
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.019356,
+        "computed_p_one_tailed": 0.009678,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000644
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12379403",
+    "title": "Parent training tailored for parents with ADHD: a randomized controlled trial.",
+    "doi": "10.1186/s12888-025-07166-8",
+    "pmid": "40859158",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12379403.1/PMC12379403.1.xml",
+    "sha256": "27d3e11e75c06b3aa821e21002dc40cfef75bef1f05edbffa73caaad037a23d3",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC13230654",
+    "title": "Does Delivery Mode Matter? A Randomised Controlled Trial of the Sleeping Sound Intervention: Predicting Sleep Outcomes in Children With ADHD.",
+    "doi": "10.1177/10870547251393071",
+    "pmid": "41292355",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13230654.1/PMC13230654.1.xml",
+    "sha256": "a3dd5454766cf85b060423134b9263f8db4121ff33c3bea1b6e4df641ee4d663",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12956935",
+    "title": "Duration effects of micronutrients in children with ADHD: Randomised controlled trial vs. Open-Label extension.",
+    "doi": "10.1007/s00787-025-02841-3",
+    "pmid": "40900172",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12956935.1/PMC12956935.1.xml",
+    "sha256": "01adb237a7d804f61983f8777ede4a323fe358fb0dde0d6e3ff5fcba50c9a265",
+    "checks": [
+      {
+        "location": "body paragraph 28",
+        "test_type": "t",
+        "raw": "t(76)= −2.29, p =.03",
+        "params": {
+          "df": 76.0,
+          "stat": -2.29
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.024797,
+        "computed_p_one_tailed": 0.012398,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.005203
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(36) = 4.20, p <.001",
+        "params": {
+          "df": 36.0,
+          "stat": 4.2
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000167,
+        "computed_p_one_tailed": 8.4e-05,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000833
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(40) = 2.87, p =.007",
+        "params": {
+          "df": 40.0,
+          "stat": 2.87
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.007,
+        "computed_p_two_tailed": 0.006529,
+        "computed_p_one_tailed": 0.003264,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000471
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1, 77) = 3.29, p =.074",
+        "params": {
+          "df1": 1.0,
+          "df2": 77.0,
+          "stat": 3.29
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.074,
+        "computed_p_two_tailed": 0.073599,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000401
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "chi2",
+        "raw": "χ2 (1, N = 78) = 0.02, p =.89",
+        "params": {
+          "df": 1.0,
+          "stat": 0.02
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.89,
+        "computed_p_two_tailed": 0.887537,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002463
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(1.85, 140.77) = 78.98, p <.001",
+        "params": {
+          "df1": 1.85,
+          "df2": 140.77,
+          "stat": 78.98
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(1.85, 140.77) = 1.00, p =.37",
+        "params": {
+          "df1": 1.85,
+          "df2": 140.77,
+          "stat": 1.0
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.37,
+        "computed_p_two_tailed": 0.365305,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004695
+      },
+      {
+        "location": "body paragraph 35",
+        "test_type": "F",
+        "raw": "F(2, 152) = 62.92, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 152.0,
+          "stat": 62.92
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 35",
+        "test_type": "F",
+        "raw": "F(2, 152) = 80.18, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 152.0,
+          "stat": 80.18
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 35",
+        "test_type": "F",
+        "raw": "F(2, 152) = 86.04, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 152.0,
+          "stat": 86.04
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 36",
+        "test_type": "chi2",
+        "raw": "χ2 (1, n = 78) = 2.52, p =.11",
+        "params": {
+          "df": 1.0,
+          "stat": 2.52
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.11,
+        "computed_p_two_tailed": 0.112411,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002411
+      },
+      {
+        "location": "body paragraph 36",
+        "test_type": "chi2",
+        "raw": "χ2 (1, n = 78) = 0.34, p =.56",
+        "params": {
+          "df": 1.0,
+          "stat": 0.34
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.56,
+        "computed_p_two_tailed": 0.559829,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000171
+      },
+      {
+        "location": "body paragraph 36",
+        "test_type": "chi2",
+        "raw": "χ2 (1, n = 78) = 1.77, p =.18",
+        "params": {
+          "df": 1.0,
+          "stat": 1.77
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.18,
+        "computed_p_two_tailed": 0.183382,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003382
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 152) = 55.49, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 152.0,
+          "stat": 55.49
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 152) = 61.21, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 152.0,
+          "stat": 61.21
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 152) = 72.15, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 152.0,
+          "stat": 72.15
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "chi2",
+        "raw": "χ2 (1, N = 78) = 0.68, p =.41",
+        "params": {
+          "df": 1.0,
+          "stat": 0.68
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.41,
+        "computed_p_two_tailed": 0.409587,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000413
+      },
+      {
+        "location": "body paragraph 42",
+        "test_type": "F",
+        "raw": "F(1.65, 125.01) = 78.32, p <.001",
+        "params": {
+          "df1": 1.65,
+          "df2": 125.01,
+          "stat": 78.32
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 42",
+        "test_type": "F",
+        "raw": "F(1.65, 125.01) = 1.81, p =.17",
+        "params": {
+          "df1": 1.65,
+          "df2": 125.01,
+          "stat": 1.81
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.17,
+        "computed_p_two_tailed": 0.174147,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004147
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1.55, 114.73) = 172.37, p <.001",
+        "params": {
+          "df1": 1.55,
+          "df2": 114.73,
+          "stat": 172.37
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1, 74) = 2.69, p =.105",
+        "params": {
+          "df1": 1.0,
+          "df2": 74.0,
+          "stat": 2.69
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.105,
+        "computed_p_two_tailed": 0.105224,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000224
+      }
+    ],
+    "review": 1
+  },
+  {
+    "pmcid": "PMC12811608",
+    "title": "The effects of transcranial random noise stimulation on excitation/inhibition balance in ADHD.",
+    "doi": "10.1016/j.nicl.2025.103923",
+    "pmid": "41496381",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12811608.1/PMC12811608.1.xml",
+    "sha256": "bb06e08615667c2b4cd1359545e3d51f28b5a9cdcf957b08779f6b9cd0c16c06",
+    "checks": [
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(53) = -2.36, p = 0.02",
+        "params": {
+          "df": 53.0,
+          "stat": -2.36
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.021989,
+        "computed_p_one_tailed": 0.010994,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001989
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(54) = 2.86, p = 0.006",
+        "params": {
+          "df": 54.0,
+          "stat": 2.86
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.006,
+        "computed_p_two_tailed": 0.006011,
+        "computed_p_one_tailed": 0.003006,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 1.1e-05
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(54) = 2.051, p = 0.045",
+        "params": {
+          "df": 54.0,
+          "stat": 2.051
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.045,
+        "computed_p_two_tailed": 0.045132,
+        "computed_p_one_tailed": 0.022566,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000132
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(54) = 3.176, p = 0.003",
+        "params": {
+          "df": 54.0,
+          "stat": 3.176
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.003,
+        "computed_p_two_tailed": 0.002468,
+        "computed_p_one_tailed": 0.001234,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000532
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "t",
+        "raw": "t(63) = 2.182, p = 0.033",
+        "params": {
+          "df": 63.0,
+          "stat": 2.182
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.033,
+        "computed_p_two_tailed": 0.032847,
+        "computed_p_one_tailed": 0.016423,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000153
+      },
+      {
+        "location": "body paragraph 41",
+        "test_type": "t",
+        "raw": "t(51) = 2.34, p = 0.024",
+        "params": {
+          "df": 51.0,
+          "stat": 2.34
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.024,
+        "computed_p_two_tailed": 0.023235,
+        "computed_p_one_tailed": 0.011618,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000765
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(62) = 2.09, p = 0.04",
+        "params": {
+          "df": 62.0,
+          "stat": 2.09
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.04,
+        "computed_p_two_tailed": 0.040726,
+        "computed_p_one_tailed": 0.020363,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000726
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(64) = 3.01, p = 0.003",
+        "params": {
+          "df": 64.0,
+          "stat": 3.01
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.003,
+        "computed_p_two_tailed": 0.003735,
+        "computed_p_one_tailed": 0.001868,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000735
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(60) = 2.66, p = 0.01",
+        "params": {
+          "df": 60.0,
+          "stat": 2.66
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.01,
+        "computed_p_two_tailed": 0.010008,
+        "computed_p_one_tailed": 0.005004,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 8e-06
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(21) = -1.81, p = 0.08",
+        "params": {
+          "df": 21.0,
+          "stat": -1.81
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.08,
+        "computed_p_two_tailed": 0.084631,
+        "computed_p_one_tailed": 0.042316,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004631
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "t",
+        "raw": "t(21) = -2.27, p = 0.034",
+        "params": {
+          "df": 21.0,
+          "stat": -2.27
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.034,
+        "computed_p_two_tailed": 0.033859,
+        "computed_p_one_tailed": 0.016929,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000141
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "t",
+        "raw": "t(41) = 3.37, p = 0.0016",
+        "params": {
+          "df": 41.0,
+          "stat": 3.37
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.0016,
+        "computed_p_two_tailed": 0.001647,
+        "computed_p_one_tailed": 0.000824,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 4.7e-05
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "t",
+        "raw": "t(39) = 2.43, p = 0.019",
+        "params": {
+          "df": 39.0,
+          "stat": 2.43
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.019,
+        "computed_p_two_tailed": 0.019803,
+        "computed_p_one_tailed": 0.009901,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000803
+      },
+      {
+        "location": "body paragraph 47",
+        "test_type": "t",
+        "raw": "t(18) = 2.67, p = 0.015",
+        "params": {
+          "df": 18.0,
+          "stat": 2.67
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.015,
+        "computed_p_two_tailed": 0.015614,
+        "computed_p_one_tailed": 0.007807,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000614
+      },
+      {
+        "location": "body paragraph 47",
+        "test_type": "t",
+        "raw": "t(18) = -2.76, p = 0.013",
+        "params": {
+          "df": 18.0,
+          "stat": -2.76
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.013,
+        "computed_p_two_tailed": 0.012894,
+        "computed_p_one_tailed": 0.006447,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000106
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12522325",
+    "title": "Effects of a psychoeducational group intervention for adults diagnosed with ADHD: a pilot randomized controlled study.",
+    "doi": "10.1186/s12888-025-07452-5",
+    "pmid": "41088068",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12522325.1/PMC12522325.1.xml",
+    "sha256": "7bbee31471dfa376b663408153fb8f351464fb54d2146a99f7ec1d711da0bee4",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12647241",
+    "title": "Misinformation mayhem: the effects of TikTok content on ADHD knowledge, stigma, and treatment-seeking intentions.",
+    "doi": "10.1007/s00787-025-02769-8",
+    "pmid": "40471415",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12647241.1/PMC12647241.1.xml",
+    "sha256": "e20b116e1292f394381c2df188a5d140c681050db20ae42c93f32a61e62050a8",
+    "checks": [
+      {
+        "location": "body paragraph 22",
+        "test_type": "F",
+        "raw": "F(2,487) = 0.63, p =.939",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 0.63
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.939,
+        "computed_p_two_tailed": 0.533025,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.405975
+      },
+      {
+        "location": "body paragraph 24",
+        "test_type": "F",
+        "raw": "F(2,487) = 16.572, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 16.572
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 24",
+        "test_type": "F",
+        "raw": "F(2,487) = 20.383, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 20.383
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 24",
+        "test_type": "F",
+        "raw": "F(2,487) = 56.887, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 56.887
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 25",
+        "test_type": "F",
+        "raw": "F(2,487) = 6.773, p =.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 6.773
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.001255,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000255
+      },
+      {
+        "location": "body paragraph 25",
+        "test_type": "F",
+        "raw": "F(2,487) = 4.041, p =.018",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 4.041
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.018,
+        "computed_p_two_tailed": 0.018173,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000173
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(2,487) = 0.342, p =.710",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 0.342
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.71,
+        "computed_p_two_tailed": 0.710519,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000519
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1,166) = 6.620, p =.011",
+        "params": {
+          "df1": 1.0,
+          "df2": 166.0,
+          "stat": 6.62
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.011,
+        "computed_p_two_tailed": 0.010959,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 4.1e-05
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1,166) = 357.055, p <.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 166.0,
+          "stat": 357.055
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1,154) = 89.819, p <.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 154.0,
+          "stat": 89.819
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1,154) = 206.134, p <.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 154.0,
+          "stat": 206.134
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "F",
+        "raw": "F(1,167) = 17.060, p <.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 167.0,
+          "stat": 17.06
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 5.7e-05,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000943
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "F",
+        "raw": "F(1,167) = 1.533, p =.214",
+        "params": {
+          "df1": 1.0,
+          "df2": 167.0,
+          "stat": 1.533
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.214,
+        "computed_p_two_tailed": 0.2174,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.0034
+      },
+      {
+        "location": "body paragraph 33",
+        "test_type": "F",
+        "raw": "F(2,487) = 14.051, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 14.051
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 1e-06,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000999
+      },
+      {
+        "location": "body paragraph 33",
+        "test_type": "F",
+        "raw": "F(2,487) = 5.889, p =.003",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 5.889
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.003,
+        "computed_p_two_tailed": 0.002971,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 2.9e-05
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(2,487) = 3.926, p =.020",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 3.926
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.02035,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00035
+      },
+      {
+        "location": "body paragraph 35",
+        "test_type": "F",
+        "raw": "F(2,481) = 11.291, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 481.0,
+          "stat": 11.291
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 1.6e-05,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000984
+      },
+      {
+        "location": "body paragraph 36",
+        "test_type": "F",
+        "raw": "F(2,487) = 21.655, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 21.655
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "F",
+        "raw": "F(2,487) = 4.027, p =.018",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 4.027
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.018,
+        "computed_p_two_tailed": 0.018425,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000425
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2,487) = 14.966, p <.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 14.966
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(4,484) = 6.106, p <.001",
+        "params": {
+          "df1": 4.0,
+          "df2": 484.0,
+          "stat": 6.106
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 8.5e-05,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000915
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "F",
+        "raw": "F(2,487) = 0.673, p =.412",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 0.673
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.412,
+        "computed_p_two_tailed": 0.51065,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.09865
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "F",
+        "raw": "F(4,484) = 2.667, p =.022",
+        "params": {
+          "df1": 4.0,
+          "df2": 484.0,
+          "stat": 2.667
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.022,
+        "computed_p_two_tailed": 0.031795,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.009795
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(2,487) = 1.024, p =.312",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 1.024
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.312,
+        "computed_p_two_tailed": 0.359927,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.047927
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(2,487) = 3.098, p =.079",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 3.098
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.079,
+        "computed_p_two_tailed": 0.04603,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": true,
+        "abs_diff": 0.03297
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(2,487) = 5.477,p =.020",
+        "params": {
+          "df1": 2.0,
+          "df2": 487.0,
+          "stat": 5.477
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.004444,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.015556
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(4,484) = 9.567, p <.001",
+        "params": {
+          "df1": 4.0,
+          "df2": 484.0,
+          "stat": 9.567
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(4,484) = 9.399, p <.001",
+        "params": {
+          "df1": 4.0,
+          "df2": 484.0,
+          "stat": 9.399
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(4,484) = 5.935, p <.001",
+        "params": {
+          "df1": 4.0,
+          "df2": 484.0,
+          "stat": 5.935
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000114,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000886
+      }
+    ],
+    "review": 7
+  },
+  {
+    "pmcid": "PMC12722737",
+    "title": "Cognitively engaging running enhances inhibitory control and prefrontal activation in children with ADHD: the moderating role of physical self-efficacy.",
+    "doi": "10.1038/s41598-025-30981-8",
+    "pmid": "41339457",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12722737.1/PMC12722737.1.xml",
+    "sha256": "f6b08b486ba8e90d5325f76c3800c379c6876f616fecdd26748bfd6fcb8293d5",
+    "checks": [
+      {
+        "location": "body paragraph 29",
+        "test_type": "t",
+        "raw": "t(17) = 3.02, p = 0.007",
+        "params": {
+          "df": 17.0,
+          "stat": 3.02
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.007,
+        "computed_p_two_tailed": 0.007718,
+        "computed_p_one_tailed": 0.003859,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000718
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "t",
+        "raw": "t(17) = 2.14, p = 0.046",
+        "params": {
+          "df": 17.0,
+          "stat": 2.14
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.046,
+        "computed_p_two_tailed": 0.047151,
+        "computed_p_one_tailed": 0.023575,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001151
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1,34) = 5.42, p = 0.026",
+        "params": {
+          "df1": 1.0,
+          "df2": 34.0,
+          "stat": 5.42
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.026,
+        "computed_p_two_tailed": 0.025992,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 8e-06
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1,34) = 1.18, p = 0.285",
+        "params": {
+          "df1": 1.0,
+          "df2": 34.0,
+          "stat": 1.18
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.285,
+        "computed_p_two_tailed": 0.284998,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 2e-06
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1,34) = 4.85, p = 0.035",
+        "params": {
+          "df1": 1.0,
+          "df2": 34.0,
+          "stat": 4.85
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.035,
+        "computed_p_two_tailed": 0.034528,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000472
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1,34) = 6.21, p = 0.018",
+        "params": {
+          "df1": 1.0,
+          "df2": 34.0,
+          "stat": 6.21
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.018,
+        "computed_p_two_tailed": 0.01774,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00026
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1,34) = 0.84, p = 0.366",
+        "params": {
+          "df1": 1.0,
+          "df2": 34.0,
+          "stat": 0.84
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.366,
+        "computed_p_two_tailed": 0.365852,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000148
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1,34) = 1.07, p = 0.309",
+        "params": {
+          "df1": 1.0,
+          "df2": 34.0,
+          "stat": 1.07
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.309,
+        "computed_p_two_tailed": 0.308247,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000753
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12271703",
+    "title": "Effects of Inline Skating Exercise on Symptoms, Executive Functions, and Motor Proficiency in Children With ADHD: A Randomized Controlled Trial.",
+    "doi": "10.1155/oti/4254970",
+    "pmid": "40688800",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12271703.1/PMC12271703.1.xml",
+    "sha256": "dddb61e5771ec21426179e2ca1985f9a9bb5bb37dd1c0f69b286a0c6b04dffba",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12443243",
+    "title": "Families with neurodevelopmental diagnoses are not 'Hard to Reach': Findings from a feasibility trial comparing parenting programmes for parents of children with ADHD.",
+    "doi": "10.1371/journal.pone.0323959",
+    "pmid": "40961127",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12443243.1/PMC12443243.1.xml",
+    "sha256": "1f602fd41ae5cb1f6f95fcc35e6cd9920787934f1df59fe4789dc29526f8a043",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12020007",
+    "title": "The effectiveness of a mindfulness-based stress reduction (MBSR) programme for parents of children with attention deficit hyperactivity disorder (ADHD): a pilot randomized controlled trial.",
+    "doi": "10.1186/s40359-025-02747-4",
+    "pmid": "40275428",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12020007.1/PMC12020007.1.xml",
+    "sha256": "e0425a205acfa0000d5ff36948bb29485aafdd2ed395db7eacfbb3605dc1c9b1",
+    "checks": [
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F (2, 68) = 50.87, p < 0.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 50.87
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 49",
+        "test_type": "F",
+        "raw": "F (2, 68) = 8.075, p < 0.05",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 8.075
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.000714,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.049286
+      },
+      {
+        "location": "body paragraph 49",
+        "test_type": "F",
+        "raw": "F (2, 68) = 8.075, p < 0.05",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 8.075
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.000714,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.049286
+      },
+      {
+        "location": "body paragraph 50",
+        "test_type": "F",
+        "raw": "F (2, 68) = 51.26, p < 0.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 51.26
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 52",
+        "test_type": "F",
+        "raw": "F (2, 68) = 19.59, p < 0.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 19.59
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 52",
+        "test_type": "F",
+        "raw": "F (2, 68) = 3.92, p < 0.05",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 3.92
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.024477,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.025523
+      },
+      {
+        "location": "body paragraph 52",
+        "test_type": "F",
+        "raw": "F (2, 68) = 14.24, p < 0.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 68.0,
+          "stat": 14.24
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 7e-06,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000993
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11538393",
+    "title": "Exploring the impact of probiotics on adult ADHD management through a double-blind RCT.",
+    "doi": "10.1038/s41598-024-73874-y",
+    "pmid": "39500949",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11538393.1/PMC11538393.1.xml",
+    "sha256": "c1a191e5d6e850b2e3b22a86dca87fcf030c6234d306b2c1394e13d968b80cbe",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11923771",
+    "title": "Safety and Efficacy of Repeated Low-Dose LSD for ADHD Treatment in Adults: A Randomized Clinical Trial.",
+    "doi": "10.1001/jamapsychiatry.2025.0044",
+    "pmid": "40105807",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11923771.1/PMC11923771.1.xml",
+    "sha256": "6a17d9cb56cd7706cdc7bdc4f26ff547e3d4589f331b0b48123aca10e6a90403",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11909048",
+    "title": "Placebo-related improvement with methylphenidate treatment in children with ADHD.",
+    "doi": "10.1007/s00787-024-02550-3",
+    "pmid": "39126498",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11909048.1/PMC11909048.1.xml",
+    "sha256": "34cc0159785e68919466bad318fc5e8f6460c528f1f2480e51fa58a04e6d056d",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12042731",
+    "title": "Can a Universal Mindfulness Intervention in Schools Reduce ADHD Symptoms among Adolescents? A Cluster Randomized Controlled Trial.",
+    "doi": "10.1111/sjop.13090",
+    "pmid": "39676250",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12042731.1/PMC12042731.1.xml",
+    "sha256": "e2e7a648a883177a3239ed071143f90b032d05ae123765335092d1afddf72143",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12338068",
+    "title": "Implications of cooccurring ADHD for the cognitive behavioural treatment of anxiety in autistic children.",
+    "doi": "10.1111/jcpp.70010",
+    "pmid": "40631408",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12338068.1/PMC12338068.1.xml",
+    "sha256": "9df2be0593768533c77ff2ab36f19fcbf69af205cec71af5ef312af8d610f5a8",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11491852",
+    "title": "Effects of fMRI neurofeedback of right inferior frontal cortex on inhibitory brain activation in children with ADHD.",
+    "doi": "10.1098/rstb.2023.0097",
+    "pmid": "39428885",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11491852.1/PMC11491852.1.xml",
+    "sha256": "71885d7063001733ef26b6580590fd4864a769b427f7c5e0b46338f5693a0ed3",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12219606",
+    "title": "The promoting effects of digital targeted cognitive training in medication treatment for children with ADHD: a randomized controlled trial.",
+    "doi": "10.1186/s12916-025-04192-x",
+    "pmid": "40598377",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR909482",
+          "type": "Preprint in",
+          "note": "CrossRef Pre-print loader",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12219606.1/PMC12219606.1.xml",
+    "sha256": "3379c59195d495d4a0a9870982bbc9f0385d4d7fb5f04cb6a349cc25bcda613a",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12685981",
+    "title": "Theta/Beta Ratio Neurofeedback Effects on Resting and Task-Related Theta Activity in Children with ADHD.",
+    "doi": "10.1007/s10484-024-09675-w",
+    "pmid": "39674997",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12685981.1/PMC12685981.1.xml",
+    "sha256": "a7c9f6b7dbecc33a5246097bfe018b8a50f6cdd4ce21c01fa274611cdb37ab1d",
+    "checks": [
+      {
+        "location": "body paragraph 53",
+        "test_type": "F",
+        "raw": "F(1,26) = 5.336, p < 0.05",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 5.336
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.029087,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.020913
+      },
+      {
+        "location": "body paragraph 53",
+        "test_type": "F",
+        "raw": "F(1,26) = 3.330, p = 0.08",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 3.33
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.08,
+        "computed_p_two_tailed": 0.079538,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000462
+      },
+      {
+        "location": "body paragraph 53",
+        "test_type": "F",
+        "raw": "F(1,26) = 3.590, p = 0.069",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 3.59
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.069,
+        "computed_p_two_tailed": 0.069301,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000301
+      },
+      {
+        "location": "body paragraph 54",
+        "test_type": "F",
+        "raw": "F(1,26) = 6.097, p < 0.05",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 6.097
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.020429,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.029571
+      },
+      {
+        "location": "body paragraph 54",
+        "test_type": "F",
+        "raw": "F(1,26) = 3.859, p = 0.06",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 3.859
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.06,
+        "computed_p_two_tailed": 0.060253,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000253
+      },
+      {
+        "location": "body paragraph 56",
+        "test_type": "F",
+        "raw": "F(1,26) = 3.781, p = 0.063",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 3.781
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.063,
+        "computed_p_two_tailed": 0.062731,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000269
+      },
+      {
+        "location": "body paragraph 58",
+        "test_type": "F",
+        "raw": "F(1,47) = 4.357, p < 0.05",
+        "params": {
+          "df1": 1.0,
+          "df2": 47.0,
+          "stat": 4.357
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.042305,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.007695
+      },
+      {
+        "location": "body paragraph 59",
+        "test_type": "F",
+        "raw": "F(1,47) = 4.48, p < 0.05",
+        "params": {
+          "df1": 1.0,
+          "df2": 47.0,
+          "stat": 4.48
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.05,
+        "computed_p_two_tailed": 0.039617,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.010383
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC13102043",
+    "title": "Psychostimulant treatment uniquely reduces left uncinate fasciculus microstructural integrity in ADHD youth with a familial risk for bipolar I disorder: a 12-week DTI study.",
+    "doi": "10.1111/jcpp.70053",
+    "pmid": "40960004",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13102043.1/PMC13102043.1.xml",
+    "sha256": "5a2de2e131c14475ef4be78a54178c27c023484d4d55ce47063ab417d3cd6715",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12057330",
+    "title": "Parent stress and social support in a randomized controlled trial of individual versus group parent training for children with HKD/ADHD.",
+    "doi": "10.1111/bjc.12483",
+    "pmid": "38853140",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12057330.1/PMC12057330.1.xml",
+    "sha256": "8e77b95132eb51fde0a16dd44addbb5f5b58aa0bf609b76ac25bfa83712c6b89",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11602582",
+    "title": "Working memory related functional connectivity in adult ADHD and its amenability to training: A randomized controlled trial.",
+    "doi": "10.1016/j.nicl.2024.103696",
+    "pmid": "39536524",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR847180",
+          "type": "Preprint in",
+          "note": "Link created based on a title-first author match",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11602582.1/PMC11602582.1.xml",
+    "sha256": "2f4afc99b79bb9d5ff72c65a8e893dcd8f5c3f474efab26cebc4b3aad87257e8",
+    "checks": [
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(1, 35) = 8.14, p = 0.007",
+        "params": {
+          "df1": 1.0,
+          "df2": 35.0,
+          "stat": 8.14
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.007,
+        "computed_p_two_tailed": 0.007223,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000223
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(1, 35) = 5.17, p = 0.029",
+        "params": {
+          "df1": 1.0,
+          "df2": 35.0,
+          "stat": 5.17
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.029,
+        "computed_p_two_tailed": 0.029223,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000223
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(1, 36) = 8.60, p = 0.006",
+        "params": {
+          "df1": 1.0,
+          "df2": 36.0,
+          "stat": 8.6
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.006,
+        "computed_p_two_tailed": 0.005813,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000187
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(1, 36) = 4.27, p = 0.046",
+        "params": {
+          "df1": 1.0,
+          "df2": 36.0,
+          "stat": 4.27
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.046,
+        "computed_p_two_tailed": 0.046043,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 4.3e-05
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11626811",
+    "title": "Prediction of methylphenidate treatment response for ADHD using conventional and radiomics T1 and DTI features: Secondary analysis of a randomized clinical trial.",
+    "doi": "10.1016/j.nicl.2024.103707",
+    "pmid": "39591718",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11626811.1/PMC11626811.1.xml",
+    "sha256": "ab4341508a4ba29d657fd1db2b851b9869cd2c6a030ba51e624d910a07be6336",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11317482",
+    "title": "Real-time cognitive performance metrics derived from a digital therapeutic for inattention predict ADHD-related clinical outcomes: Replication across three independent trials of AKL-T01.",
+    "doi": "10.1038/s41398-024-03045-0",
+    "pmid": "39128918",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11317482.1/PMC11317482.1.xml",
+    "sha256": "bca8ed90ea7b2dc25bb42f2048ebba760fa51356f4ba570971f678d51baefbd6",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC11850499",
+    "title": "Randomized, Double-Blind, Placebo-Controlled Trial on the Efficacy, Safety and Tolerability of Modified-Release Methylphenidate (MPH-MR) in Chinese Children and Adolescents with Attention-Deficit/Hyperactivity Disorder (ADHD).",
+    "doi": "10.1007/s40263-024-01136-6",
+    "pmid": "39671144",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11850499.1/PMC11850499.1.xml",
+    "sha256": "3638bd6222d462fb0fecf4807ecf820507d050261a673a9ace26b23647b79734",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10506949",
+    "title": "Single-dose effects of methylphenidate and atomoxetine on functional connectivity during an n-back task in boys with ADHD.",
+    "doi": "10.1007/s00213-023-06422-7",
+    "pmid": "37500785",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10506949.1/PMC10506949.1.xml",
+    "sha256": "94d7ed6d5673e631c12be84c8ba460d508f688e45de85484d394af7db2e8c738",
+    "checks": [
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(3, 73) = 1.14, p = 0.338",
+        "params": {
+          "df1": 3.0,
+          "df2": 73.0,
+          "stat": 1.14
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.338,
+        "computed_p_two_tailed": 0.3387,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.0007
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 36) = 0.15, p = 0.858",
+        "params": {
+          "df1": 2.0,
+          "df2": 36.0,
+          "stat": 0.15
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.858,
+        "computed_p_two_tailed": 0.861243,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003243
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 36) = 0.41, p = 0.667",
+        "params": {
+          "df1": 2.0,
+          "df2": 36.0,
+          "stat": 0.41
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.667,
+        "computed_p_two_tailed": 0.66671,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00029
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 36) = 0.553, p = 0.58",
+        "params": {
+          "df1": 2.0,
+          "df2": 36.0,
+          "stat": 0.553
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.58,
+        "computed_p_two_tailed": 0.58003,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 3e-05
+      }
+    ],
+    "review": 1
+  },
+  {
+    "pmcid": "PMC11057090",
+    "title": "Secondary analyses of sex differences in attention improvements across three clinical trials of a digital therapeutic in children, adolescents, and adults with ADHD.",
+    "doi": "10.1186/s12889-024-18597-5",
+    "pmid": "38685016",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11057090.1/PMC11057090.1.xml",
+    "sha256": "2db94f495c01f0efc359b45867d22792605f6d2686e80d3c9aea2acb5387bcd8",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10869379",
+    "title": "Methylphenidate dose-response in children with ADHD: evidence from a double-blind, randomized placebo-controlled titration trial.",
+    "doi": "10.1007/s00787-023-02176-x",
+    "pmid": "36862163",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR517713",
+          "type": "Preprint in",
+          "note": "CrossRef Pre-print loader",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10869379.1/PMC10869379.1.xml",
+    "sha256": "0081b868b23bc733bc320c72cc387c30cb1c7a93e0e69c09050b20f3a2004e02",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10004766",
+    "title": "Effects of a Synbiotic on Plasma Immune Activity Markers and Short-Chain Fatty Acids in Children and Adults with ADHD-A Randomized Controlled Trial.",
+    "doi": "10.3390/nu15051293",
+    "pmid": "36904292",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10004766.1/PMC10004766.1.xml",
+    "sha256": "dbe8b6485e392ebd2a3003eb38f1e6b6f15cb1a6abef0409e6c181805911e754",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10506873",
+    "title": "Behavior Management Training for Parents of Children with Preschool ADHD Based on Parent-Child Interactions: A Multicenter Randomized Controlled, Follow-Up Study.",
+    "doi": "10.1155/2023/3735634",
+    "pmid": "37727252",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10506873.1/PMC10506873.1.xml",
+    "sha256": "06dd3fef3bc759dae0dd1c1052f9d6db2f565e4bcc18e8898b57e2db87dbb5d0",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC12129950",
+    "title": "A Matching-Adjusted Indirect Comparison (MAIC) of Centanafadine versus Methylphenidate Hydrochloride in Adults with Attention-Deficit/Hyperactivity Disorder (ADHD): Short-Term Safety and Efficacy Outcomes: Comparaison indirecte ajustée par appariement (MAIC) entre centanafadine et le chlorhydrate de méthylphénidate chez les adultes atteints d'un trouble déficitaire de l'attention avec ou sans hyperactivité (TDAH) : Résultats en matière d'innocuité et d'efficacité à court terme.",
+    "doi": "10.1177/07067437251342279",
+    "pmid": "40452389",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12129950.1/PMC12129950.1.xml",
+    "sha256": "9a4e1e4854150f1052c1eeacbd72577b2b95573597749fda99801b1b0b8e5261",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9987133",
+    "title": "Effects of music therapy as an alternative treatment on depression in children and adolescents with ADHD by activating serotonin and improving stress coping ability.",
+    "doi": "10.1186/s12906-022-03832-6",
+    "pmid": "36879223",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR503373",
+          "type": "Preprint in",
+          "note": "Link created based on a title-first author match",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9987133.1/PMC9987133.1.xml",
+    "sha256": "d0d78e36aceb2703d593a6a49cd67540f9597713c50faecf2869c6081564d2c3",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10636405",
+    "title": "Quiet eye training-based intervention can ameliorate inhibitory control but not visuospatial working memory in children with ADHD.",
+    "doi": "10.1002/brb3.3251",
+    "pmid": "37715345",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10636405.1/PMC10636405.1.xml",
+    "sha256": "c0279cba1dcbaaf2c75ecde4b79b009a0a3051170c5912277b9953f834a5aabc",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10377453",
+    "title": "Evaluation of the effectiveness of the FOCUS ADHD App in monitoring adults with attention-deficit/hyperactivity disorder.",
+    "doi": "10.1192/j.eurpsy.2023.2422",
+    "pmid": "37341028",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10377453.1/PMC10377453.1.xml",
+    "sha256": "79ab9c6b85a3952786de60d0eae74d04ba50896b00bbd43c81b84ad5a3ec983b",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9332265",
+    "title": "Physical Complaints Decrease after Following a Few-Foods Diet in Children with ADHD.",
+    "doi": "10.3390/nu14153036",
+    "pmid": "35893890",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9332265.1/PMC9332265.1.xml",
+    "sha256": "b0d055d32134890fcd201b5f87fb6edc74c2b22e7105d044e05878973b81c7d7",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9388606",
+    "title": "Emotion control training enhances reappraisal success among individuals with reported ADHD symptoms.",
+    "doi": "10.1038/s41598-022-18441-z",
+    "pmid": "35982138",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR474783",
+          "type": "Preprint in",
+          "note": "Link created based on a title-first author match",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9388606.1/PMC9388606.1.xml",
+    "sha256": "3decc650492f58d2e1e72f2b0ffb175ea0708d4d6c237eb4ee23133802abe57f",
+    "checks": [
+      {
+        "location": "body paragraph 25",
+        "test_type": "F",
+        "raw": "F(1, 159) = 1347, p < 0.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 159.0,
+          "stat": 1347.0
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 25",
+        "test_type": "F",
+        "raw": "F(1, 159) = 0.71, p = 0.40",
+        "params": {
+          "df1": 1.0,
+          "df2": 159.0,
+          "stat": 0.71
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.4,
+        "computed_p_two_tailed": 0.40071,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00071
+      },
+      {
+        "location": "body paragraph 25",
+        "test_type": "F",
+        "raw": "F(1, 159) = 1.37, p = 0.24",
+        "params": {
+          "df1": 1.0,
+          "df2": 159.0,
+          "stat": 1.37
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.24,
+        "computed_p_two_tailed": 0.243563,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003563
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(1, 159) = 5.27, p = 0.02",
+        "params": {
+          "df1": 1.0,
+          "df2": 159.0,
+          "stat": 5.27
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.023003,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003003
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(1, 159) = 5.03, p = 0.03",
+        "params": {
+          "df1": 1.0,
+          "df2": 159.0,
+          "stat": 5.03
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.026294,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003706
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(1, 81) = 1.88, p = 0.17",
+        "params": {
+          "df1": 1.0,
+          "df2": 81.0,
+          "stat": 1.88
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.17,
+        "computed_p_two_tailed": 0.174121,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004121
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(1, 81) = 6.42, p = 0.02",
+        "params": {
+          "df1": 1.0,
+          "df2": 81.0,
+          "stat": 6.42
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.013212,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.006788
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(1, 80) = 3.28, p = 0.07",
+        "params": {
+          "df1": 1.0,
+          "df2": 80.0,
+          "stat": 3.28
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.07,
+        "computed_p_two_tailed": 0.073883,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003883
+      },
+      {
+        "location": "body paragraph 27",
+        "test_type": "F",
+        "raw": "F(1, 155) = 1.94, p = 0.17",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 1.94
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.17,
+        "computed_p_two_tailed": 0.165663,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004337
+      },
+      {
+        "location": "body paragraph 27",
+        "test_type": "F",
+        "raw": "F(1, 155) = 10.87, p < 0.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 10.87
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.001212,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000212
+      },
+      {
+        "location": "body paragraph 27",
+        "test_type": "F",
+        "raw": "F(1, 155) = 2.40, p = 0.12",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 2.4
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.12,
+        "computed_p_two_tailed": 0.123375,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003375
+      },
+      {
+        "location": "body paragraph 28",
+        "test_type": "F",
+        "raw": "F(1, 155) = 30.49, p < 0.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 30.49
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 28",
+        "test_type": "F",
+        "raw": "F(1, 155) = 5.70, p = 0.02",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 5.7
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.01817,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00183
+      },
+      {
+        "location": "body paragraph 28",
+        "test_type": "F",
+        "raw": "F(1, 155) = 0.22, p = 0.64",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 0.22
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.64,
+        "computed_p_two_tailed": 0.639699,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000301
+      },
+      {
+        "location": "body paragraph 28",
+        "test_type": "F",
+        "raw": "F(1, 155) = 0.08, p = 0.81",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 0.08
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.81,
+        "computed_p_two_tailed": 0.777675,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.032325
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(2, 156) = 3.73, p = 0.03",
+        "params": {
+          "df1": 2.0,
+          "df2": 156.0,
+          "stat": 3.73
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.026159,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003841
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(3, 155) = 2.47, p = 0.06",
+        "params": {
+          "df1": 3.0,
+          "df2": 155.0,
+          "stat": 2.47
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.06,
+        "computed_p_two_tailed": 0.064013,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004013
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1, 155) = 147.99, p < 0.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 147.99
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1, 155) = 0.61, p = 0.44",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 0.61
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.44,
+        "computed_p_two_tailed": 0.435979,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004021
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1, 155) = 9.27, p = 0.003",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 9.27
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.003,
+        "computed_p_two_tailed": 0.002738,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000262
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(1, 155) = 0.15, p = 0.70",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 0.15
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.7,
+        "computed_p_two_tailed": 0.699067,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000933
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "F",
+        "raw": "F(1, 155) = 46.50, p < 0.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 46.5
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "F",
+        "raw": "F(1, 155) = 2.94, p = 0.09",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 2.94
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.09,
+        "computed_p_two_tailed": 0.088409,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001591
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "F",
+        "raw": "F(1, 155) = 6.11, p = 0.02",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 6.11
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.014523,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.005477
+      },
+      {
+        "location": "body paragraph 31",
+        "test_type": "F",
+        "raw": "F(1, 155) = 0.50, p = 0.48",
+        "params": {
+          "df1": 1.0,
+          "df2": 155.0,
+          "stat": 0.5
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.48,
+        "computed_p_two_tailed": 0.480562,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000562
+      }
+    ],
+    "review": 3
+  },
+  {
+    "pmcid": "PMC9759578",
+    "title": "Effect of methylphenidate on functional controllability: a preliminary study in medication-naïve children with ADHD.",
+    "doi": "10.1038/s41398-022-02283-4",
+    "pmid": "36528602",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9759578.1/PMC9759578.1.xml",
+    "sha256": "4b9d11ee65a28cb287702239f2a855a51857bdb96a3bd31b3e5f43a144d6a937",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10394047",
+    "title": "Transcranial random noise stimulation combined with cognitive training for treating ADHD: a randomized, sham-controlled clinical trial.",
+    "doi": "10.1038/s41398-023-02547-7",
+    "pmid": "37528107",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "MED",
+          "id": "37648710",
+          "reference": "Transl Psychiatry. 2023 Aug 30;13(1):288. doi: 10.1038/s41398-023-02588-y.",
+          "type": "Erratum in",
+          "orderIn": 1
+        },
+        {
+          "source": "PPR",
+          "id": "PPR619412",
+          "type": "Preprint in",
+          "note": "CrossRef Pre-print loader",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10394047.1/PMC10394047.1.xml",
+    "sha256": "e9be76ea5c241c8c9db42c6f27debb666e663c6db3f9e4b20ab571e447c5e346",
+    "checks": [
+      {
+        "location": "body paragraph 36",
+        "test_type": "t",
+        "raw": "t(19) = 2, p = 0.059",
+        "params": {
+          "df": 19.0,
+          "stat": 2.0
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.059,
+        "computed_p_two_tailed": 0.060002,
+        "computed_p_one_tailed": 0.030001,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001002
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "t",
+        "raw": "t(20) =−1.99, p = 0.03",
+        "params": {
+          "df": 20.0,
+          "stat": -1.99
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.060437,
+        "computed_p_one_tailed": 0.030219,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": true,
+        "abs_diff": 0.030437
+      },
+      {
+        "location": "body paragraph 42",
+        "test_type": "chi2",
+        "raw": "χ2(1, N = 16)= 0.78, p = 0.38",
+        "params": {
+          "df": 1.0,
+          "stat": 0.78
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.38,
+        "computed_p_two_tailed": 0.377141,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002859
+      }
+    ],
+    "review": 1
+  },
+  {
+    "pmcid": "PMC10583300",
+    "title": "Effects of one single-dose methylphenidate compared to one single-dose placebo on QbTest performance in adults with untreated ADHD: a randomized controlled trial.",
+    "doi": "10.1186/s12888-023-05231-8",
+    "pmid": "37848887",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10583300.1/PMC10583300.1.xml",
+    "sha256": "819dae8cd03adf672c8901a93aa9e6ebec639c464ae3769002f523e8a6a971d4",
+    "checks": [
+      {
+        "location": "body paragraph 21",
+        "test_type": "F",
+        "raw": "F (3, 117) = 38.25, p < 0.001",
+        "params": {
+          "df1": 3.0,
+          "df2": 117.0,
+          "stat": 38.25
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 21",
+        "test_type": "F",
+        "raw": "F (1, 39) = 5.89, p < 0.02",
+        "params": {
+          "df1": 1.0,
+          "df2": 39.0,
+          "stat": 5.89
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.02,
+        "computed_p_two_tailed": 0.019948,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 5.2e-05
+      },
+      {
+        "location": "body paragraph 21",
+        "test_type": "F",
+        "raw": "F (2.42, 94.30) = 14.98, p < 0.001",
+        "params": {
+          "df1": 2.42,
+          "df2": 94.3,
+          "stat": 14.98
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 21",
+        "test_type": "F",
+        "raw": "F (3, 117) = 2.79, p < 0.04",
+        "params": {
+          "df1": 3.0,
+          "df2": 117.0,
+          "stat": 2.79
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.04,
+        "computed_p_two_tailed": 0.043627,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003627
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9402389",
+    "title": "Behavioral and neurocognitive effects of judo training on working memory capacity in children with ADHD: A randomized controlled trial.",
+    "doi": "10.1016/j.nicl.2022.103156",
+    "pmid": "35988343",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9402389.1/PMC9402389.1.xml",
+    "sha256": "1872cf27c372eaddccc25a9aba5bbd3c991282cf0c5398b6b0a3301088be3269",
+    "checks": [
+      {
+        "location": "body paragraph 15",
+        "test_type": "F",
+        "raw": "F(1, 53) = 5.00, p = 0.030",
+        "params": {
+          "df1": 1.0,
+          "df2": 53.0,
+          "stat": 5.0
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.029581,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000419
+      },
+      {
+        "location": "body paragraph 15",
+        "test_type": "F",
+        "raw": "F(1, 52) = 0.45, p = 0.508",
+        "params": {
+          "df1": 1.0,
+          "df2": 52.0,
+          "stat": 0.45
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.508,
+        "computed_p_two_tailed": 0.505304,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002696
+      },
+      {
+        "location": "body paragraph 16",
+        "test_type": "F",
+        "raw": "F(1, 53) = 4.30, p = 0.043",
+        "params": {
+          "df1": 1.0,
+          "df2": 53.0,
+          "stat": 4.3
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.043,
+        "computed_p_two_tailed": 0.042987,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 1.3e-05
+      },
+      {
+        "location": "body paragraph 16",
+        "test_type": "F",
+        "raw": "F(1, 54) = 0.03, p = 0.858",
+        "params": {
+          "df1": 1.0,
+          "df2": 54.0,
+          "stat": 0.03
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.858,
+        "computed_p_two_tailed": 0.863138,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.005138
+      },
+      {
+        "location": "body paragraph 18",
+        "test_type": "F",
+        "raw": "F(1, 51) = 2.23, p = 0.328",
+        "params": {
+          "df1": 1.0,
+          "df2": 51.0,
+          "stat": 2.23
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.328,
+        "computed_p_two_tailed": 0.141515,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.186485
+      }
+    ],
+    "review": 3
+  },
+  {
+    "pmcid": "PMC10981171",
+    "title": "A Randomized, Phase 3, Double-Blind, Crossover Comparison of Multilayer, Extended-Release Methylphenidate (PRC-063), and Lisdexamfetamine in the Driving Performance of Young Adults With ADHD.",
+    "doi": "10.1177/10870547241226634",
+    "pmid": "38404033",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10981171.1/PMC10981171.1.xml",
+    "sha256": "a070fcde9c89b133f1d11cbb2f2795e9b7a4badce5b66ec29e3541787a1c0a10",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC10336612",
+    "title": "Work-MAP Telehealth Metacognitive Work-Performance Intervention for Adults With ADHD: Randomized Controlled Trial.",
+    "doi": "10.1177/15394492231159902",
+    "pmid": "36971429",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10336612.1/PMC10336612.1.xml",
+    "sha256": "70ec162d24190e33c9a2b0f9f8ceb43fd830ba9d63c4e4ef49ca17ce81e87cfd",
+    "checks": [
+      {
+        "location": "body paragraph 28",
+        "test_type": "t",
+        "raw": "t(44) = −.55, p = .54",
+        "params": {
+          "df": 44.0,
+          "stat": -0.55
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.54,
+        "computed_p_two_tailed": 0.585101,
+        "computed_p_one_tailed": 0.29255,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.045101
+      },
+      {
+        "location": "body paragraph 28",
+        "test_type": "t",
+        "raw": "t(44) = .48, p = .63",
+        "params": {
+          "df": 44.0,
+          "stat": 0.48
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.63,
+        "computed_p_two_tailed": 0.633605,
+        "computed_p_one_tailed": 0.316803,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003605
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "t",
+        "raw": "t(13) = −.21, p = .83",
+        "params": {
+          "df": 13.0,
+          "stat": -0.21
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.83,
+        "computed_p_two_tailed": 0.836923,
+        "computed_p_one_tailed": 0.418462,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.006923
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "t",
+        "raw": "t(14) = .48, p = .63",
+        "params": {
+          "df": 14.0,
+          "stat": 0.48
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.63,
+        "computed_p_two_tailed": 0.63864,
+        "computed_p_one_tailed": 0.31932,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00864
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1, 44) = 12.26, p < .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 44.0,
+          "stat": 12.26
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.001074,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 7.4e-05
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1, 44) = 23.36, p < .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 44.0,
+          "stat": 23.36
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 1.7e-05,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000983
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1, 41) = 59.66, p < .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 41.0,
+          "stat": 59.66
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 29",
+        "test_type": "F",
+        "raw": "F(1, 41) = 60.64, p < .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 41.0,
+          "stat": 60.64
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001
+      },
+      {
+        "location": "body paragraph 32",
+        "test_type": "F",
+        "raw": "F(4, 39) = 22.45, p < .000",
+        "params": {
+          "df1": 4.0,
+          "df2": 39.0,
+          "stat": 22.45
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.0,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.0
+      },
+      {
+        "location": "body paragraph 32",
+        "test_type": "F",
+        "raw": "F(4, 36) = 22.96, p < .000",
+        "params": {
+          "df1": 4.0,
+          "df2": 36.0,
+          "stat": 22.96
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.0,
+        "computed_p_two_tailed": 0.0,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.0
+      },
+      {
+        "location": "body paragraph 33",
+        "test_type": "F",
+        "raw": "F(4, 180) = 5.09, p < .001",
+        "params": {
+          "df1": 4.0,
+          "df2": 180.0,
+          "stat": 5.09
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000657,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000343
+      },
+      {
+        "location": "body paragraph 33",
+        "test_type": "F",
+        "raw": "F(2, 44) = 7.30, p < .002",
+        "params": {
+          "df1": 2.0,
+          "df2": 44.0,
+          "stat": 7.3
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.002,
+        "computed_p_two_tailed": 0.001829,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000171
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(2, 44) = 10.83, p < .000",
+        "params": {
+          "df1": 2.0,
+          "df2": 44.0,
+          "stat": 10.83
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.0,
+        "computed_p_two_tailed": 0.00015,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00015
+      },
+      {
+        "location": "body paragraph 34",
+        "test_type": "F",
+        "raw": "F(8, 176) = 5.36, p < .001",
+        "params": {
+          "df1": 8.0,
+          "df2": 176.0,
+          "stat": 5.36
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 5e-06,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000995
+      }
+    ],
+    "review": 3
+  },
+  {
+    "pmcid": "PMC10173353",
+    "title": "Near and Far Transfer Effects of Computerized Progressive Attention Training (CPAT) Versus Mindfulness Based Stress Reduction (MBSR) Practice Among Adults With ADHD.",
+    "doi": "10.1177/10870547231155877",
+    "pmid": "36794845",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10173353.1/PMC10173353.1.xml",
+    "sha256": "ec2c8dae43f871170825ff0e558c48fa3e446db6971df2a43a93020ff324f639",
+    "checks": [
+      {
+        "location": "body paragraph 9",
+        "test_type": "F",
+        "raw": "F(2,48) = 2.87, p = .06",
+        "params": {
+          "df1": 2.0,
+          "df2": 48.0,
+          "stat": 2.87
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.06,
+        "computed_p_two_tailed": 0.066473,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.006473
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "t",
+        "raw": "t(13) = 4.54, p = .001",
+        "params": {
+          "df": 13.0,
+          "stat": 4.54
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000555,
+        "computed_p_one_tailed": 0.000278,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000445
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "t",
+        "raw": "t(16) = 0.95, p = .36",
+        "params": {
+          "df": 16.0,
+          "stat": 0.95
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.36,
+        "computed_p_two_tailed": 0.356243,
+        "computed_p_one_tailed": 0.178121,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003757
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "t",
+        "raw": "t(15) = 1.09, p = .29",
+        "params": {
+          "df": 15.0,
+          "stat": 1.09
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.29,
+        "computed_p_two_tailed": 0.292915,
+        "computed_p_one_tailed": 0.146457,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002915
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "F",
+        "raw": "F(2, 44) = 4.12, p = .023",
+        "params": {
+          "df1": 2.0,
+          "df2": 44.0,
+          "stat": 4.12
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.023,
+        "computed_p_two_tailed": 0.022903,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 9.7e-05
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "F",
+        "raw": "F(1, 44) = 9.01, p = .004",
+        "params": {
+          "df1": 1.0,
+          "df2": 44.0,
+          "stat": 9.01
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.004,
+        "computed_p_two_tailed": 0.004413,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000413
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "F",
+        "raw": "F(2, 44) = 4.12, p < .023",
+        "params": {
+          "df1": 2.0,
+          "df2": 44.0,
+          "stat": 4.12
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.023,
+        "computed_p_two_tailed": 0.022903,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 9.7e-05
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "F",
+        "raw": "F(1, 44) = 7.39, p = .009",
+        "params": {
+          "df1": 1.0,
+          "df2": 44.0,
+          "stat": 7.39
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.009,
+        "computed_p_two_tailed": 0.009349,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000349
+      },
+      {
+        "location": "body paragraph 37",
+        "test_type": "F",
+        "raw": "F(2, 44) = 0.58, p = .56",
+        "params": {
+          "df1": 2.0,
+          "df2": 44.0,
+          "stat": 0.58
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.56,
+        "computed_p_two_tailed": 0.564121,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004121
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "t",
+        "raw": "t(16) = 2.17, p = .046",
+        "params": {
+          "df": 16.0,
+          "stat": 2.17
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.046,
+        "computed_p_two_tailed": 0.045407,
+        "computed_p_one_tailed": 0.022704,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000593
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "t",
+        "raw": "t(14) = 1.8, p = .09",
+        "params": {
+          "df": 14.0,
+          "stat": 1.8
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.09,
+        "computed_p_two_tailed": 0.09344,
+        "computed_p_one_tailed": 0.04672,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00344
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "t",
+        "raw": "t(17) = 0.82, p = .49",
+        "params": {
+          "df": 17.0,
+          "stat": 0.82
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.49,
+        "computed_p_two_tailed": 0.423565,
+        "computed_p_one_tailed": 0.211782,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.066435
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(1, 47) = 8.42, p = .006",
+        "params": {
+          "df1": 1.0,
+          "df2": 47.0,
+          "stat": 8.42
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.006,
+        "computed_p_two_tailed": 0.005632,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000368
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "F",
+        "raw": "F(2, 47) = 0.99, p = .38",
+        "params": {
+          "df1": 2.0,
+          "df2": 47.0,
+          "stat": 0.99
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.38,
+        "computed_p_two_tailed": 0.379191,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000809
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "t",
+        "raw": "t(13) = 2.78, p = .015",
+        "params": {
+          "df": 13.0,
+          "stat": 2.78
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.015,
+        "computed_p_two_tailed": 0.015616,
+        "computed_p_one_tailed": 0.007808,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000616
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "t",
+        "raw": "t(16) = 0.92, p = .37",
+        "params": {
+          "df": 16.0,
+          "stat": 0.92
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.37,
+        "computed_p_two_tailed": 0.371236,
+        "computed_p_one_tailed": 0.185618,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001236
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "t",
+        "raw": "t(16) = 1.25, p = .23",
+        "params": {
+          "df": 16.0,
+          "stat": 1.25
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.23,
+        "computed_p_two_tailed": 0.229274,
+        "computed_p_one_tailed": 0.114637,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000726
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "F",
+        "raw": "F(1, 46) = 7.02, p = .011",
+        "params": {
+          "df1": 1.0,
+          "df2": 46.0,
+          "stat": 7.02
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.011,
+        "computed_p_two_tailed": 0.011011,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 1.1e-05
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "F",
+        "raw": "F(2, 45) = 0.82, p = .45",
+        "params": {
+          "df1": 2.0,
+          "df2": 45.0,
+          "stat": 0.82
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.45,
+        "computed_p_two_tailed": 0.446904,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003096
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(2, 46) = 3.55, p = .037",
+        "params": {
+          "df1": 2.0,
+          "df2": 46.0,
+          "stat": 3.55
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.037,
+        "computed_p_two_tailed": 0.036835,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000165
+      },
+      {
+        "location": "body paragraph 40",
+        "test_type": "F",
+        "raw": "F(1, 46) = 27.3, p < .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 46.0,
+          "stat": 27.3
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 4e-06,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000996
+      },
+      {
+        "location": "body paragraph 42",
+        "test_type": "F",
+        "raw": "F(2, 27) = 5.98, p = .007",
+        "params": {
+          "df1": 2.0,
+          "df2": 27.0,
+          "stat": 5.98
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.007,
+        "computed_p_two_tailed": 0.00708,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 8e-05
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(13) = 3.72, p = .003",
+        "params": {
+          "df": 13.0,
+          "stat": 3.72
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.003,
+        "computed_p_two_tailed": 0.00257,
+        "computed_p_one_tailed": 0.001285,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": true,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00043
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(16) = 1.75, p = .09",
+        "params": {
+          "df": 16.0,
+          "stat": 1.75
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.09,
+        "computed_p_two_tailed": 0.099268,
+        "computed_p_one_tailed": 0.049634,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.009268
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "t",
+        "raw": "t(16) = 1.62, p = .13",
+        "params": {
+          "df": 16.0,
+          "stat": 1.62
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.13,
+        "computed_p_two_tailed": 0.124771,
+        "computed_p_one_tailed": 0.062386,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.005229
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1, 45) = 13.31, p = .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 45.0,
+          "stat": 13.31
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000683,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000317
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(2, 45) = 0.75, p = .48",
+        "params": {
+          "df1": 2.0,
+          "df2": 45.0,
+          "stat": 0.75
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.48,
+        "computed_p_two_tailed": 0.478179,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001821
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(2, 45) = 3.07, p = .056",
+        "params": {
+          "df1": 2.0,
+          "df2": 45.0,
+          "stat": 3.07
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.056,
+        "computed_p_two_tailed": 0.056256,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000256
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1, 45) = 16.12, p < .001",
+        "params": {
+          "df1": 1.0,
+          "df2": 45.0,
+          "stat": 16.12
+        },
+        "reported_cmp": "<",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000223,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000777
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1, 29) = 6.95, p = .013",
+        "params": {
+          "df1": 1.0,
+          "df2": 29.0,
+          "stat": 6.95
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.013,
+        "computed_p_two_tailed": 0.013324,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000324
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1, 32) = 3.64, p = .07",
+        "params": {
+          "df1": 1.0,
+          "df2": 32.0,
+          "stat": 3.64
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.07,
+        "computed_p_two_tailed": 0.065415,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.004585
+      },
+      {
+        "location": "body paragraph 43",
+        "test_type": "F",
+        "raw": "F(1, 29) = 0.04, p = .84",
+        "params": {
+          "df1": 1.0,
+          "df2": 29.0,
+          "stat": 0.04
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.84,
+        "computed_p_two_tailed": 0.842876,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002876
+      },
+      {
+        "location": "body paragraph 45",
+        "test_type": "F",
+        "raw": "F(2, 41) = 4.12, p = .023",
+        "params": {
+          "df1": 2.0,
+          "df2": 41.0,
+          "stat": 4.12
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.023,
+        "computed_p_two_tailed": 0.023418,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000418
+      },
+      {
+        "location": "body paragraph 45",
+        "test_type": "F",
+        "raw": "F(1, 41) = 9.13, p = .004",
+        "params": {
+          "df1": 1.0,
+          "df2": 41.0,
+          "stat": 9.13
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.004,
+        "computed_p_two_tailed": 0.004319,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000319
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F(1, 43) = 6.99, p = .011",
+        "params": {
+          "df1": 1.0,
+          "df2": 43.0,
+          "stat": 6.99
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.011,
+        "computed_p_two_tailed": 0.011394,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000394
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F(2, 43) = 2.28, p = .114",
+        "params": {
+          "df1": 2.0,
+          "df2": 43.0,
+          "stat": 2.28
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.114,
+        "computed_p_two_tailed": 0.114518,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000518
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F(1, 30) = 5.25, p = .029",
+        "params": {
+          "df1": 1.0,
+          "df2": 30.0,
+          "stat": 5.25
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.029,
+        "computed_p_two_tailed": 0.029143,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000143
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F(1, 30) = 0.88, p = .035",
+        "params": {
+          "df1": 1.0,
+          "df2": 30.0,
+          "stat": 0.88
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.035,
+        "computed_p_two_tailed": 0.355693,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": true,
+        "abs_diff": 0.320693
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F(1, 27) = 1.74, p = .19",
+        "params": {
+          "df1": 1.0,
+          "df2": 27.0,
+          "stat": 1.74
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.19,
+        "computed_p_two_tailed": 0.198217,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.008217
+      },
+      {
+        "location": "body paragraph 46",
+        "test_type": "F",
+        "raw": "F(1, 27) = 1.96, p = .17",
+        "params": {
+          "df1": 1.0,
+          "df2": 27.0,
+          "stat": 1.96
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.17,
+        "computed_p_two_tailed": 0.1729,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.0029
+      }
+    ],
+    "review": 6
+  },
+  {
+    "pmcid": "PMC9128328",
+    "title": "The effectiveness of a single session of mindfulness-based cognitive training on cardiac vagal control and core symptoms in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): a preliminary randomized controlled trial.",
+    "doi": "10.1007/s00787-022-02005-7",
+    "pmid": "35608666",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9128328.1/PMC9128328.1.xml",
+    "sha256": "2edd277cff13eff4742089bca662cacf80ce49969e59e93eddf2b5817a5eb8b8",
+    "checks": [
+      {
+        "location": "body paragraph 21",
+        "test_type": "F",
+        "raw": "F (1,69) = 11.24, p = 0.001",
+        "params": {
+          "df1": 1.0,
+          "df2": 69.0,
+          "stat": 11.24
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.001303,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000303
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9724371",
+    "title": "Moderators of long-term treatment outcome when comparing two group interventions for adolescents with ADHD: who benefits more from DBT-based skills training?",
+    "doi": "10.1186/s12888-022-04435-8",
+    "pmid": "36474201",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9724371.1/PMC9724371.1.xml",
+    "sha256": "f9fcc5098de36ce11b7022fbfc53a99226461f6352c420af0e50dc4533cb3220",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9287074",
+    "title": "Dorsal-to-ventral imbalance in the superior longitudinal fasciculus mediates methylphenidate's effect on beta oscillations in ADHD.",
+    "doi": "10.1111/psyp.14008",
+    "pmid": "35165906",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR217806",
+          "type": "Preprint in",
+          "note": "CrossRef Pre-print loader",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9287074.1/PMC9287074.1.xml",
+    "sha256": "919e8efa8ffa58eff45643a5ebe08ab5f1ee8272caa3d1093cc26214cf04f2a4",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9595544",
+    "title": "A pairwise randomised controlled trial of a peer-mediated play-based intervention to improve the social play skills of children with ADHD: Outcomes of the typically-developing playmates.",
+    "doi": "10.1371/journal.pone.0276444",
+    "pmid": "36282854",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9595544.1/PMC9595544.1.xml",
+    "sha256": "51f4b1e4479ceaf90f92ea9897933fa36caca944bbca3b580c9c81fcc95df72d",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9764651",
+    "title": "Using an objective computer task (QbTest) to aid the identification of attention deficit hyperactivity disorder (ADHD) in the Children and Young People Secure Estate (CYPSE): a feasibility randomised controlled trial.",
+    "doi": "10.1136/bmjopen-2022-064951",
+    "pmid": "36526320",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9764651.1/PMC9764651.1.xml",
+    "sha256": "08d12b98826ac4f2c1b78c3d14f87370532d7ef27fcf1a31e80c599a487a9373",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC8275141",
+    "title": "Assessing Palatability of a New Amphetamine Extended-Release Tablet Formulation for the Treatment of ADHD.",
+    "doi": "10.2147/dddt.s309378",
+    "pmid": "34262263",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8275141.1/PMC8275141.1.xml",
+    "sha256": "57636abb5bff11b89d211d362c0edcd1235227912da910ca0f85115897817dfd",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9606001",
+    "title": "Analysis of Daily Sleep Diary Measures From Multilayer Extended-Release Methylphenidate (PRC-063) Studies in Children and Adults With ADHD.",
+    "doi": "10.1177/10870547221106238",
+    "pmid": "35786058",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9606001.1/PMC9606001.1.xml",
+    "sha256": "c7705fad91e7dd19c5306ece14a1371670f3c6d3b49fe5a01a08a24d27153bd2",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9164353",
+    "title": "Cognitive behavioural group therapy as addition to psychoeducation and pharmacological treatment for adolescents with ADHD symptoms and related impairments: a randomised controlled trial.",
+    "doi": "10.1186/s12888-022-04019-6",
+    "pmid": "35655149",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9164353.1/PMC9164353.1.xml",
+    "sha256": "79e4a75d0fdfd60fe99f83b1da480199f76844cfb9d38d78d269fa10594dbbe2",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9525431",
+    "title": "Attachment Representation Moderates the Effectiveness of Behavioral Parent Training Techniques for Children with ADHD: Evidence from a Randomized Controlled Microtrial.",
+    "doi": "10.1007/s10802-022-00921-5",
+    "pmid": "35362776",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9525431.1/PMC9525431.1.xml",
+    "sha256": "d74e3a2ac99cd28847386e176eeb15308638463faf47c959aee780e739cfdcfd",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC8688472",
+    "title": "INTERSTAARS: Attention training for infants with elevated likelihood of developing ADHD: A proof-of-concept randomised controlled trial.",
+    "doi": "10.1038/s41398-021-01698-9",
+    "pmid": "34930893",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8688472.1/PMC8688472.1.xml",
+    "sha256": "265bfc49c260fdbda136ed57a0cc2d04a066a40c7c6362d16be9fe55d6c598b8",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9292876",
+    "title": "A randomised controlled trial (MindChamp) of a mindfulness-based intervention for children with ADHD and their parents.",
+    "doi": "10.1111/jcpp.13430",
+    "pmid": "34030214",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9292876.1/PMC9292876.1.xml",
+    "sha256": "547aa097bb3379b0461b90dc3d8fead08ecf4ecf55566380f599237ff003a462",
+    "checks": [
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(11, 40) = 0.87; p = .57",
+        "params": {
+          "df1": 11.0,
+          "df2": 40.0,
+          "stat": 0.87
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.57,
+        "computed_p_two_tailed": 0.575409,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.005409
+      },
+      {
+        "location": "body paragraph 33",
+        "test_type": "chi2",
+        "raw": "χ 2 (2, N = 100) = 7, p = .03",
+        "params": {
+          "df": 2.0,
+          "stat": 7.0
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.030197,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000197
+      }
+    ],
+    "review": 1
+  },
+  {
+    "pmcid": "PMC9246781",
+    "title": "Effectiveness of Specific Techniques in Behavioral Teacher Training for Childhood ADHD Behaviors: Secondary Analyses of a Randomized Controlled Microtrial.",
+    "doi": "10.1007/s10802-021-00892-z",
+    "pmid": "35015187",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9246781.1/PMC9246781.1.xml",
+    "sha256": "4e4f25fac50cac8ed866ba5f62fb7a20582449e7c0a70db045140c1fe8856cab",
+    "checks": [
+      {
+        "location": "body paragraph 35",
+        "test_type": "t",
+        "raw": "t(3.00) = -1.00, p = 0.391",
+        "params": {
+          "df": 3.0,
+          "stat": -1.0
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.391,
+        "computed_p_two_tailed": 0.391002,
+        "computed_p_one_tailed": 0.195501,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 2e-06
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC7908166",
+    "title": "The Influence of Metacognitive Strategies on the Improvement of Reaction Inhibition Processes in Children with ADHD.",
+    "doi": "10.3390/ijerph18030878",
+    "pmid": "33498539",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7908166.1/PMC7908166.1.xml",
+    "sha256": "dcfe7b849684db8b0e82bed985ef4ce908911b72cc7fa414a74d8dd735b60b89",
+    "checks": [
+      {
+        "location": "body paragraph 10",
+        "test_type": "F",
+        "raw": "F (2,42) = 10.02; p = 0.001",
+        "params": {
+          "df1": 2.0,
+          "df2": 42.0,
+          "stat": 10.02
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.001,
+        "computed_p_two_tailed": 0.000277,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000723
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC8802898",
+    "title": "Effectiveness of Specific Techniques in Behavioral Teacher Training for Childhood ADHD: A Randomized Controlled Microtrial.",
+    "doi": "10.1080/15374416.2020.1846542",
+    "pmid": "33471581",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8802898.1/PMC8802898.1.xml",
+    "sha256": "4f2b85ef24a9c398160be284ce8b6bce338c653faec1c01d8496b966ef4e37ed",
+    "checks": [
+      {
+        "location": "body paragraph 29",
+        "test_type": "t",
+        "raw": "t(45.77) = −1.13, p = .266",
+        "params": {
+          "df": 45.77,
+          "stat": -1.13
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.266,
+        "computed_p_two_tailed": 0.264363,
+        "computed_p_one_tailed": 0.132182,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001637
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "t",
+        "raw": "t(3.00) = −1.00, p = .391",
+        "params": {
+          "df": 3.0,
+          "stat": -1.0
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.391,
+        "computed_p_two_tailed": 0.391002,
+        "computed_p_one_tailed": 0.195501,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 2e-06
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9277335",
+    "title": "Immediate and Sustained Effects of Neurofeedback and Working Memory Training on Cognitive Functions in Children and Adolescents with ADHD: A Multi-Arm Pragmatic Randomized Controlled Trial.",
+    "doi": "10.1177/10870547211063645",
+    "pmid": "35034510",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9277335.1/PMC9277335.1.xml",
+    "sha256": "506ca850310e9c1ce046b4a3d8cfbee04fbee3a4bdfca81d13d29243d7a75542",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9899574",
+    "title": "Transcranial direct current stimulation (tDCS) combined with cognitive training in adolescent boys with ADHD: a double-blind, randomised, sham-controlled trial.",
+    "doi": "10.1017/s0033291721001859",
+    "pmid": "34225830",
+    "commentCorrectionList": {
+      "commentCorrection": [
+        {
+          "source": "PPR",
+          "id": "PPR251163",
+          "type": "Preprint in",
+          "note": "CrossRef Pre-print loader",
+          "orderIn": 10002
+        }
+      ]
+    },
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9899574.1/PMC9899574.1.xml",
+    "sha256": "db02fe72fa09d27c08173e5bf7bacf74b96d7ffc4094b7aa493005435194d6d3",
+    "checks": [
+      {
+        "location": "body paragraph 38",
+        "test_type": "t",
+        "raw": "t(46) = 1.7, p = 0.096",
+        "params": {
+          "df": 46.0,
+          "stat": 1.7
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.096,
+        "computed_p_two_tailed": 0.095884,
+        "computed_p_one_tailed": 0.047942,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000116
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "t",
+        "raw": "t(46) = 2.24, p = 0.03",
+        "params": {
+          "df": 46.0,
+          "stat": 2.24
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.029965,
+        "computed_p_one_tailed": 0.014982,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 3.5e-05
+      },
+      {
+        "location": "body paragraph 38",
+        "test_type": "t",
+        "raw": "t(46) = −0.15, p = 0.88",
+        "params": {
+          "df": 46.0,
+          "stat": -0.15
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.88,
+        "computed_p_two_tailed": 0.88142,
+        "computed_p_one_tailed": 0.44071,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00142
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "chi2",
+        "raw": "χ2(1) = 3.9, p = 0.28",
+        "params": {
+          "df": 1.0,
+          "stat": 3.9
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.28,
+        "computed_p_two_tailed": 0.048286,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": true,
+        "abs_diff": 0.231714
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "chi2",
+        "raw": "χ2(1) = 1.85, p = 0.17",
+        "params": {
+          "df": 1.0,
+          "stat": 1.85
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.17,
+        "computed_p_two_tailed": 0.173783,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.003783
+      },
+      {
+        "location": "body paragraph 39",
+        "test_type": "chi2",
+        "raw": "χ2(1) = 3.57, p = 0.06",
+        "params": {
+          "df": 1.0,
+          "stat": 3.57
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.06,
+        "computed_p_two_tailed": 0.058832,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001168
+      }
+    ],
+    "review": 1
+  },
+  {
+    "pmcid": "PMC9292145",
+    "title": "Effects of methylphenidate on executive functioning in children and adolescents with ADHD after long-term use: a randomized, placebo-controlled discontinuation study.",
+    "doi": "10.1111/jcpp.13419",
+    "pmid": "33778945",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9292145.1/PMC9292145.1.xml",
+    "sha256": "b8e44cc14e561b7779e8ba96d6fa8fb0450c8b3c9f06621293f93158f8645e9e",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC7293682",
+    "title": "Yes, I can - maybe … Effects of placebo-related instructions on neuroregulation in children with ADHD.",
+    "doi": "10.1007/s00702-020-02193-z",
+    "pmid": "32390102",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7293682.1/PMC7293682.1.xml",
+    "sha256": "c430b87baed53099acf3bc85511643181ec4d7be61b3f8a610a6cd38f4805ecf",
+    "checks": [
+      {
+        "location": "body paragraph 7",
+        "test_type": "F",
+        "raw": "F(1,20) = 3.34; p = 0.08",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 3.34
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.08,
+        "computed_p_two_tailed": 0.082574,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002574
+      },
+      {
+        "location": "body paragraph 7",
+        "test_type": "F",
+        "raw": "F(1,20) = 16.98; p = 0.002",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 16.98
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.002,
+        "computed_p_two_tailed": 0.000531,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.001469
+      },
+      {
+        "location": "body paragraph 7",
+        "test_type": "F",
+        "raw": "F(1,20) = 0.49; p = 0.50",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 0.49
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.5,
+        "computed_p_two_tailed": 0.49199,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": false,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.00801
+      },
+      {
+        "location": "body paragraph 7",
+        "test_type": "F",
+        "raw": "F(1,20) = 4.94, p = 0.04",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 4.94
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.04,
+        "computed_p_two_tailed": 0.037936,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002064
+      },
+      {
+        "location": "body paragraph 8",
+        "test_type": "F",
+        "raw": "F(1,20) = 3.56; p = 0.074",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 3.56
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.074,
+        "computed_p_two_tailed": 0.073791,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000209
+      },
+      {
+        "location": "body paragraph 8",
+        "test_type": "F",
+        "raw": "F(1,20) = 12.46; p = 0.002",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 12.46
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.002,
+        "computed_p_two_tailed": 0.002104,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000104
+      },
+      {
+        "location": "body paragraph 8",
+        "test_type": "F",
+        "raw": "F(1,20) = 4.69, p = 0.04",
+        "params": {
+          "df1": 1.0,
+          "df2": 20.0,
+          "stat": 4.69
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.04,
+        "computed_p_two_tailed": 0.042601,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.002601
+      }
+    ],
+    "review": 1
+  },
+  {
+    "pmcid": "PMC8859679",
+    "title": "Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Adult Laboratory Classroom Study of the Efficacy and Safety of PRC-063 (Extended-Release Methylphenidate) for the Treatment of ADHD.",
+    "doi": "10.1177/10870547211025610",
+    "pmid": "34189995",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8859679.1/PMC8859679.1.xml",
+    "sha256": "da02d52f2c0c70b6f1cffe9a4b797a0b04f5e7e3e47f449ab28e0bf1d8f6cc4f",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC9188139",
+    "title": "An electronic health record (EHR) phenotype algorithm to identify patients with attention deficit hyperactivity disorders (ADHD) and psychiatric comorbidities.",
+    "doi": "10.1186/s11689-022-09447-9",
+    "pmid": "35690720",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9188139.1/PMC9188139.1.xml",
+    "sha256": "0a3a875cdee507d565f0e0901d09c6a29705c2acbd0517e4626b93c10de7de2c",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC8940855",
+    "title": "Slow Cortical Potential Versus Live Z-score Neurofeedback in Children and Adolescents with ADHD: A Multi-arm Pragmatic Randomized Controlled Trial with Active and Passive Comparators.",
+    "doi": "10.1007/s10802-021-00858-1",
+    "pmid": "34478006",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8940855.1/PMC8940855.1.xml",
+    "sha256": "37a7a9de619487a07a687e7b43015d37f3e2c70b016d32a9c36c159779375222",
+    "checks": [
+      {
+        "location": "body paragraph 30",
+        "test_type": "chi2",
+        "raw": "X2(1, N = 101) = 6.748, p = 0.009",
+        "params": {
+          "df": 1.0,
+          "stat": 6.748
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.009,
+        "computed_p_two_tailed": 0.009385,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000385
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "chi2",
+        "raw": "X2 (1, N = 101) = 4.608, p = 0.032",
+        "params": {
+          "df": 1.0,
+          "stat": 4.608
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.032,
+        "computed_p_two_tailed": 0.031823,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000177
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC7403383",
+    "title": "Effects of L-theanine-caffeine combination on sustained attention and inhibitory control among children with ADHD: a proof-of-concept neuroimaging RCT.",
+    "doi": "10.1038/s41598-020-70037-7",
+    "pmid": "32753637",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7403383.1/PMC7403383.1.xml",
+    "sha256": "ebb1a63ebca5c39e94f8612e922bd566b113d8ca6d3c2389cd6ced847af904c1",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC7021642",
+    "title": "Alleviation of ADHD symptoms by non-invasive right prefrontal stimulation is correlated with EEG activity.",
+    "doi": "10.1016/j.nicl.2020.102206",
+    "pmid": "32062566",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7021642.1/PMC7021642.1.xml",
+    "sha256": "58021ec531eb792101e99c1b03e5410df369896c54c9bcece055c325cb8a9545",
+    "checks": [
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(1,39) = 15.60, p = 0.0005",
+        "params": {
+          "df1": 1.0,
+          "df2": 39.0,
+          "stat": 15.6
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.0005,
+        "computed_p_two_tailed": 0.000318,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000182
+      },
+      {
+        "location": "body paragraph 26",
+        "test_type": "F",
+        "raw": "F(2,39) = 3.45, p = 0.042",
+        "params": {
+          "df1": 2.0,
+          "df2": 39.0,
+          "stat": 3.45
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.042,
+        "computed_p_two_tailed": 0.041727,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000273
+      },
+      {
+        "location": "body paragraph 27",
+        "test_type": "F",
+        "raw": "F(1,26) = 18.39, p = 0.0002",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 18.39
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.0002,
+        "computed_p_two_tailed": 0.00022,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 2e-05
+      },
+      {
+        "location": "body paragraph 27",
+        "test_type": "F",
+        "raw": "F(1,26) = 3.95, p = 0.057",
+        "params": {
+          "df1": 1.0,
+          "df2": 26.0,
+          "stat": 3.95
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.057,
+        "computed_p_two_tailed": 0.0575,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.0005
+      },
+      {
+        "location": "body paragraph 30",
+        "test_type": "F",
+        "raw": "F(5,90) = 2.62, p = 0.03",
+        "params": {
+          "df1": 5.0,
+          "df2": 90.0,
+          "stat": 2.62
+        },
+        "reported_cmp": "=",
+        "reported_p": 0.03,
+        "computed_p_two_tailed": 0.029344,
+        "computed_p_one_tailed": null,
+        "consistent_two_tailed": true,
+        "consistent_one_tailed": false,
+        "decision_error_at_05": false,
+        "abs_diff": 0.000656
+      }
+    ],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC8219576",
+    "title": "Effect of a Multi-Layer, Extended-Release Methylphenidate Formulation (PRC-063) on Sleep in Adults with ADHD: A Randomized, Double-Blind, Forced-Dose, Placebo-Controlled Trial Followed by a 6-month Open-Label Extension.",
+    "doi": "10.1007/s40263-021-00814-z",
+    "pmid": "34057707",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8219576.1/PMC8219576.1.xml",
+    "sha256": "2e523e3462de01d6de968d858690e0c87e592073b080f3c5ae34f0f7e7d61808",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC7035664",
+    "title": "Efficacy of web-assisted self-help for parents of children with ADHD (WASH) - a three-arm randomized trial under field/routine care conditions in Germany.",
+    "doi": "10.1186/s12888-020-2481-0",
+    "pmid": "32085706",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7035664.1/PMC7035664.1.xml",
+    "sha256": "893a71114705ef343a2bd6f2386dbc19f65178fb6ad764897d8890c5c17ffe2c",
+    "checks": [],
+    "review": 0
+  },
+  {
+    "pmcid": "PMC8273537",
+    "title": "Efficacy and Safety of PRC-063, Extended-Release Multilayer Methylphenidate in Adults with ADHD Including 6-Month Open-Label Extension.",
+    "doi": "10.1177/1087054719896853",
+    "pmid": "31916473",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8273537.1/PMC8273537.1.xml",
+    "sha256": "04990e86f69cecbafddcf14c86ae0ee42ea2448694513b3889b7319ebca61eda",
+    "checks": [],
+    "review": 0
+  }
+]

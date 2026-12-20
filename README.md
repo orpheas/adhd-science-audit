@@ -1,5 +1,7 @@
 # Audit Science (`audit.science`)
 
+[ADHD trial pilot and replication instructions](adhd/README.md)
+
 Automated, reproducible scientific literature integrity auditing engine, cloud corpus pipeline, and public verification workbench.
 
 ## Architecture (v2)
