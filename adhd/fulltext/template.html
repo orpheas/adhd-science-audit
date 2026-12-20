@@ -9,6 +9,22 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 #topics details{margin:0}#topics details[open]{grid-column:1/-1}
 #topics p{max-width:76ch}#guide{margin:20px 0}#guide h2{margin-bottom:6px}
 #views button{flex:auto}footer{margin-top:32px;border-top:1px solid #afc4c0;padding:16px 0}
+#focus{margin-top:16px;gap:6px}
+.risk{--fg:#912e1e;--bg:#ffede7}.verify{--fg:#804900;--bg:#fff2d6}.context{--fg:#285484;--bg:#edf4ff}.match{--fg:#116251;--bg:#e3f6ed}.none{--fg:#475b62;--bg:#edf1f2}
+#focus button,.finding b{font-size:14px;font-weight:650;color:var(--fg,#173f43);border-radius:6px}
+#focus button{padding:7px 11px;border-color:#ccd8d6}
+#focus button[aria-pressed=true]{background:var(--fg,#173f43);color:#fff}
+#meaning{font-size:14px;color:#425b60;margin:9px 0}
+.finding{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin-top:10px}
+.finding b{background:var(--bg);padding:4px 9px}
+.finding span{flex:1 1 330px;font-size:16px;font-weight:500;color:#19363d;margin:0}
+.impact{margin:14px 0;padding:12px 16px;border-left:4px solid var(--fg);background:var(--bg)}
+.impact div{font-size:14px;color:#41585b}
+main details[open]{border-color:#729e98}
+main summary:hover{color:#08665d}
+#guide h2{font-size:19px;margin:12px 0}
+#guide>p{margin:6px 0 10px}
+@media(max-width:600px){body{padding:14px}#focus button{font-size:13px;padding:7px}#stats{font-size:13px}#stats div{width:45%}article table{min-width:470px}}
 </style>
 <small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
 <h1>ADHD research explorer</h1>
@@ -17,7 +33,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 <button data-view="current">Full texts · 2020–2025</button></nav>
 <div id="stats"></div>
 <p id="note">Choose a paper to inspect extracted numbers. Amber rows need context. They can reflect rounding, adjusted tests or extraction errors. A paper with zero checks had no matching numbers. Missing files disproportionately affect 2025.</p>
-<section id="guide" hidden><h2>What the reviews found</h2>
+<section id="guide" hidden><h2>Selected review summaries</h2>
 <p>Explore 12 selected reviews in six areas. Each summary draws on published abstracts. Some reviews include the same studies.</p>
 <div id="topics"><!--SUMMARIES--></div><h2>Search the review index</h2></section>
 <nav><input id="query" type="search" placeholder="Search title, ID or funder" aria-label="Search title, ID or funder">
@@ -25,6 +41,8 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 <select id="year" aria-label="Publication year"><option value="">All years</option></select>
 <select id="mode" aria-label="Filter">
 <option value="ok">Analyzed papers</option><option value="all">Entire sample</option><option value="review">Needs numerical review</option><option value="notice">Linked notices</option><option value="funding">Funding name matches</option><option value="assets">Selected files</option><option value="missing">Missing XML</option></select></nav>
+<nav id="focus" aria-label="Filter by finding"></nav>
+<p id="meaning"></p>
 <div id="count" aria-live="polite"></div><main></main>
 <nav><button id="prev">Previous</button><button id="next">Next</button></nav>
 <footer>Automated checks can miss errors or flag valid results. This research tool does not give medical advice.<br>
@@ -47,10 +65,14 @@ function renderStats(stats){
 }
 const currentStats=[[data.length,'sampled'],[ok.length,'analyzed'],[ok.filter(p=>p.tests.length).length,'with numerical checks'],[ok.reduce((a,p)=>a+p.tests.length,0),'checks']];
 let start=0;
+/*FINDINGS*/
 function detail(box,p){
- const article=add(box,'article');
- const link=add(article,'a','Read on PubMed Central ↗');link.href='https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/';link.target='_blank';link.rel='noopener';
- if(p.linked_notices)add(article,'p',p.linked_notices);
+ const article=add(box,'article');findingDetail(article,p);
+ const pmcLink=add(article,'a','Read on PubMed Central ↗');pmcLink.href='https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/';pmcLink.target='_blank';pmcLink.rel='noopener';
+ if(p.linked_notices){
+  add(article,'p',p.linked_notices);
+  for(const match of p.linked_notices.matchAll(/https:\/\/europepmc.org\/article\/MED\/\d+/g))link(article,'Check notice record',match[0]);
+ }
  if(p.status!=='ok')return;
  add(article,'p',p.tables+' table blocks · '+p.figures+' figures · Funding marker '+(+p.funding_marker?'found':'undetected')+' · Conflict marker '+(+p.conflict_marker?'found':'undetected'));
  if(p.funding_sources)add(article,'p','Structured funding text — '+p.funding_sources);
@@ -59,21 +81,23 @@ function detail(box,p){
  if(!p.tests.length)return;
  const table=add(article,'table'),head=add(table,'tr');
  for(const h of ['XML location','Test','Printed','Recomputed','Screen'])add(head,'th',h);
- for(const t of p.tests){const row=add(table,'tr');row.className=t[4];for(const v of t)add(row,'td',v)}
+ for(const t of p.tests){const row=add(table,'tr');row.className=t[4];for(const v of t)add(row,'td',v==='review'?'Verify against source':v)}
 }
 function drawRecent(){
  const q=el('query').value.toLowerCase(),year=el('year').value,m=el('mode').value;
- const rows=data.filter(p=>(!year||p.year===year)&&[p.title,p.pmc,p.pmid,p.funding_sources,p.funding_name_hits].join(' ').toLowerCase().includes(q)&&
+ const rows=data.filter(p=>(!year||p.year===year)&&[p.title,p.pmc,p.pmid,p.funding_sources,p.funding_name_hits,...p.finding].join(' ').toLowerCase().includes(q)&&
  ({all:true,ok:p.status==='ok',review:p.flags,notice:p.linked_notices,funding:p.funding_name_hits,assets:p.files.length,missing:p.status==='FileNotFoundError'})[m]);
  renderRows(rows)
 }
 function renderRows(rows){
+ rows=focusRows(rows);
  const main=document.querySelector('main');main.replaceChildren();
  el('count').textContent=rows.length?(start+1)+'–'+Math.min(start+25,rows.length)+' of '+rows.length+' records':'No matching records';
  for(const p of rows.slice(start,start+25)){
  if(view!=='current'){olderRow(main,p);continue}
  const box=add(main,'details'),s=add(box,'summary',p.title);
  add(s,'span',[p.year,p.pmc,p.status==='ok'?p.tests.length+' checks':p.status,p.flags+' for review',p.linked_notices?'linked notice':''].filter(Boolean).join(' · '));
+ findingSummary(s,p);
  box.ontoggle=()=>{if(box.open&&!box.querySelector('article'))detail(box,p)}
  }
  el('prev').disabled=start===0;el('next').disabled=start+25>=rows.length
@@ -86,7 +110,8 @@ function olderRow(main,p){
  if(view==='trials'){
   const title=add(box,'summary',p.study+' · '+p.arms);
   add(title,'span',p.caption+' · Figure '+p.figure+(+p.changes?' · sensitive to row omission':'')+(p.comparison?.changed==='1'?' · sensitive to model':''));
-  const a=add(box,'article');
+  findingSummary(title,p);
+ const a=add(box,'article');findingDetail(a,p);
   add(a,'p','Published '+p.metric+' '+p.printed+' ['+p.low+', '+p.high+']');
   add(a,'p','Recalculated '+p.metric+' '+p.calc+' ['+p.calc_low+', '+p.calc_high+']');
   if(p.omissions){
@@ -115,7 +140,8 @@ function olderRow(main,p){
  if(view==='reviews'){
   add(title,'span',[p.year,'PMID '+p.pmid,p.topics,+p.abstract?p.checks+' interval checks':'No abstract',p.flags?p.flags+' flagged':'',p.notices?'linked notice':''].filter(Boolean).join(' · '));
  }else add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,view==='history'?p.citations+' Europe PMC citations':'',p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':(['abstract','full text'].includes(p.source)?'no matching statistics':'no numerical screen'),p.flags?p.flags+' flagged':'',p.cross?'0.05 crossing':'',p.note?'context note':'',p.refs?'reference differences':''].filter(Boolean).join(' · '));
- const a=add(box,'article');
+ findingSummary(title,p);
+ const a=add(box,'article');findingDetail(a,p);
  link(a,'Open PubMed record','https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/');
  if(p.notices){
   add(a,'p','Check linked notices before relying on this version.');
@@ -127,12 +153,12 @@ function olderRow(main,p){
  }
  if(p.pmc)link(a,'View PMC record','https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/');
  for(const ref of p.references||[])add(a,'p',ref);
- if(p.insight)add(a,'p','Evidence note · '+p.insight);
+
  if(p.pmid==='16420712'){
   link(a,'Later use of 65%','https://pmc.ncbi.nlm.nih.gov/articles/PMC9849696/');
   link(a,'Comparison of definitions','https://pmc.ncbi.nlm.nih.gov/articles/PMC7612406/');
  }
- if(p.note)add(a,'p','Source context · '+p.note);
+
  if(p.refs){
   add(a,'b','Differences across citations');
   for(const [id,reason,year,title] of p.refs){
@@ -143,9 +169,9 @@ function olderRow(main,p){
  if(p.historical_tests?.length){
   const table=add(a,'table'),head=add(table,'tr');
   for(const name of ['Location','Printed','Screen'])add(head,'th',name);
-  for(const row of p.historical_tests){
+  for(const row of [...p.historical_tests].sort((a,b)=>Number(b[2].startsWith('review'))-Number(a[2].startsWith('review')))){
    const tr=add(table,'tr');if(row[2].startsWith('review'))tr.className='review';
-   for(const v of row)add(tr,'td',v)
+   for(const v of row)add(tr,'td',v==='inside'?'Inside interval':v==='review'?'Verify against source':v)
   }
  }
  if(view==='reviews')return;
@@ -156,7 +182,7 @@ function draw(){
  if(view==='current')return drawRecent();
  const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
  const rows=items.filter(p=>(p.years||p.year).split(' ').some(y=>(!year||y===year)&&(!d||y.startsWith(d)))&&
- (view==='reviews'?[p.title,p.pmid,p.topics,p.doi]:(view==='history'||view==='cited')?[p.title,p.author,p.journal,p.pmid,p.sources,p.insight]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
+ (view==='reviews'?[p.title,p.pmid,p.topics,p.doi,...p.finding]:(view==='history'||view==='cited')?[p.title,p.author,p.journal,p.pmid,p.sources,p.insight,...p.finding]:[p.study,p.caption,p.arms,p.figure,...p.finding,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
  &&(m==='all'||(m==='top100'&&p.rank<=100)||(m==='ranks101'&&p.rank>=101&&p.rank<=125)||(m==='ranks76'&&p.rank>=76&&p.rank<=100)||(m==='ranks51'&&p.rank>=51&&p.rank<=75)||(m==='batch'&&p.rank>=22&&p.rank<=50)||(m==='thousand'&&p.citations>=1000)||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='cross'&&p.cross)||(m==='withdrawn'&&/retract/i.test(p.notices))||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests?.length)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
  renderRows(rows)
 }
@@ -165,7 +191,7 @@ function years(){
  for(const year of [...new Set(items.map(p=>p.year))].sort())if(year.startsWith(d))el('year').add(new Option(year,year))
 }
 function choose(next){
- view=next;items=view==='cited'?cited:view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
+ focus='all';view=next;items=view==='cited'?cited:view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
  for(const btn of document.querySelectorAll('#views button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
  el('guide').hidden=view!=='reviews';
  if(view==='reviews'){
@@ -183,6 +209,7 @@ function choose(next){
  for(const d of [...new Set(items.map(p=>p.year.slice(0,3)))].sort())el('decade').add(new Option(d+'0s',d));
  years();
  el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="cross">0.05 crossings</option><option value="withdrawn">Retractions and replacements</option><option value="flags">Numerical flags</option><option value="refs">Reference differences</option><option value="none">Screened without matching statistics</option><option value="metadata">Metadata only</option><option value="excluded">Excluded records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option value="pooled">Pooled estimates</option><option value="change">Sensitive to row omission</option><option value="models">Model comparisons</option><option value="switch">Sensitive to model</option><option>RR</option><option>RD</option><option>Peto OR</option><option>MD</option><option>SMD</option>';
+ if(recent)el('mode').value='all';
  el('note').textContent=recent?currentNote:past?'Ordered by citations in the 2020–2025 sample. Only records with text could be screened for numbers. Amber rows are leads. A 0.05 crossing compares reported and ordinary unadjusted p-values after allowing for rounding. Adjustment, notation or extraction can explain a difference. Only selected records have context notes. Reference differences mark title word overlap below 50% or years more than one apart within this sample. Single citations cannot corroborate a record. Notice searches are incomplete.':'NICE review C. Fixed effect assumes one shared effect. Random effects allow it to vary across studies. Sensitivity means the 95% interval includes no effect in one analysis and excludes it in another. No effect is 1 for risk ratios (RR) and Peto odds ratios (OR), 0 for risk differences (RD) and mean differences (MD or standardized SMD). Year filters include pools with any matching row. Outcomes can repeat.';
  renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.filter(p=>!p.omissions).length,'trial rows'],[items.filter(p=>p.omissions).length,'pooled estimates'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
  if(view==='cited'){
@@ -195,7 +222,9 @@ function choose(next){
 for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>{location.hash=btn.dataset.view;choose(btn.dataset.view)};
 for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='decade')years();start=0;draw()};
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
-function route(){if(['#batch','#ranks51','#ranks76','#ranks101','#top100'].includes(location.hash)){
+function route(){if(location.hash==='#issues'){
+ choose('reviews');focus='risk';draw()
+}else if(['#batch','#ranks51','#ranks76','#ranks101','#top100'].includes(location.hash)){
  choose('cited');el('mode').value=location.hash.slice(1);draw()
 }else if(location.hash==='#models'){
  choose('trials');el('mode').value='switch';draw()

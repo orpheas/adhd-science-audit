@@ -74,3 +74,17 @@ python inspect_assets.py
 python report.py > summary.txt
 python explorer.py
 ```
+
+## Reading the explorer findings
+
+Open [potentially material review findings](explorer.html#issues) or use the finding filters within each tab. The counts reflect the current search and other filters. A paper can appear in multiple tabs. NICE counts estimates and individual rows. Do not sum tab counts as unique studies.
+
+Each label summarizes one finding for the displayed record. Open the record to check the scope, sources and other flags. Labels are navigation aids, not a systematic risk-of-bias assessment.
+
+* **Potentially material** identifies retracted or replaced records, selected findings that could change interpretation or reliance on a result, and NICE pooled intervals sensitive to model choice or row omission. A later citation may misstate a sound original result.
+* **Needs verification** includes unresolved arithmetic, notices and citation differences. Crossing .05 in a standard recalculation alone is insufficient to establish a material problem.
+* **Interpretation note** highlights limits, context or a resolved discrepancy.
+* **Checks matched** applies only to the numbers tested and the precision available.
+* **Not assessed** includes missing text, notice records and screens without applicable results or individual notes.
+
+[Finding rules and selected judgments](findings.js) prioritize retractions and notice records, then selected PMID-specific findings, then automated flags, notices and available evidence notes. The individual notes are selective. More issues may exist in any category. Rebuild with `python explorer.py` and check mobile interactions with `python check_findings_browser.py` using Playwright and Chromium.

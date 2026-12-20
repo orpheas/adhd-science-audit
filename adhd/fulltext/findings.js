@@ -1,0 +1,149 @@
+// Editorial judgments keyed by PMID. Each applies to the named result only.
+const judgments={
+ 9000892:['context','The proposed inhibition theory does not establish a single cause of ADHD.','The paper makes predictions that require independent testing.'],
+ 17541055:['context','The 5.29% prevalence estimate applies to children and adolescents.','Differences in diagnostic methods limit comparisons across countries and ages.'],
+ 16585449:['context','Only 154 of 3,199 survey participants received clinical reappraisals.','The prevalence estimate relies on calibration from this subset.'],
+ 15841682:['context','High overall accuracy masks about 31 missed cases per 100 affected people.','Sensitivity and overall accuracy use different denominators.'],
+ 16023516:['verify','An indexed erratum may affect the interpretation of this overview.','Check the corrected text before quoting the proposed mechanisms.'],
+ 30478444:['context','The large genetic study found little support for nine earlier candidate genes.','The findings limit how broadly the earlier associations can be applied.'],
+ 10591283:['context','Two thirds of the community-care group also received medication.','The trial compared care strategies. It cannot isolate years of continuous medication use.'],
+ 15950004:['context','The 76% heritability estimate describes population variation.','It cannot predict one person’s outcome.'],
+ 22976615:['context','The child and adult estimates cannot measure remission over time.','The studies assessed different groups with different methods.'],
+ 18024590:['context','The three-year difference in cortical maturation is a group estimate.','It cannot assign a three-year delay to a particular child.'],
+ 12003449:['risk','Estimated persistence changed from 5% to 46% depending on who reported symptoms.','The choice of informant materially changes the estimate. Both figures refer to the same follow-up.'],
+ 11211365:['context','The 12-point difference uses a secondary definition of treatment success.','The comparison uses a different outcome from the primary MTA analysis.'],
+ 7717410:['match','Both reported genetic association p-values reproduce after rounding.','Repeating the analysis with fewer diagnoses does not provide an independent replication.'],
+ 27866355:['context','All 20 surveys relied on a US model to estimate diagnoses.','The validity of country comparisons depends on how well this model transfers.'],
+ 11694667:['context','The abstract reports no difference between the two higher doses.','A claim of equivalence would require an appropriate margin and a sufficiently precise comparison.'],
+ 19625983:['match','All 12 sleep comparisons agree within rounding. One sits at p = .050.','The daytime sleepiness result could fall on either side of .05 before rounding.'],
+ 9065532:['verify','The groups were described as age-matched but their mean ages differed by two years.','Check the matching and adjustment methods before attributing structural differences to ADHD.'],
+ 27073011:['risk','The interval suggests an effect, but the reported p-value does not.','The estimate 0.06 falls below 0.18–0.29 and p = .63 conflicts with an interval above zero under the usual test. Verify the lower sign before claiming an association.'],
+ 30986731:['verify','A possible missing decimal leaves the diet estimate uncertain.','The abstract prints 044 as the lower limit for an odds ratio of 0.65. Verify the original interval before quoting the precision.'],
+ 35191798:['verify','The reported risk ratio exceeds its upper confidence limit.','The ratio is 1.43 against limits of 1.35–1.41. All values exceed 1, but the magnitude and precision need source verification.'],
+ 36977764:['context','The full-text interval crosses zero. The abstract has a sign discrepancy.','For total ADHD symptoms across 14 trials the table gives −0.01 to +0.25, p = .06. This supports the authors’ conclusion. Use the table for this outcome.','PMC10208955'],
+ 37576338:['context','Figure 3 supports a negative effect despite the sign mismatch in the text.','The plot gives −0.46 [−0.85, −0.07]. Reweighting the ten printed effects gives −0.458. Use the figure for this estimate.','PMC10415683/#F3'],
+ 39389122:['context','The flagged interval refers to autism. It does not assess ADHD.','The odds ratio of 1.34 exceeds the printed upper limit of 1.0 in a separate outcome. Exclude it from ADHD conclusions.'],
+ 40084538:['risk','The yoga interval suggests a decrease while the estimate is near zero.','The body repeats 0.01 [−0.50, −0.48] with p = .97. Figure 3 combines exercise types. Avoid using this subgroup result until the original analysis is verified.','PMC11907377'],
+ 40661882:['verify','Figure 9 repeats an interval that excludes its own estimate.','The estimate −0.14 falls outside −0.68 to −0.40. The sign is consistent but the size of the intensity difference remains uncertain.','PMC12256947'],
+ 41283992:['context','Reversing the printed limits resolves the mismatch. The direction holds.','The estimate −1.24 lies between −1.63 and −0.84. Both endpoints remain below zero.'],
+ 32686635:['context','Table 4 resolves the interval typo. The association still points downward.','At 60–90 days the table gives 0.51 [0.42, 0.61]. The prose ends the interval at 0.41. This observational comparison cannot establish prevention.','PMC7372158/#tab04'],
+ 36498210:['context','Table 3 confirms the direction of the association despite conflicting limits.','The table gives 1.79 [1.58, 2.02]. Both the table and prose place the interval above 1.','PMC9740780/#ijerph-19-16138-t003'],
+ 32337582:['verify','The unadjusted obesity estimate sits outside both printed limits.','The paper repeats 2.24 [2.12, 1.38]. The sibling comparison of 1.06 [0.82, 1.36] answers a different question.'],
+ 33384637:['risk','Some coefficients and odds ratios imply opposite directions.','In Table 2C, exp(−0.654) is 0.520 while the anxiety/depression row gives 1.923. Verify reference groups and model output before interpreting direction.','PMC7769943/#T5'],
+ 36297016:['verify','The review repeats a malformed lower bound from an earlier abstract.','Verify the value printed as 044 in PMID 30986731. Repetition adds no independent support.'],
+ 39850178:['verify','The review repeats a malformed lower bound from an earlier abstract.','Verify the value printed as 044 in PMID 30986731. Repetition adds no independent support.'],
+ 16420712:['risk','A later paper treats 65% as meeting full criteria. The original estimate was about 15%.','The concern applies to how the result was cited. Including partial remission changes the meaning of persistence.'],
+ 19738093:['risk','Five plotted slopes disagree in sign with the printed correlations.','The direction of the association needs verification before reuse. The archived figure and text disagree, and the correction’s scope remains open.','PMC2958516/#F3'],
+ 28219628:['verify','Missing decimal points may distort extracted brain-volume estimates.','Check the typeset tables and erratum before quoting the flagged effect sizes.'],
+ 24342384:['verify','The prevalence figures use different denominators. Rounding alone cannot reconcile them.','The weighted totals needed to resolve this gap are unavailable here.'],
+ 26504617:['context','A recalculated test differs, but both results remain below p = .01.','The standard calculation assumes independent observations. A different testing method could explain the gap.'],
+ 12509574:['risk','A larger follow-up review found no clear protective association.','Treat the earlier protection claim as uncertain. The later analysis separated outcomes and used a different study set.','PMC6688478'],
+ 22947230:['context','The 72% figure counts favorable outcomes across studies, including stability.','It cannot estimate the percentage of patients who improved.'],
+ 24231201:['risk','Positive effects are paired with entirely negative intervals.','Verify which direction the scales use before interpreting benefit or harm.'],
+ 26954373:['risk','Recalculation changes the inference about missing data.','Verify the test before using it to justify assumptions about missing observations.'],
+ 26321911:['verify','The reported probabilities fit paired t tests, despite the F labels.','The choice of test changes which side of .05 these results fall on. Confirm the label before interpreting significance.'],
+ 37479785:['risk','The imaging differences lost statistical significance in higher-quality datasets.','Across 129 white-matter studies, the conclusion depended on study selection. The restricted analysis alone cannot establish absence of a difference.'],
+ 27179355:['risk','Parents reported symptom improvement. Independent raters found no clear symptom change.','Across 16 preschool studies, the conclusion depends on who rated symptoms. Independent assessments did find improvement in negative parenting.'],
+ 35157020:['context','The mortality estimate varied substantially between studies.','The pooled relative risk was 2.13 [1.13, 4.02] across eight studies with I² = 98%. The authors rated confidence low.'],
+ 26928969:['context','A brief scale missed about 17% of cases at the studied cutoff.','Sensitivity was 0.83 and specificity 0.84. A screening score alone cannot establish a diagnosis.'],
+ 34958872:['context','No tool met both accuracy thresholds in the combined symptom analysis.','An area under the curve of 0.82 does not give the probability that a positive screen is correct.'],
+ 30790635:['context','The main analysis found no consistent regional imaging pattern.','Some narrower task analyses showed differences. The 96 studies do not establish a diagnostic scan.'],
+ 33492530:['context','The two genetic scores explained roughly 4% of variation.','Squaring the correlations gives 3.6% and 4.0%. This is distinct from overall heritability.'],
+ 35988304:['context','The genetic scores did not clearly predict persistence.','An association with diagnosis need not predict future symptoms. The pooled persistence estimate was OR 1.09, p = .62.'],
+ 29288161:['context','Family factors may contribute to the association with prenatal smoking.','The pooled odds ratio of 1.60 cannot establish causation from observational comparisons.'],
+ 33069318:['context','Repeated smoking estimates may reflect overlapping evidence.','The odds ratio of 1.60 also appears in PMID 29288161. Avoid counting it as independent replication.'],
+ 27554190:['context','The CBT estimate was smaller against active controls than waiting lists.','Both estimates favored CBT. Separate trial sets cannot establish that the estimates differ significantly.'],
+ 27663939:['context','The school completion finding describes an association with ADHD.','The odds ratio of 3.7 for failing to complete high school cannot estimate the effect of treatment.']
+};
+const labels={risk:'Potentially material',verify:'Needs verification',context:'Interpretation note',match:'Checks matched',none:'Not assessed'};
+const descriptions={
+ risk:'Could change the direction, statistical conclusion, or whether to rely on a specific result. Includes retractions and sensitivity findings. A flagged result alone does not invalidate a paper.',
+ verify:'A discrepancy, notice or source question needs verification. Its impact remains uncertain.',
+ context:'A limitation, interpretation point or resolved discrepancy. Read the finding before using the estimate.',
+ match:'The checks performed agreed within tolerance. Study quality and other results remain open.',
+ none:'No applicable numerical result or substantive review was available for this screen.'
+};
+function trialFinding(p){
+ const model=p.comparison?.changed==='1', omitted=p.omissions?.filter(r=>+r.changed)||[];
+ const changes=[];
+ if(model)changes.push('switching models');
+ if(omitted.length)changes.push('omitting a row');
+ if(changes.length)return ['risk','The interval’s inclusion of no effect changes after '+changes.join(' or ')+'.',
+  (model?'Fixed and random effects give different conclusions. ':'')+
+  (omitted.length?omitted.length+' of '+p.omissions.length+' omissions change the interval status. ':'')+
+  'The published numbers reproduce. This result is sensitive to the analysis choices.'];
+ return ['match','The estimate and interval reproduce within rounding.',
+  p.omissions?'No tested omission'+(p.comparison?' or model switch':'')+' changed the interval status.':'The printed group summaries reproduce this row. Bias and trial quality were outside this calculation.'];
+}
+function assess(p){
+ if(p.metric)return trialFinding(p);
+ const notice=p.notices||p.linked_notices||'';
+ if(p.status==='retracted'||/Retraction in|Retractedand republished/i.test(notice)){
+  const replaced=/republished/i.test(notice);
+  return ['risk',replaced?'The original was retracted and replaced.':'A retraction or withdrawal applies to this record.',replaced?'Use the replacement and check which version later articles cited.':'Exclude the withdrawn version from evidence summaries. Check the linked notice for the reason.'];
+ }
+ if(p.status==='notice'||/Retraction of|Expression of concern for/i.test(notice))
+  return ['none','This record is a publication notice.','Check the linked article to see which findings the notice affects.'];
+ if(judgments[p.pmid])return judgments[p.pmid];
+ if(p.cross&&['21463041','21451498','31658722','26379533'].includes(p.pmid))
+  return ['verify','The unadjusted test crosses .05, but the study used a different method.','The simple recalculation cannot establish that the published conclusion changes.'];
+ if(p.cross)return ['verify','A recalculated p-value crosses .05.', 'The ordinary unadjusted test changes the statistical conclusion. Verify the model and any adjustments before interpreting this as an error.'];
+ if(p.flags){
+  const example=p.tests?.find(t=>t[4]==='review');
+  const kind=example?.[1]||'';
+  const issue=kind==='exp(B)'?'An odds ratio differs from the exponentiated coefficient.':
+   kind.startsWith('p:')?'A reported probability differs from the standard test.':
+   p.tests?'An estimate appears outside its printed limits.':'Some reported numbers failed a consistency check.';
+  const print=example?.[2]||p.historical_tests?.find(row=>row[2].startsWith('review'))?.[1];
+  if(!example&&print) return ['verify','Check the reported result “'+print.slice(0,115)+'”.','The screen found a mismatch. Verify the source and analysis method before interpreting its impact.'];
+  return ['verify',issue,'Review the highlighted values against the source. Extraction, coding or statistical adjustments could explain the difference.'];
+ }
+ if(notice)return ['verify','A publication notice is linked to this record.','Verify the affected version and outcomes before relying on the result.'];
+ if(p.insight&&p.source!=='metadata'){
+  const sentences=p.insight.split(/(?<=[.!?]) (?=[A-Z])/);
+  const last=sentences.at(-1);
+  const line=/^(Compare|This |These |The companion|That |It |Their |They |The result |Both |For later|The comparison group|Independent replication|The distinction|Use, symptom|Age adjustment)/.test(last)?sentences[0]:last;
+  return ['context',line,p.insight];
+ }
+ if(p.refs)return ['verify','Citing papers disagree on the title or year.','Check the identity of the source. This discrepancy concerns citation details.'];
+ const count=p.tests?.length||p.historical_tests?.length;
+ if(count)return ['match',p.abstract!==undefined?'The checked estimates fall within their printed intervals.':'The numerical screen found no discrepancy in the matched values.',
+  'Only recognizable statistics were tested. These checks cannot rule out problems with design, bias or interpretation.'];
+ const unavailable=p.status==='FileNotFoundError'||p.abstract==='0'||['metadata','citation','excluded'].includes(p.source);
+ return ['none',unavailable?'No eligible text was available for this screen.':'No matching statistics were found for these checks.',
+ 'There is insufficient evidence here to judge whether a material issue exists.'];
+}
+function findingSummary(summary,p){
+ const [level,line]=p.finding;
+ const row=add(summary,'span');row.className='finding '+level;
+ add(row,'b',labels[level]);add(row,'span',line);
+}
+function findingDetail(a,p){
+ const [level,,why,source]=p.finding;
+ const panel=add(a,'section');panel.className='impact '+level;
+ add(panel,'b','What this means');
+ add(panel,'p',why||descriptions[level]);
+ if(source)link(panel,'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
+ if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
+ if(p.note)add(panel,'p',p.note);
+ const n=p.tests?.length||p.historical_tests?.length||0;
+ if(!p.metric){
+  const scope=p.tests?(p.status==='ok'?'Full text':'Index record'):p.source||(+p.abstract?'Abstract':'Index record');
+  add(panel,'div',scope+' · '+n+' automated checks · '+p.flags+' flagged');
+ }
+}
+let focus='all';
+function focusRows(rows){
+ const bar=el('focus');bar.replaceChildren();
+ const counts={all:rows.length};
+ for(const p of rows)counts[p.finding[0]]=(counts[p.finding[0]]||0)+1;
+ for(const [key,name] of Object.entries({all:'All findings',...labels})){
+  if(!counts[key]&&focus!==key&&key!=='all')continue;
+  const btn=add(bar,'button',name+'  '+(counts[key]||0).toLocaleString('en-US'));
+  btn.className=key;btn.setAttribute('aria-pressed',String(focus===key));
+  btn.onclick=()=>{focus=key;start=0;draw();bar.querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+ }
+ el('meaning').textContent=descriptions[focus]||'Potentially material findings could change how you use a result. Verification flags are unresolved. Matched checks cover only the numbers tested.';
+ return focus==='all'?rows:rows.filter(p=>p.finding[0]===focus);
+}
+for(const p of [...reviews,...earlier,...data,...plots])p.finding=assess(p);

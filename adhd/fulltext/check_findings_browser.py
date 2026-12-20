@@ -1,0 +1,34 @@
+"""Run directly with Playwright and Chromium after building explorer.html."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path='/usr/bin/chromium', args=['--no-sandbox'])
+    page = browser.new_page(viewport={'width': 375, 'height': 750})
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.set_content(Path(__file__).with_name('explorer.html').read_text())
+    page.evaluate("location.hash='issues'")
+    page.wait_for_selector('#focus .risk[aria-pressed=true]')
+    for view, query, level, phrase in [
+        ('reviews','39919144','risk','retraction'),
+        ('reviews','41406085','none','notice'),
+        ('reviews','36977764','context','crosses zero'),
+        ('cited','19738093','risk','slopes'),
+        ('cited','19625983','match','rounding'),
+        ('cited','12003449','risk','46%'),
+        ('history','26321911','verify','paired t'),
+        ('current','PMC7769943','risk','opposite'),
+        ('current','PMC7093768','risk','withdrawal'),
+        ('trials','','risk','interval')
+    ]:
+        page.click('[data-view='+view+']')
+        page.fill('#query', query)
+        page.click('#focus .'+level)
+        summary = page.locator('main summary').first
+        assert phrase in summary.inner_text(), (query,summary.inner_text())
+        summary.click()
+        page.wait_for_selector('details[open] .impact.'+level)
+        assert page.evaluate('document.body.scrollWidth') == 375
+    assert not errors, errors
+    browser.close()
