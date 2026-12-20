@@ -50,6 +50,15 @@ main summary:hover{color:#08665d}
     <section class="impact risk"><b>Material limitation · SPECT diagnostic accuracy</b>
     <p>The reported perfect classification has no documented independent patient test. The scan comparison below shows different activity patterns.
     <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md#material-limitation-in-a-spect-study">See the validation review and Table 1 recalculations</a>.</p></section>
+    <h3>Follow-up · 40 regional tests need clarification</h3>
+    <p>Using the published group sizes and assuming the spreads are standard deviations, none of the 40 F statistics in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T3">Table 3</a> reproduced within rounding. The left caudate gives 8.41 versus 3.9 printed. All 40 point estimates still meet the nominal .05 threshold. Regional sample sizes and model details could explain differences.</p>
+    <details><summary>Related SPECT papers · Where did the reference images come from?</summary>
+    <p>Seven matches across papers emerged from a separate 49-figure screen. Six involved recurring teaching illustrations. The seventh links two papers outside ADHD. Compare the left columns below. The healthy and normal-BMI images look very similar in both views. The 2020 text describes three men while its caption refers to averaging. The source of the reference images needs clarification.</p>
+    <div class="pair"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4488529/#pone.0129659.g003">2015 · Healthy control, Fig. 3</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7683049/#jad-77-jad200655-g006">2020 · Normal BMI, Fig. 6</a></div>
+    <p>Neither ADHD figure matched across papers. Three studies cite one control recruitment protocol. Participant overlap remains unknown.</p></details>
+    <details><summary>Laboratory panels · 231 blot and 218 microscopy comparisons</summary>
+    <p>The highest blot similarity involved two short actin strips. Similar lane shapes can produce a high score. Uncropped blots and original channels are needed to resolve possible reuse or splicing.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/SPECT.md">Read the follow-up with calculations and source links</a></p>
     <p>Boxes show where similar features clustered. Confidence refers to the explanation for each match.
     Select a figure to open its source. The original images are unchanged.</p>
     <input type="checkbox" id="hideboxes"><label for="hideboxes"> Hide comparison boxes</label><div><details open><summary>SPECT · Different uptake patterns, unresolved diagnostic accuracy<small>High confidence · Match #116</small></summary><p>The two grids share a layout. Frontal uptake differs in the sagittal slices. These are individual examples. The authors report 100% sensitivity and specificity for a post-hoc regional analysis of 1,006 ADHD cases and 129 healthy controls. No independent test sample is described. Table 1 also conflicts with the text on age and race. The paper does not establish perfect accuracy in new patients.</p><div class="pair"><figure><strong>Fig. 2 · ADHD</strong>
@@ -216,7 +225,7 @@ const rankedHeadlines={
  12411225:["context", "The atomoxetine safety observations cover six weeks."],
 };
 const judgments={
- 34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. See Image forensics for the scan comparison and recalculations.','PMC8653781/#T1'],
+ 34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. None of 40 Table 3 F statistics reproduced under ordinary one-way ANOVA with the stated group sizes and assumed SDs. All 40 central estimates remain nominally significant. See Image forensics for assumptions.','PMC8653781/#T1'],
  9000892:['context','The proposed inhibition theory does not establish a single cause of ADHD.','The paper makes predictions that require independent testing.'],
  17541055:['context','The 5.29% prevalence estimate applies to children and adolescents.','Differences in diagnostic methods limit comparisons across countries and ages.'],
  16585449:['context','Only 154 of 3,199 survey participants received clinical reappraisals.','The prevalence estimate relies on calibration from this subset.'],
