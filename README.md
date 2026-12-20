@@ -4,6 +4,8 @@
 
 [Medication trials and NICE evidence audit](adhd/medication/README.md)
 
+[MTA long-term follow-up audit](adhd/mta/README.md)
+
 Automated, reproducible scientific literature integrity auditing engine, cloud corpus pipeline, and public verification workbench.
 
 ## Architecture (v2)
