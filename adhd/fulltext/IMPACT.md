@@ -8,7 +8,15 @@ The top 100 ranged from 463 to 3,811 citations. We screened 20 full texts and 79
 
 All 13 automated flags came from [one brain-volume paper](https://pubmed.ncbi.nlm.nih.gov/28219628/) at rank 47. The archived tables include possible missing decimal points and reversed interval endpoints. A [published correction](https://pubmed.ncbi.nlm.nih.gov/28506628/) is linked. Whether it covers those specific entries remains unresolved. No flagged p-value in this subset met our rounding-aware threshold rule.
 
-[Individual evidence notes](impact_notes.json) cover the top 50. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
+[Individual evidence notes](impact_notes.json) cover the top 75. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
+
+## Additional checks for ranks 51–75
+
+These targeted calculations use published summary numbers. They are separate from the automated counts above and cannot check the underlying participant data.
+
+* [DAT1 family study, rank 53](https://pubmed.ncbi.nlm.nih.gov/7717410/). For one degree of freedom, the upper-tail probability is `erfc(sqrt(chi_square / 2))`. The two reported statistics, 7.51 and 7.29, give 0.00614 and 0.00693. Both agree with the abstract after rounding. The second analysis retains the same 49 ADHD families.
+* [Prospective substance outcomes, rank 55](https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/). The authors report that excluding Gignac et al. reduced the odds ratio for marijuana use disorder from 2.29 (95% CI 1.32–3.99) to 1.58 (1.16–2.14). Using `SE = ln(upper / lower) / 3.92` and a two-sided normal test on the log odds ratio gives approximate p-values of 0.00332 and 0.00341. Both round to the reported 0.003. The same rounded p-value masks a substantial difference in estimated magnitude. Odds ratios alone cannot give absolute risks.
+* [DSM-IV subtype stability, rank 57](https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/). The review reports 59% meeting criteria for any subtype and 35% for the original subtype at follow-up. The 24 percentage point difference shows how the definition of persistence affects the summary. Follow-up periods varied from five to nine years.
 
 ## Checking two US survey estimates
 
