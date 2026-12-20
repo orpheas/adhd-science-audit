@@ -1,5 +1,30 @@
 // Editorial judgments keyed by PMID. Each applies to the named result only.
 const rankedHeadlines={
+ 20385342:["context", "Referral patterns can change which girls appear in treatment studies."],
+ 16262992:["context", "The proposed link between timing and later cognitive control remains theoretical."],
+ 22474392:["context", "The proposed cognitive subgroups also occur among typically developing children."],
+ 15930054:["risk", "The comparison cannot establish that the brain activation pattern is specific to ADHD."],
+ 15950019:["context", "The 36.3% persistence estimate relied on adults recalling childhood ADHD."],
+ 23070149:["context", "The adult follow-up retained 65% of childhood cases and 76% of controls."],
+ 15950016:["match", "The reported reaction-time cycle of about 20 seconds fits the stated frequency."],
+ 10654654:["context", "Different diagnostic rules can change the mix of children studied."],
+ 31014101:["context", "Smaller differences in older groups cannot demonstrate individual catch-up."],
+ 18219621:["context", "The resting-state analysis had 39 participants despite measuring 90 brain regions."],
+ 22118249:["risk", "The MRI comparisons cannot establish that medication caused structural improvements."],
+ 9256586:["context", "The proposed anxiety and behavioral subtypes need direct treatment comparisons."],
+ 11431228:["context", "Teachers and parents reported different patterns of improvement with guanfacine."],
+ 23171097:["context", "Conviction rates were lower during medicated periods. Other circumstances could also change over time."],
+ 9821559:["context", "Medication response alone cannot identify the cause of ADHD."],
+ 11411784:["context", "Combining two tasks improved discrimination in the study sample."],
+ 11761287:["context", "The adolescents had both ADHD and oppositional defiant disorder."],
+ 19715181:["risk", "The neurofeedback benefit was less clear with blinded ratings or active controls."],
+ 27276220:["verify", "Seven imaging comparisons need a method check before their p-values can be interpreted."],
+ 17185283:["risk", "Adding the two exposure estimates gives 80,000 more cases than the joint model."],
+ 12547466:["context", "The two adult atomoxetine trials measured outcomes for ten weeks."],
+ 16774975:["match", "All six odds ratios fall inside their intervals. The DAT1 interval includes no association."],
+ 20159496:["context", "The three categories of emotional difficulty are a proposed framework."],
+ 20888040:["context", "The 2.09 rate ratio reproduces despite a small rounding difference in the control rate."],
+ 21300675:["match", "The reported 3.8-fold comparison is consistent with the rounded percentages."],
  22963644:["context", "Inherited and environmental risks can overlap."],
  30453134:["context", "The adult guidance draws partly on expert consensus."],
  18174822:["context", "The 35% figure is the high end of a range for college-age participants."],
@@ -159,7 +184,8 @@ function findingDetail(a,p){
  add(panel,'p',why||descriptions[level]);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
- if(p.note)add(panel,'p',p.note);
+ if(p.pmid==='19715181')link(panel,'Compare the randomized-trial review','https://pubmed.ncbi.nlm.nih.gov/27238063/');
+ if(p.note&&p.pmid!=='27276220')add(panel,'p',p.note);
  const n=p.tests?.length||p.historical_tests?.length||0;
  if(!p.metric){
   const scope=p.tests?(p.status==='ok'?'Full text':'Index record'):p.source||(+p.abstract?'Abstract':'Index record');
