@@ -27,6 +27,12 @@ payload=json.dumps(list(papers.values()),ensure_ascii=False,separators=(',',':')
 import csv
 archive={r['pmid']:r for r in read('history')}
 notes=json.loads(Path('context.json').read_text())
+insights=json.loads(Path('impact_notes.json').read_text())
+for row in read('impact'):
+    key=row['pmid']
+    archive[key].update(rank=int(row['rank']),citations=int(row['citations']))
+    if key in insights:
+        archive[key]['insight']=insights[key]
 for row in read('reference_flags'):
     archive[row['pmid']].setdefault('refs',[]).append([row[k] for k in ('pmc','reason','year','title')])
 for row in read('older_coverage'):

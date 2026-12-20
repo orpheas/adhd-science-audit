@@ -1,5 +1,7 @@
 # ADHD research before 2020
 
+[Most cited papers and citation tracing](IMPACT.md)
+
 The [explorer](explorer.html) opens on **10,555 distinct PubMed IDs from 1971–2019** cited in the 1,926-paper full-text sample. Search by author, title, journal, PubMed ID or citing PMC ID. Select a decade to narrow the year menu. Open a record to see the original PubMed link, papers citing it in our sample, available checks and any notices retrieved. The second view contains older trial comparisons. The third preserves the 2020–2025 audit.
 
 ## How to read the index

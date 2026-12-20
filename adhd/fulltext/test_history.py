@@ -136,3 +136,19 @@ class HistoryTests(unittest.TestCase):
                 self.assertAlmostEqual(result[model+'_'+field],float(p[key]),delta=.005)
         changed={r['figure'] for r in records if r['changed']=='1'}
         self.assertEqual(changed,{'137','153','181','187','196','217'})
+
+    def test_citation_ranking(self):
+        import json
+        from pathlib import Path
+        rows=read('impact')
+        self.assertEqual(len(rows),10555)
+        self.assertEqual({r['pmid'] for r in rows},{r['pmid'] for r in read('history')})
+        self.assertEqual(rows,sorted(rows,key=lambda r:(-int(r['citations']),r['pmid'])))
+        notes=json.loads(Path(__file__).with_name('impact_notes.json').read_text())
+        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['citations'])>=1000})
+        self.assertEqual(sum(int(r['checks']) for r in rows[:100]),507)
+        self.assertEqual(sum(bool(r['notices']) for r in rows[:100]),7)
+        self.assertEqual({r['pmid'] for r in rows[:100] if int(r['flags'])},{'28219628'})
+        pairs=read('impact_trace')
+        self.assertEqual(len({(r['pmid'],r['citing_pmc']) for r in pairs}),401)
+        self.assertEqual(sum(bool(r['candidate_paragraphs']) for r in pairs if r['pmid']=='16420712'),34)

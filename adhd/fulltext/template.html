@@ -12,7 +12,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 </style>
 <small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
 <h1>ADHD research explorer</h1>
-<nav id="views"><button data-view="reviews">Paper reviews</button><button data-view="history">Earlier papers · 1971–2019</button>
+<nav id="views"><button data-view="reviews">Paper reviews</button><button data-view="cited">Most cited · Top 100</button><button data-view="history">Earlier papers · 1971–2019</button>
 <button data-view="trials">NICE comparisons · 1980–2017</button>
 <button data-view="current">Full texts · 2020–2025</button></nav>
 <div id="stats"></div>
@@ -34,6 +34,7 @@ const reviews=/*REVIEWS*/;
 const data=/*DATA*/;
 const el=id=>document.getElementById(id), add=(parent,tag,text='')=>{let n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
 const [earlier,plots]=/*OLDER*/;
+const cited=earlier.filter(p=>p.rank<=100).sort((a,b)=>a.rank-b.rank);
 const currentNote=el('note').textContent;
 const currentOptions=el('mode').innerHTML;
 let view,items;
@@ -110,10 +111,10 @@ function olderRow(main,p){
   link(a,'NICE review C · page '+p.page,'https://www.nice.org.uk/guidance/ng87/evidence/c-pharmacological-efficacy-and-sequencing-pdf-4783686303#page='+p.page);
   return
  }
- const title=add(box,'summary',p.title);
+ const title=add(box,'summary',(view==='cited'?'#'+p.rank+' · '+p.citations.toLocaleString('en-US')+' citations · ':'')+p.title);
  if(view==='reviews'){
   add(title,'span',[p.year,'PMID '+p.pmid,p.topics,+p.abstract?p.checks+' interval checks':'No abstract',p.flags?p.flags+' flagged':'',p.notices?'linked notice':''].filter(Boolean).join(' · '));
- }else add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':(['abstract','full text'].includes(p.source)?'no matching statistics':'no numerical screen'),p.flags?p.flags+' flagged':'',p.cross?'0.05 crossing':'',p.note?'context note':'',p.refs?'reference differences':''].filter(Boolean).join(' · '));
+ }else add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,view==='history'?p.citations+' Europe PMC citations':'',p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':(['abstract','full text'].includes(p.source)?'no matching statistics':'no numerical screen'),p.flags?p.flags+' flagged':'',p.cross?'0.05 crossing':'',p.note?'context note':'',p.refs?'reference differences':''].filter(Boolean).join(' · '));
  const a=add(box,'article');
  link(a,'Open PubMed record','https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/');
  if(p.notices){
@@ -126,6 +127,11 @@ function olderRow(main,p){
  }
  if(p.pmc)link(a,'View PMC record','https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/');
  for(const ref of p.references||[])add(a,'p',ref);
+ if(p.insight)add(a,'p','Evidence note · '+p.insight);
+ if(p.pmid==='16420712'){
+  link(a,'Later use of 65%','https://pmc.ncbi.nlm.nih.gov/articles/PMC9849696/');
+  link(a,'Comparison of definitions','https://pmc.ncbi.nlm.nih.gov/articles/PMC7612406/');
+ }
  if(p.note)add(a,'p','Source context · '+p.note);
  if(p.refs){
   add(a,'b','Differences across citations');
@@ -150,8 +156,8 @@ function draw(){
  if(view==='current')return drawRecent();
  const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
  const rows=items.filter(p=>(p.years||p.year).split(' ').some(y=>(!year||y===year)&&(!d||y.startsWith(d)))&&
- (view==='reviews'?[p.title,p.pmid,p.topics,p.doi]:view==='history'?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
- &&(m==='all'||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='cross'&&p.cross)||(m==='withdrawn'&&/retract/i.test(p.notices))||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests?.length)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
+ (view==='reviews'?[p.title,p.pmid,p.topics,p.doi]:(view==='history'||view==='cited')?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
+ &&(m==='all'||(m==='thousand'&&p.citations>=1000)||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='cross'&&p.cross)||(m==='withdrawn'&&/retract/i.test(p.notices))||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests?.length)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
  renderRows(rows)
 }
 function years(){
@@ -159,7 +165,7 @@ function years(){
  for(const year of [...new Set(items.map(p=>p.year))].sort())if(year.startsWith(d))el('year').add(new Option(year,year))
 }
 function choose(next){
- view=next;items=view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
+ view=next;items=view==='cited'?cited:view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
  for(const btn of document.querySelectorAll('#views button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
  el('guide').hidden=view!=='reviews';
  if(view==='reviews'){
@@ -170,7 +176,7 @@ function choose(next){
   renderStats([[items.length,'review candidates'],[items.filter(p=>+p.abstract).length,'abstracts screened'],[items.reduce((n,p)=>n+(+p.checks),0),'intervals checked'],[items.reduce((n,p)=>n+p.flags,0),'intervals flagged']]);
   start=0;draw();return
  }
- const recent=view==='current',past=view==='history';
+ const recent=view==='current',past=view==='history'||view==='cited';
  el('query').value='';el('query').placeholder=recent?'Search title, ID or funder':past?'Search title, author, journal or ID':'Search study, drug or outcome';
  el('query').setAttribute('aria-label',el('query').placeholder);
  el('decade').hidden=recent;el('decade').replaceChildren(new Option('All decades',''));
@@ -179,6 +185,11 @@ function choose(next){
  el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="cross">0.05 crossings</option><option value="withdrawn">Retractions and replacements</option><option value="flags">Numerical flags</option><option value="refs">Reference differences</option><option value="none">Screened without matching statistics</option><option value="metadata">Metadata only</option><option value="excluded">Excluded records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option value="pooled">Pooled estimates</option><option value="change">Sensitive to row omission</option><option value="models">Model comparisons</option><option value="switch">Sensitive to model</option><option>RR</option><option>RD</option><option>Peto OR</option><option>MD</option><option>SMD</option>';
  el('note').textContent=recent?currentNote:past?'Ordered by citations in the 2020–2025 sample. Only records with text could be screened for numbers. Amber rows are leads. A 0.05 crossing compares reported and ordinary unadjusted p-values after allowing for rounding. Adjustment, notation or extraction can explain a difference. Only selected records have context notes. Reference differences mark title word overlap below 50% or years more than one apart within this sample. Single citations cannot corroborate a record. Notice searches are incomplete.':'NICE review C. Fixed effect assumes one shared effect. Random effects allow it to vary across studies. Sensitivity means the 95% interval includes no effect in one analysis and excludes it in another. No effect is 1 for risk ratios (RR) and Peto odds ratios (OR), 0 for risk differences (RD) and mean differences (MD or standardized SMD). Year filters include pools with any matching row. Outcomes can repeat.';
  renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.filter(p=>!p.omissions).length,'trial rows'],[items.filter(p=>p.omissions).length,'pooled estimates'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
+ if(view==='cited'){
+  el('mode').replaceChildren(...[['Top 100','all'],['1,000+ citations','thousand'],['Linked notices','notices'],['With numerical checks','intervals'],['Numerical flags','flags'],['Full text screened','full text']].map(([label,key])=>new Option(label,key)));
+  el('note').textContent='Ranked within 10,555 papers from 1971–2019 by Europe PMC citation counts captured in December 2026. Counts vary by database and favor older work. Open a record for source links and checks. Papers with 1,000+ citations have evidence or availability notes. A flag needs verification.';
+  renderStats([[items.length,'ranked papers'],[items.filter(p=>p.citations>=1000).length,'with 1,000+ citations'],[items.filter(p=>p.historical_tests).length,'with numerical checks'],[items.filter(p=>p.notices).length,'with notices']]);
+ }
  start=0;draw()
 }
 for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>{location.hash=btn.dataset.view;choose(btn.dataset.view)};
@@ -186,6 +197,6 @@ for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='de
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
 function route(){if(location.hash==='#models'){
  choose('trials');el('mode').value='switch';draw()
-}else choose(['history','trials','current'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
+}else choose(['history','cited','trials','current'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
 window.onhashchange=route;route()
 </script></html>
