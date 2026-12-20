@@ -32,12 +32,21 @@ for row in read('reference_flags'):
 for row in read('older_coverage'):
     p=archive[row['pmid']]
     p.update(row)
+    p.pop('sha256',None)
     p['note']=notes.get(row['pmid'],'')
+for row in read('linked'):
+    if not row['linked_pmid']:
+        archive[row['pmid']].setdefault('references',[]).append(row['reference'])
+ranges={(r['pmid'],r['location'],r['printed']):r for r in read('thresholds')}
 for row in read('older_checks'):
     p=archive[row['pmid']]
     result=row['status']
     if row['metric'].startswith('p:'):
         result+=' · recalculated p = '+row['estimate_or_recomputed_p']
+    t=ranges.get((row['pmid'],row['location'],row['printed']))
+    if t:
+        p['cross']=True
+        result='review · 0.05 crossing · unadjusted p range '+t['p_min']+' to '+t['p_max']
     p.setdefault('historical_tests',[]).append([row['location'],row['printed'],result])
 for p in archive.values():
     tests=p.get('historical_tests',[])
