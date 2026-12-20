@@ -1,5 +1,7 @@
 # Audit Science (`audit.science`)
 
+[Cross-study audit of ADHD drug trials and six reviews](adhd/cohort/README.md)
+
 [ADHD trial pilot and replication instructions](adhd/README.md)
 
 [Medication trials and NICE evidence audit](adhd/medication/README.md)

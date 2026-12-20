@@ -1,0 +1,4 @@
+Industry vs other posted [[94, 55], [45, 45]] Fisher p 0.0581
+Industry vs other linked [[104, 45], [49, 41]] Fisher p 0.0185
+All classifiable linked [[63, 14], [10, 7]] Fisher p 0.0543
+One p-value linked [[38, 8], [7, 4]] Fisher p 0.2185
