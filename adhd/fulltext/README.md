@@ -1,5 +1,7 @@
 # ADHD full-text audit | 2020–2025
 
+[Browse the historical extension, 1971–2019](HISTORY.md)
+
 [Open the searchable report](explorer.html) · [Coverage by paper](coverage.csv) · [Summary counts](summary.txt) · [Linked notices](notices.csv)
 
 **1,926 papers were analyzed.** We checked 12,511 reported numbers across 651 papers. The other 1,275 analyzed papers had no numerical match for these specific tests. The screen identified 532 entries in 189 papers for review. These are candidates, not an estimate of research errors. Repeated mentions of the same result can contribute multiple entries.

@@ -1,5 +1,7 @@
 # Audit Science (`audit.science`)
 
+[Historical index and older trial comparisons](adhd/fulltext/HISTORY.md)
+
 [Full-text audit and searchable results](adhd/fulltext/README.md)
 
 [Six-area review and interval audit](adhd/reviews/README.md)

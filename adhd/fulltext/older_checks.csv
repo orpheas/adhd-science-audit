@@ -1,0 +1,1400 @@
+pmid,location,metric,printed,estimate_or_recomputed_p,low,high,status
+10350032,abstract,p:z,"z = 2.4,p < 0.02",0.016395,,,compatible
+19625983,abstract,p:z,"z = 6.94, p <.001",0.0,,,compatible
+19625983,abstract,p:z,"z = 9.38, p <.001",0.0,,,compatible
+19625983,abstract,p:z,"z = 2.15, p =.031",0.031555,,,compatible
+19625983,abstract,p:z,"z = 5.19, p <.001",0.0,,,compatible
+19625983,abstract,p:z,"z = 2.05, p =.040",0.040364,,,compatible
+19625983,abstract,p:z,"z = 1.96, p =.050",0.049996,,,compatible
+19625983,abstract,p:z,"z = 3.44, p =.001",0.000582,,,compatible
+19625983,abstract,p:z,"z = 2.43, p =.015",0.015099,,,compatible
+19625983,abstract,p:z,"z = 3.47, p =.001",0.00052,,,compatible
+19625983,abstract,p:z,"z = 2.26, p =.024",0.023821,,,compatible
+19625983,abstract,p:z,"z = 2.85, p =.004",0.004372,,,compatible
+19625983,abstract,p:z,"z = 6.37, p <.001",0.0,,,compatible
+19738093,paragraph 19,r,"r=0.35; 95% CI, 0.15-0.52",0.35,0.15,0.52,inside
+19738093,paragraph 19,r,"r = 0.35; 95% CI, 0.14-0.52",0.35,0.14,0.52,inside
+19738093,paragraph 19,r,"r = 0.32; 95% CI, 0.11-0.50",0.32,0.11,0.5,inside
+19738093,paragraph 19,r,"r=0.31; 95% CI, 0.10-0.49",0.31,0.1,0.49,inside
+19318991,paragraph 8,p:chi2,"X2(1) = 14.82, p<.001",0.000118,,,compatible
+17768285,abstract,AOR,"AOR, 0.3; 95% CI, 0.1-0.8",0.3,0.1,0.8,inside
+17768285,abstract,AOR,"AOR, 3.4; 95% CI, 1.3-9.1",3.4,1.3,9.1,inside
+12365958,abstract,p:F,"F(1,280) = 8.30, P =.004",0.004271,,,compatible
+12365958,abstract,p:F,"F(1,280) = 12.29, P =.001",0.00053,,,compatible
+12365958,abstract,p:F,"F( 2,288) = 8.97, P<.001",0.000166,,,compatible
+19393254,paragraph 13,p:F,"F(2,104)=5.9, p = .008",0.00374,,,review
+19393254,paragraph 13,p:F,"F(2,104)=5.0, p=.01",0.008447,,,compatible
+19393254,paragraph 13,p:F,"F(1,52)=6.1, p=.02",0.016837,,,compatible
+19393254,paragraph 13,p:F,"F(1,52)=1.2, p=.27",0.27837,,,review
+19393254,paragraph 13,p:F,"F(1,52)=6.3, p=.01",0.015225,,,review
+19393254,paragraph 13,p:F,"F(1,52)=7.1, p=.01",0.010242,,,compatible
+19393254,paragraph 13,p:F,"F(1,52)=2.5, p=.11",0.11991,,,review
+19393254,paragraph 14,p:F,"F(2,104)=3.91, p=.03",0.023053,,,review
+19393254,paragraph 14,p:F,"F(2,104)=3.6, p=.04",0.030781,,,review
+19393254,paragraph 15,p:F,"F(1,77) = 8.34, p=.005",0.005033,,,compatible
+19393254,paragraph 18,p:F,"F(1,62)=4.2, p=.04",0.044661,,,compatible
+19393254,paragraph 18,p:F,"F(1,62)=7.0, p=.01",0.010316,,,compatible
+19393254,paragraph 18,p:F,"F(1,62)=5.8, p=.02",0.019013,,,compatible
+19285351,paragraph 30,p:F,"F(2,51)=6.38, P<0.005",0.003366,,,compatible
+19285351,paragraph 30,p:chi2,"χ2 (2, N=54) = 14.52, P<0.05",0.000703,,,compatible
+19285351,paragraph 33,p:F,"F(6,56)=3.99, P<0.005",0.002151,,,compatible
+19285351,paragraph 33,p:F,"F(2,51) = 5.33, P<0.01",0.007906,,,compatible
+19285351,paragraph 33,p:F,"F(2,51) = 4.59, P<0.01",0.01469,,,compatible
+19285351,paragraph 33,p:F,"F(2,51)=5.36, P<0.01",0.007712,,,compatible
+19285351,paragraph 33,p:F,"F(2,34)=6.20, P<0.01",0.005062,,,compatible
+19285351,paragraph 34,p:F,"F(6,92) = 2.67, P< 0.05",0.019621,,,compatible
+19285351,paragraph 34,p:F,"F(2,48)=4.72, P<0.05",0.013448,,,compatible
+19285351,paragraph 34,p:F,"F(2,48)=3.95, P<0.05",0.025817,,,compatible
+19285351,paragraph 34,p:F,"F(2,48)=3.97, P<0.05",0.025378,,,compatible
+19285351,paragraph 34,p:F,"F(2,48)=3.95, P<0.01",0.025817,,,review
+19285351,paragraph 34,p:F,"F(2,48)=3.97, P<0.05",0.025378,,,compatible
+19285351,paragraph 34,p:F,"F(2,51)=4.72, P<0.05",0.01316,,,compatible
+19285351,paragraph 35,p:F,"F(6,54) = 3.18, P<0.01",0.009576,,,compatible
+19285351,paragraph 35,p:F,"F(2,33)=7.56, P<0.01",0.001982,,,compatible
+19285351,paragraph 36,p:F,"F(6,56) = 1.73, P>0.05",0.130944,,,compatible
+19285351,paragraph 37,p:F,"F(4,58) = 2.38, P>0.05",0.062014,,,compatible
+19285351,paragraph 38,p:F,"F(4,98) = 4.63, P<0.01",0.001821,,,compatible
+19285351,paragraph 38,p:F,"F(2,50)=8.28, P<0.001",0.000783,,,compatible
+19285351,paragraph 38,p:F,"F(2,50)=5.58, P<0.01",0.006495,,,compatible
+19285351,paragraph 38,p:F,"F(2,50)=8.28, P<0.001",0.000783,,,compatible
+19285351,paragraph 38,p:F,"F(2,50)=5.58, P<0.01",0.006495,,,compatible
+19285351,paragraph 40,p:F,"F(4,98) = 3.81, P = 0.006",0.006377,,,compatible
+19285351,paragraph 40,p:F,"F(4, 82)=2.24, P=0.07",0.071749,,,compatible
+19285351,paragraph 40,p:F,"F(4,98) = 4.63, P<0.0001",0.001821,,,compatible
+19285351,paragraph 40,p:F,"F(4,82) = 4.241, P=0.004",0.003601,,,compatible
+19281801,paragraph 10,p:t,"t(23) = 1.87, p < 0.09",0.074266,,,compatible
+19281801,paragraph 14,p:F,"F(1,23) = 31.83, p < 0.001",1e-05,,,compatible
+19281801,paragraph 14,p:F,"F(1,23) = 4.96, p = 0.03",0.036013,,,review
+19281801,paragraph 14,p:F,"F(1,23) = 6.80, p = 0.01",0.015737,,,review
+19281801,paragraph 14,p:F,"F(1,23) = 6.52, p = 0.01",0.017763,,,review
+19281801,paragraph 14,p:F,"F(1,23) = 11.87, p < 0.001",0.002203,,,compatible
+19281801,paragraph 16,p:r,"r(25) = 0.53, p = 0.007",0.004463,,,review
+19281801,paragraph 16,p:r,"r(12) = 0.73, p < 0.008",0.003035,,,compatible
+19281801,paragraph 16,p:r,"r(12) = -0.59, p = 0.05",0.026354,,,review
+19281801,paragraph 17,p:r,"r(25) = 0.52, p = 0.008",0.005432,,,review
+19281801,paragraph 17,p:r,"r(12) = 0.59, p = 0.05",0.026354,,,review
+19281801,paragraph 18,p:r,"r(25) = -0.42, p = 0.04",0.029175,,,review
+18837591,paragraph 24,p:chi2,"χ2 (488) = 8.03, p <.01",1.0,,,review
+18837591,paragraph 24,p:chi2,"χ2 (488) = 2.15, p =.14",1.0,,,review
+18837591,paragraph 31,p:chi2,"χ2 (14) = 40.28, p <.01",0.000231,,,compatible
+19564285,table 2 row 3 cell 5,CI candidate,"0.69 (0.55, 0.82)",0.69,0.55,0.82,inside
+19564285,table 2 row 3 cell 6,CI candidate,"0.24 (0.15, 0.37)",0.24,0.15,0.37,inside
+19564285,table 2 row 4 cell 5,CI candidate,"0.67 (0.53, 0.81)",0.67,0.53,0.81,inside
+19564285,table 2 row 4 cell 6,CI candidate,"0.22 (0.14, 0.34)",0.22,0.14,0.34,inside
+19564285,table 2 row 5 cell 5,CI candidate,"0.60 (0.47, 0.75)",0.6,0.47,0.75,inside
+19564285,table 2 row 5 cell 6,CI candidate,"0.07 (0.03, 0.19)",0.07,0.03,0.19,inside
+19564285,table 2 row 6 cell 5,CI candidate,"0.88 (0.78, 0.95)",0.88,0.78,0.95,inside
+19564285,table 2 row 6 cell 6,CI candidate,"0.40 (0.25, 0.58)",0.4,0.25,0.58,inside
+19564285,table 2 row 7 cell 5,CI candidate,"0.42 (0.27, 0.61)",0.42,0.27,0.61,inside
+19564285,table 2 row 7 cell 6,CI candidate,"0.20 (0.12, 0.32)",0.2,0.12,0.32,inside
+19564285,table 2 row 8 cell 5,CI candidate,"0.63 (0.51, 0.75)",0.63,0.51,0.75,inside
+19564285,table 2 row 8 cell 6,CI candidate,"0.26 (0.16, 0.40)",0.26,0.16,0.4,inside
+19564285,paragraph 18,p:t,"t (138) = 3.1, p<0.01",0.002346,,,compatible
+17537284,table 2 row 3 cell 2,CI candidate,0.33 (0.26-0.40),0.33,0.26,0.4,inside
+17537284,table 2 row 3 cell 3,CI candidate,0.12 (0.02-0.22),0.12,0.02,0.22,inside
+17537284,table 2 row 4 cell 2,CI candidate,0.32 (0.19-0.47),0.32,0.19,0.47,inside
+17537284,table 2 row 4 cell 3,CI candidate,0.22 (0.07-0.37),0.22,0.07,0.37,inside
+17537284,table 2 row 6 cell 2,CI candidate,0.40 (0.32-0.47),0.4,0.32,0.47,inside
+17537284,table 2 row 6 cell 3,CI candidate,0.13 (0.04-0.21),0.13,0.04,0.21,inside
+17537284,table 2 row 7 cell 2,CI candidate,0.41 (0.29-0.53),0.41,0.29,0.53,inside
+17537284,table 2 row 7 cell 3,CI candidate,0.21 (0.09-0.34),0.21,0.09,0.34,inside
+17537284,table 2 row 9 cell 2,CI candidate,0.39 (0.32-0.47),0.39,0.32,0.47,inside
+17537284,table 2 row 9 cell 3,CI candidate,0.11 (0.04-0.19),0.11,0.04,0.19,inside
+17537284,table 2 row 10 cell 2,CI candidate,0.41 (0.30-0.52),0.41,0.3,0.52,inside
+17537284,table 2 row 10 cell 3,CI candidate,0.19 (0.08-0.30),0.19,0.08,0.3,inside
+17537284,paragraph 7,p:t,"t(201)=-2.00, p=0.05",0.046846,,,compatible
+17537284,paragraph 7,p:t,"t(201)=1.66, p=0.10",0.098474,,,compatible
+17537284,paragraph 7,p:chi2,"χ2(1)=19.63, p<0.001",9e-06,,,compatible
+17537284,paragraph 23,p:t,"t(176)=-4.65, p<0.001",6e-06,,,compatible
+17537284,paragraph 23,p:t,"t(179)=-4.51, p<0.001",1.2e-05,,,compatible
+17537284,paragraph 23,p:t,"t(176)=-5.92, p<0.001",0.0,,,compatible
+17537284,paragraph 23,p:t,"t(179)=-5.48, p<0.001",0.0,,,compatible
+17537284,paragraph 23,p:t,"t(176)=-5.96, p<0.001",0.0,,,compatible
+17537284,paragraph 23,p:t,"t(179)=-5.33, p<0.001",0.0,,,compatible
+17537284,paragraph 23,p:t,"t(173)=-3.55, p<0.001",0.000496,,,compatible
+17537284,paragraph 23,p:t,"t(173)=-5.24, p<0.001",0.0,,,compatible
+17537284,paragraph 23,p:t,"t(173)=-5.52, p<0.001",0.0,,,compatible
+17537284,paragraph 24,p:t,"t(176)=1.41, p=0.16",0.160304,,,compatible
+17537284,paragraph 24,p:t,"t(176)=-3.93, p<0.001",0.000122,,,compatible
+17537284,paragraph 25,p:t,"t(225)=20.27, p<0.001",0.0,,,compatible
+17537284,paragraph 25,p:t,"t(225)=13.30, p<0.001",0.0,,,compatible
+17537284,paragraph 25,p:t,"t(225)=11.96, p<0.001",0.0,,,compatible
+17537284,paragraph 25,p:t,"t(225)=5.16, p<0.001",1e-06,,,compatible
+17537284,paragraph 25,p:t,"t(225)=5.44, p<0.001",0.0,,,compatible
+17537284,paragraph 25,p:t,"t(225)=1.48, p=0.14",0.140272,,,compatible
+17537284,paragraph 25,p:t,"t(225)=-3.57, p<0.001",0.000436,,,compatible
+17537284,paragraph 25,p:t,"t(225)=-2.50, p<0.02",0.013133,,,compatible
+17537284,paragraph 25,p:t,"t(225)=-1.64, p=0.10",0.102402,,,compatible
+17537284,paragraph 26,p:t,"t(183)=-1.98, p<0.05",0.049202,,,compatible
+16774975,abstract,OR,"OR=1.34, 95% CI 1.23-1.45",1.34,1.23,1.45,inside
+16774975,abstract,OR,"OR=1.68, 95% CI 1.17-2.41",1.68,1.17,2.41,inside
+16774975,abstract,OR,"OR=1.34, 95% CI 1.21-1.49",1.34,1.21,1.49,inside
+16774975,abstract,OR,"OR=0.90, 95% CI 0.84-0.97",0.9,0.84,0.97,inside
+16774975,abstract,OR,"OR=0.57, 95% CI 0.34-0.96",0.57,0.34,0.96,inside
+16774975,abstract,OR,"OR=1.04, 95% CI 0.98-1.11",1.04,0.98,1.11,inside
+16539793,table 5 row 5 cell 2,CI candidate,8.7 (7.7-9.7),8.7,7.7,9.7,inside
+16539793,table 5 row 5 cell 3,CI candidate,3.0 (2.4-3.8),3.0,2.4,3.8,inside
+16539793,table 5 row 6 cell 2,CI candidate,3.1 (2.5-3.7),3.1,2.5,3.7,inside
+16539793,table 5 row 10 cell 2,CI candidate,4.7 (3.9-5.6),4.7,3.9,5.6,inside
+16539793,table 5 row 11 cell 2,CI candidate,7.5 (6.6-8.5),7.5,6.6,8.5,inside
+16539793,table 5 row 11 cell 3,CI candidate,1.7 (1.3-2.1),1.7,1.3,2.1,inside
+16539793,table 5 row 15 cell 2,CI candidate,3.3 (2.6-4.3),3.3,2.6,4.3,inside
+16539793,table 5 row 16 cell 2,CI candidate,7.1 (6.3-8.1),7.1,6.3,8.1,inside
+16539793,table 5 row 16 cell 3,CI candidate,2.2 (1.7-3.0),2.2,1.7,3.0,inside
+16539793,table 5 row 17 cell 2,CI candidate,5.3 (4.1-6.9),5.3,4.1,6.9,inside
+16539793,table 5 row 17 cell 3,CI candidate,1.6 (1.1-2.4),1.6,1.1,2.4,inside
+16539793,table 5 row 22 cell 2,CI candidate,6.9 (5.9-8.1),6.9,5.9,8.1,inside
+16539793,table 5 row 22 cell 3,CI candidate,1.3 (1.1-1.6),1.3,1.1,1.6,inside
+16539793,table 5 row 23 cell 2,CI candidate,5.4 (4.7-6.2),5.4,4.7,6.2,inside
+16539793,table 5 row 24 cell 2,CI candidate,9.4 (6.3-13.7),9.4,6.3,13.7,inside
+16539793,table 5 row 24 cell 3,CI candidate,1.8 (1.2-2.8),1.8,1.2,2.8,inside
+16539793,table 5 row 28 cell 2,CI candidate,5.3 (4.5-6.4),5.3,4.5,6.4,inside
+16539793,table 5 row 29 cell 2,CI candidate,6.2 (5.5-7.1),6.2,5.5,7.1,inside
+16539793,table 5 row 29 cell 3,CI candidate,1.2 (0.9-1.5),1.2,0.9,1.5,inside
+16539793,table 5 row 33 cell 2,CI candidate,5.3 (3.8-7.4),5.3,3.8,7.4,inside
+16539793,table 5 row 33 cell 3,CI candidate,1.0 (0.7-1.4),1.0,0.7,1.4,inside
+16539793,table 5 row 34 cell 2,CI candidate,7.6 (6.4-9.0),7.6,6.4,9.0,inside
+16539793,table 5 row 34 cell 3,CI candidate,1.4 (1.1-1.8),1.4,1.1,1.8,inside
+16539793,table 5 row 35 cell 2,CI candidate,5.5 (4.8-6.2),5.5,4.8,6.2,inside
+16539793,table 6 row 7 cell 2,CI candidate,22.5 (17.3-28.8),22.5,17.3,28.8,inside
+16539793,table 6 row 7 cell 3,CI candidate,0.9 (0.5-1.6),0.9,0.5,1.6,inside
+16539793,table 6 row 7 cell 4,CI candidate,30.8 (25.0-37.3),30.8,25.0,37.3,inside
+16539793,table 6 row 7 cell 5,CI candidate,2.1 (1.1-3.9),2.1,1.1,3.9,inside
+16539793,table 6 row 7 cell 6,CI candidate,53.1 (47.0-59.1),53.1,47.0,59.1,inside
+16539793,table 6 row 7 cell 7,CI candidate,2.0 (1.2-3.1),2.0,1.2,3.1,inside
+16539793,table 6 row 7 cell 8,CI candidate,23.7 (18.3-30.3),23.7,18.3,30.3,inside
+16539793,table 6 row 7 cell 9,CI candidate,2.0 (1.0-3.9),2.0,1.0,3.9,inside
+16539793,table 6 row 7 cell 10,CI candidate,37.0 (31.2-43.1),37.0,31.2,43.1,inside
+16539793,table 6 row 7 cell 11,CI candidate,1.4 (0.9-2.4),1.4,0.9,2.4,inside
+16539793,table 6 row 8 cell 2,CI candidate,24.5 (17.3-33.5),24.5,17.3,33.5,inside
+16539793,table 6 row 8 cell 4,CI candidate,17.6 (10.7-27.6),17.6,10.7,27.6,inside
+16539793,table 6 row 8 cell 6,CI candidate,36.7 (27.6-46.9),36.7,27.6,46.9,inside
+16539793,table 6 row 8 cell 8,CI candidate,13.4 (8.0-21.7),13.4,8.0,21.7,inside
+16539793,table 6 row 8 cell 10,CI candidate,29.1 (20.8-39.0),29.1,20.8,39.0,inside
+16539793,table 6 row 12 cell 2,CI candidate,27.6 (19.8-37.0),27.6,19.8,37.0,inside
+16539793,table 6 row 12 cell 4,CI candidate,35.3 (27.2-44.3),35.3,27.2,44.3,inside
+16539793,table 6 row 12 cell 6,CI candidate,59.4 (51.5-66.8),59.4,51.5,66.8,inside
+16539793,table 6 row 12 cell 8,CI candidate,24.6 (17.1-34.1),24.6,17.1,34.1,inside
+16539793,table 6 row 12 cell 10,CI candidate,45.2 (37.0-53.6),45.2,37.0,53.6,inside
+16539793,table 6 row 13 cell 2,CI candidate,19.3 (14.9-24.6),19.3,14.9,24.6,inside
+16539793,table 6 row 13 cell 3,CI candidate,0.6 (0.4-1.1),0.6,0.4,1.1,inside
+16539793,table 6 row 13 cell 4,CI candidate,21.0 (15.8-27.2),21.0,15.8,27.2,inside
+16539793,table 6 row 13 cell 5,CI candidate,0.5 (0.3-0.8),0.5,0.3,0.8,inside
+16539793,table 6 row 13 cell 6,CI candidate,40.3 (34.1-46.9),40.3,34.1,46.9,inside
+16539793,table 6 row 13 cell 7,CI candidate,0.5 (0.3-0.7),0.5,0.3,0.7,inside
+16539793,table 6 row 13 cell 8,CI candidate,18.2 (13.6-24.0),18.2,13.6,24.0,inside
+16539793,table 6 row 13 cell 9,CI candidate,0.7 (0.4-1.2),0.7,0.4,1.2,inside
+16539793,table 6 row 13 cell 10,CI candidate,26.6 (21.1-32.8),26.6,21.1,32.8,inside
+16539793,table 6 row 13 cell 11,CI candidate,0.4 (0.3-0.7),0.4,0.3,0.7,inside
+16539793,table 6 row 17 cell 2,CI candidate,24.4 (15.6-36.1),24.4,15.6,36.1,inside
+16539793,table 6 row 17 cell 4,CI candidate,27.3 (17.7-39.7),27.3,17.7,39.7,inside
+16539793,table 6 row 17 cell 6,CI candidate,46.3 (30.3-63.1),46.3,30.3,63.1,inside
+16539793,table 6 row 17 cell 8,CI candidate,15.0 (8.8-24.5),15.0,8.8,24.5,inside
+16539793,table 6 row 17 cell 10,CI candidate,35.9 (23.5-50.6),35.9,23.5,50.6,inside
+16539793,table 6 row 18 cell 2,CI candidate,22.7 (17.6-28.8),22.7,17.6,28.8,inside
+16539793,table 6 row 18 cell 3,CI candidate,0.9 (0.5-1.7),0.9,0.5,1.7,inside
+16539793,table 6 row 18 cell 4,CI candidate,25.7 (20.2-31.9),25.7,20.2,31.9,inside
+16539793,table 6 row 18 cell 5,CI candidate,0.9 (0.5-1.7),0.9,0.5,1.7,inside
+16539793,table 6 row 18 cell 6,CI candidate,47.9 (41.7-54.1),47.9,41.7,54.1,inside
+16539793,table 6 row 18 cell 7,CI candidate,1.1 (0.5-2.2),1.1,0.5,2.2,inside
+16539793,table 6 row 18 cell 8,CI candidate,20.7 (15.4-27.2),20.7,15.4,27.2,inside
+16539793,table 6 row 18 cell 9,CI candidate,1.5 (0.7-3.0),1.5,0.7,3.0,inside
+16539793,table 6 row 18 cell 10,CI candidate,34.4 (28.6-40.6),34.4,28.6,40.6,inside
+16539793,table 6 row 18 cell 11,CI candidate,0.9 (0.5-1.8),0.9,0.5,1.8,inside
+16539793,table 6 row 19 cell 2,CI candidate,23.5 (12.7-39.1),23.5,12.7,39.1,inside
+16539793,table 6 row 19 cell 3,CI candidate,1.0 (0.4-2.4),1.0,0.4,2.4,inside
+16539793,table 6 row 19 cell 4,CI candidate,35.0 (22.7-49.7),35.0,22.7,49.7,inside
+16539793,table 6 row 19 cell 5,CI candidate,1.4 (0.6-3.3),1.4,0.6,3.3,inside
+16539793,table 6 row 19 cell 6,CI candidate,55.0 (40.7-68.5),55.0,40.7,68.5,inside
+16539793,table 6 row 19 cell 7,CI candidate,1.4 (0.6-3.4),1.4,0.6,3.4,inside
+16539793,table 6 row 19 cell 8,CI candidate,27.1 (15.6-42.8),27.1,15.6,42.8,inside
+16539793,table 6 row 19 cell 9,CI candidate,2.1 (0.8-5.3),2.1,0.8,5.3,inside
+16539793,table 6 row 19 cell 10,CI candidate,35.9 (23.3-50.8),35.9,23.3,50.8,inside
+16539793,table 6 row 19 cell 11,CI candidate,1.0 (0.4-2.3),1.0,0.4,2.3,inside
+16539793,table 6 row 23 cell 2,CI candidate,19.9 (14.2-27.1),19.9,14.2,27.1,inside
+16539793,table 6 row 23 cell 4,CI candidate,23.2 (17.1-30.8),23.2,17.1,30.8,inside
+16539793,table 6 row 23 cell 6,CI candidate,45.2 (38.1-52.5),45.2,38.1,52.5,inside
+16539793,table 6 row 23 cell 8,CI candidate,20.2 (14.5-27.5),20.2,14.5,27.5,inside
+16539793,table 6 row 23 cell 10,CI candidate,30.5 (24.1-37.9),30.5,24.1,37.9,inside
+16539793,table 6 row 24 cell 2,CI candidate,28.9 (22.8-36.0),28.9,22.8,36.0,inside
+16539793,table 6 row 24 cell 3,CI candidate,1.6 (1.0-2.7),1.6,1.0,2.7,inside
+16539793,table 6 row 24 cell 4,CI candidate,35.1 (28.0-43.0),35.1,28.0,43.0,inside
+16539793,table 6 row 24 cell 5,CI candidate,1.8 (1.1-3.0),1.8,1.1,3.0,inside
+16539793,table 6 row 24 cell 6,CI candidate,55.8 (47.9-63.4),55.8,47.9,63.4,inside
+16539793,table 6 row 24 cell 7,CI candidate,1.5 (1.0-2.4),1.5,1.0,2.4,inside
+16539793,table 6 row 24 cell 8,CI candidate,22.7 (16.4-30.6),22.7,16.4,30.6,inside
+16539793,table 6 row 24 cell 9,CI candidate,1.2 (0.7-2.0),1.2,0.7,2.0,inside
+16539793,table 6 row 24 cell 10,CI candidate,43.1 (36.1-50.4),43.1,36.1,50.4,inside
+16539793,table 6 row 24 cell 11,CI candidate,1.7 (1.1-2.7),1.7,1.1,2.7,inside
+16539793,table 6 row 28 cell 2,CI candidate,31.3 (23.8-39.9),31.3,23.8,39.9,inside
+16539793,table 6 row 28 cell 3,CI candidate,2.0 (1.1-3.6),2.0,1.1,3.6,inside
+16539793,table 6 row 28 cell 4,CI candidate,37.4 (29.6-46.0),37.4,29.6,46.0,inside
+16539793,table 6 row 28 cell 5,CI candidate,2.1 (1.3-2.7),2.1,1.3,2.7,inside
+16539793,table 6 row 28 cell 6,CI candidate,61.2 (53.0-68.8),61.2,53.0,68.8,inside
+16539793,table 6 row 28 cell 7,CI candidate,2.2 (1.4-3.3),2.2,1.4,3.3,inside
+16539793,table 6 row 28 cell 8,CI candidate,30.3 (22.5-39.4),30.3,22.5,39.4,inside
+16539793,table 6 row 28 cell 9,CI candidate,2.3 (1.2-4.2),2.3,1.2,4.2,inside
+16539793,table 6 row 28 cell 10,CI candidate,50.3 (42.0-58.5),50.3,42.0,58.5,inside
+16539793,table 6 row 28 cell 11,CI candidate,2.8 (1.7-4.5),2.8,1.7,4.5,inside
+16539793,table 6 row 29 cell 2,CI candidate,18.5 (13.1-25.4),18.5,13.1,25.4,inside
+16539793,table 6 row 29 cell 4,CI candidate,21.9 (15.9-29.3),21.9,15.9,29.3,inside
+16539793,table 6 row 29 cell 6,CI candidate,42.1 (35.5-49.1),42.1,35.5,49.1,inside
+16539793,table 6 row 29 cell 8,CI candidate,16.0 (10.8-23.1),16.0,10.8,23.1,inside
+16539793,table 6 row 29 cell 10,CI candidate,26.5 (20.5-33.5),26.5,20.5,33.5,inside
+16539793,table 6 row 33 cell 2,CI candidate,30.7 (22.2-40.6),30.7,22.2,40.6,inside
+16539793,table 6 row 33 cell 3,CI candidate,1.7 (0.9-3.0),1.7,0.9,3.0,inside
+16539793,table 6 row 33 cell 4,CI candidate,39.5 (30.3-49.4),39.5,30.3,49.4,inside
+16539793,table 6 row 33 cell 5,CI candidate,2.2 (1.3-3.8),2.2,1.3,3.8,inside
+16539793,table 6 row 33 cell 6,CI candidate,62.8 (53.2-71.4),62.8,53.2,71.4,inside
+16539793,table 6 row 33 cell 7,CI candidate,2.3 (1.4-3.7),2.3,1.4,3.7,inside
+16539793,table 6 row 33 cell 8,CI candidate,26.9 (18.8-36.8),26.9,18.8,36.8,inside
+16539793,table 6 row 33 cell 9,CI candidate,1.7 (0.9-3.1),1.7,0.9,3.1,inside
+16539793,table 6 row 33 cell 10,CI candidate,50.3 (41.0-59.6),50.3,41.0,59.6,inside
+16539793,table 6 row 33 cell 11,CI candidate,2.6 (1.6-4.4),2.6,1.6,4.4,inside
+16539793,table 6 row 34 cell 2,CI candidate,20.9 (15.2-28.0),20.9,15.2,28.0,inside
+16539793,table 6 row 34 cell 4,CI candidate,23.0 (16.9-30.4),23.0,16.9,30.4,inside
+16539793,table 6 row 34 cell 6,CI candidate,42.7 (35.8-50.0),42.7,35.8,50.0,inside
+16539793,table 6 row 34 cell 8,CI candidate,18.1 (12.6-25.4),18.1,12.6,25.4,inside
+16539793,table 6 row 34 cell 10,CI candidate,27.8 (21.6-35.0),27.8,21.6,35.0,inside
+19998356,paragraph 9,p:F,"F(2,67)=0.83, p=0.44",0.440482,,,compatible
+19998356,paragraph 9,p:F,"F(2,63)=0.39, p=0.68",0.67868,,,compatible
+19998356,paragraph 9,p:F,"F(2,66)=1.14, p=0.33",0.326035,,,compatible
+19998356,paragraph 21,p:F,"F(8,122)=13.86, p<0.001",0.0,,,compatible
+19998356,paragraph 21,p:F,"F(2,62)=5.56, p<0.05",0.006012,,,compatible
+19998356,paragraph 21,p:F,"F(2,56)=1.85, p=0.17",0.166718,,,compatible
+19998356,paragraph 21,p:F,"F(2,56)=1.51, p=0.23",0.229767,,,compatible
+19998356,paragraph 22,p:F,"F(2,64)=91.09, p<0.001",0.0,,,compatible
+19998356,paragraph 22,p:F,"F(2,67)=36.80, p<0.001",0.0,,,compatible
+19998356,paragraph 23,p:F,"F(6,100)=10.26, p<0.001",0.0,,,compatible
+19998356,paragraph 23,p:F,"F(2,52)=23.76, p<0.001",0.0,,,compatible
+19998356,paragraph 24,p:F,"F(12,102)=8.67, p<0.001",0.0,,,compatible
+19730275,paragraph 14,p:F,"F(1,43) = .00, p = .99",1.0,,,review
+19730275,paragraph 15,p:F,"F(1,43) = 6.08, p < .02",0.017738,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 2.65, p = .11",0.110856,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 10.65, p < .002",0.002161,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 12.83, p < .001",0.000863,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 11.72, p < .002",0.001369,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 11.84, p < .001",0.001302,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 41, p = .84",0.0,,,review
+19730275,paragraph 15,p:F,"F(1,43) = 0.78, p = .38",0.382052,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 5.80, p < .02",0.020386,,,compatible
+19730275,paragraph 15,p:F,"F(1,43) = 6.45, p < .01",0.014792,,,compatible
+15916700,paragraph 9,p:F,"F(1,4) = 18.45, p = 0.01",0.012692,,,compatible
+15916700,paragraph 9,p:F,"F(1,4) = 6.63, p = 0.06",0.06166,,,compatible
+15916700,paragraph 9,p:F,"F(1,4) = 27.2, p = 0.006",0.006448,,,compatible
+15916700,paragraph 9,p:F,"F(1,4) = 53.3, p = 0.002",0.001872,,,compatible
+15916700,paragraph 9,p:F,"F(1,4) = 43.4, p = 0.0028",0.002749,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 11.59, p = 0.014",0.014417,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 9.3, p = 0.023",0.022524,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 9.3, p = 0.023",0.022524,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 61.45, p = 0.0002",0.000228,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 0.0, p = 1.0",1.0,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 15.0, p = 0.008",0.008237,,,compatible
+15916700,paragraph 10,p:F,"F(1,6) = 0.84, p = 0.4",0.394742,,,compatible
+18553132,paragraph 35,p:t,"t(67)=-2.845, p<0.01",0.005886,,,compatible
+18553132,paragraph 35,p:t,"t(55)=-2.571, p< 0.05",0.012876,,,compatible
+18553132,paragraph 35,p:t,"t(57)=3.121, p<.0",0.002828,,,compatible
+16601645,abstract,p:z,"z = 0.00, p <.05",1.0,,,review
+11803448,abstract,RR,"RR = 1.292, 95% CI 1.01-1.66",1.292,1.01,1.66,inside
+11803448,abstract,RR,"RR = 0.763, 95% CI 0.59-0.98",0.763,0.59,0.98,inside
+19291387,paragraph 31,p:F,"F (1,48) = 19.23, p< .001",6.3e-05,,,compatible
+19291387,paragraph 31,p:F,"F (1,48) = 2.55, p = .12",0.116858,,,compatible
+19291387,paragraph 31,p:F,"F (1,48) = 35.37, p< .001",0.0,,,compatible
+19291387,paragraph 31,p:F,"F (1, 48) = .692, p = .41",0.409604,,,compatible
+19291387,paragraph 34,p:F,"F (1,48) = 4.31, p < .05",0.043268,,,compatible
+19291387,paragraph 34,p:F,"F (1,48) = 3.27, p = .08",0.076825,,,compatible
+19643116,paragraph 7,p:F,"F(1, 59) = 53.87, p<0.001",0.0,,,compatible
+19643116,paragraph 7,p:F,"F(2, 58)=0.67, p=0.52",0.515624,,,compatible
+19643116,paragraph 11,p:F,"F(1,39)=1.58, p=0.22",0.216237,,,compatible
+19643116,paragraph 11,p:F,"F(1,39)=1.10, p=0.30",0.300722,,,compatible
+19643116,paragraph 20,p:F,"F(2, 57)=1.10, p=0.34",0.339832,,,compatible
+19643116,paragraph 20,p:F,"F(1, 57)=434.75, p<0.0001",0.0,,,compatible
+19643116,paragraph 20,p:F,"F(2, 57)=0.35, p=0.71",0.706192,,,compatible
+19643116,paragraph 20,p:F,"F(1, 57)=974.66, p<0.0001",0.0,,,compatible
+19643116,paragraph 20,p:F,"F(2, 57)=1.33, p=0.27",0.272559,,,compatible
+19643116,paragraph 21,p:F,"F(2, 57)=5.69, p<0.006",0.005584,,,compatible
+19643116,paragraph 21,p:F,"F(1, 57)=0.04, p=0.84",0.842192,,,compatible
+19643116,paragraph 21,p:F,"F(2, 57)=0.67, p=0.51",0.515692,,,review
+19643116,paragraph 21,p:F,"F(2, 57)=5.90, p<0.005",0.00469,,,compatible
+19643116,paragraph 21,p:F,"F(1, 57)=61.80, p<0.0001",0.0,,,compatible
+19643116,paragraph 21,p:F,"F(2, 57)=1.69, p=0.19",0.193633,,,compatible
+19643116,paragraph 22,p:F,"F(2,45)=1.01, p=0.37",0.372325,,,compatible
+19643116,paragraph 22,p:chi2,"chi2(2)=7.52, p=0.02",0.023284,,,compatible
+19643116,paragraph 22,p:z,"z=2.72, p=0.007",0.006528,,,compatible
+19643116,paragraph 22,p:z,"z=2.09, p=0.04",0.036618,,,compatible
+19643116,paragraph 22,p:z,"z=0.31, p=0.76",0.756561,,,compatible
+19643116,paragraph 23,p:F,"F(1,57)=45.72, p<0.001",0.0,,,compatible
+19643116,paragraph 23,p:F,"F(1,57)=3.27, p=0.04",0.075834,,,review
+19643116,paragraph 23,p:F,"F(1,57)=33.49, p<0.0001",0.0,,,compatible
+19643116,paragraph 23,p:chi2,"chi2(2)=1.35, p=0.51",0.509156,,,compatible
+19643116,paragraph 23,p:chi2,"chi2(2)=0.43, p=0.81",0.806541,,,compatible
+19643116,paragraph 23,p:z,"z=3.91, p<0.0001",9.2e-05,,,compatible
+19643116,paragraph 23,p:z,"z=2.11, p=0.03",0.034858,,,compatible
+18707766,paragraph 27,p:chi2,"χ2(1) = 7.66, P < 0.006",0.005646,,,compatible
+18707766,paragraph 35,odds ratio,"odds ratio = 4.1, 95% CI = 1.04-16.67",4.1,1.04,16.67,inside
+18707766,paragraph 35,odds ratio,"odds ratio = 4.2, 95% CI = 1.06-17.19",4.2,1.06,17.19,inside
+17185283,table 1 row 2 cell 3,CI candidate,4.2 (3.3-5.3),4.2,3.3,5.3,inside
+17185283,table 1 row 4 cell 3,CI candidate,1.0 (0.4-2.4),1.0,0.4,2.4,inside
+17185283,table 1 row 5 cell 3,CI candidate,4.8 (3.3-7.0),4.8,3.3,7.0,inside
+17185283,table 1 row 6 cell 3,CI candidate,6.5 (4.5-9.2),6.5,4.5,9.2,inside
+17185283,table 1 row 7 cell 3,CI candidate,4.5 (2.4-8.2),4.5,2.4,8.2,inside
+17185283,table 1 row 9 cell 3,CI candidate,6.6 (5.1-8.5),6.6,5.1,8.5,inside
+17185283,table 1 row 10 cell 3,CI candidate,1.8 (1.2-2.9),1.8,1.2,2.9,inside
+17185283,table 1 row 12 cell 3,CI candidate,1.0 (0.6-1.9),1.0,0.6,1.9,inside
+17185283,table 1 row 13 cell 3,CI candidate,3.1 (1.4-6.8),3.1,1.4,6.8,inside
+17185283,table 1 row 14 cell 3,CI candidate,5.5 (4.1-7.2),5.5,4.1,7.2,inside
+17185283,table 1 row 15 cell 3,CI candidate,3.1 (2.2-4.4),3.1,2.2,4.4,inside
+17185283,table 1 row 16 cell 3,CI candidate,1.1 (0.3-4.1),1.1,0.3,4.1,inside
+17185283,table 1 row 18 cell 3,CI candidate,5.7 (3.6-8.9),5.7,3.6,8.9,inside
+17185283,table 1 row 19 cell 3,CI candidate,3.6 (2.3-5.3),3.6,2.3,5.3,inside
+17185283,table 1 row 20 cell 3,CI candidate,4.5 (2.6-7.7),4.5,2.6,7.7,inside
+17185283,table 1 row 21 cell 3,CI candidate,3.8 (2.7-5.5),3.8,2.7,5.5,inside
+17185283,table 1 row 23 cell 3,CI candidate,3.4 (2.6-4.5),3.4,2.6,4.5,inside
+17185283,table 1 row 24 cell 3,CI candidate,7.3 (4.8-11.2),7.3,4.8,11.2,inside
+17185283,table 1 row 26 cell 3,CI candidate,3.9 (3.0-4.9),3.9,3.0,4.9,inside
+17185283,table 1 row 27 cell 3,CI candidate,5.6 (3.5-9.1),5.6,3.5,9.1,inside
+17185283,table 1 row 29 cell 3,CI candidate,2.1 (0.9-4.7),2.1,0.9,4.7,inside
+17185283,table 1 row 30 cell 3,CI candidate,3.4 (1.4-7.7),3.4,1.4,7.7,inside
+17185283,table 1 row 31 cell 3,CI candidate,5.0 (3.6-6.9),5.0,3.6,6.9,inside
+17185283,table 1 row 32 cell 3,CI candidate,4.7 (3.1-6.9),4.7,3.1,6.9,inside
+17185283,table 1 row 33 cell 3,CI candidate,5.2 (2.9-8.9),5.2,2.9,8.9,inside
+17185283,table 1 row 35 cell 3,CI candidate,4.0 (3.2-5.1),4.0,3.2,5.1,inside
+17185283,table 1 row 36 cell 3,CI candidate,4.9 (2.9-8.2),4.9,2.9,8.2,inside
+17185283,table 1 row 38 cell 3,CI candidate,2.4 (1.3-4.5),2.4,1.3,4.5,inside
+17185283,table 1 row 39 cell 3,CI candidate,4.8 (3.8-6.1),4.8,3.8,6.1,inside
+17185283,table 1 row 41 cell 3,CI candidate,0.2 (0.1-0.9),0.2,0.1,0.9,inside
+17185283,table 1 row 42 cell 3,CI candidate,4.7 (3.7-6.0),4.7,3.7,6.0,inside
+17185283,table 1 row 44 cell 3,CI candidate,2.7 (1.3-5.5),2.7,1.3,5.5,inside
+17185283,table 1 row 45 cell 3,CI candidate,3.7 (2.5-5.5),3.7,2.5,5.5,inside
+17185283,table 1 row 46 cell 3,CI candidate,3.8 (2.1-6.9),3.8,2.1,6.9,inside
+17185283,table 1 row 47 cell 3,CI candidate,7.7 (5.2-11.3),7.7,5.2,11.3,inside
+17185283,table 1 row 49 cell 3,CI candidate,4.2 (3.3-5.4),4.2,3.3,5.4,inside
+17185283,table 1 row 50 cell 3,CI candidate,4.0 (1.7-9.1),4.0,1.7,9.1,inside
+17185283,table 1 row 52 cell 3,CI candidate,3.4 (2.4-4.9),3.4,2.4,4.9,inside
+17185283,table 1 row 53 cell 3,CI candidate,4.5 (2.7-7.6),4.5,2.7,7.6,inside
+17185283,table 1 row 54 cell 3,CI candidate,5.8 (3.7-9.1),5.8,3.7,9.1,inside
+17185283,table 2 row 2 cell 2,CI candidate,1.1 (1.0-1.2),1.1,1.0,1.2,inside
+17185283,table 2 row 5 cell 2,CI candidate,3.7 (2.1-6.6),3.7,2.1,6.6,inside
+17185283,table 2 row 8 cell 2,CI candidate,0.5 (0.1-2.1),0.5,0.1,2.1,inside
+17185283,table 2 row 9 cell 2,CI candidate,0.3 (0.1-0.7),0.3,0.1,0.7,inside
+17185283,table 2 row 10 cell 2,CI candidate,0.5 (0.3-0.8),0.5,0.3,0.8,inside
+17185283,table 2 row 11 cell 2,CI candidate,0.2 (0.03-1.2),0.2,0.03,1.2,inside
+17185283,table 2 row 14 cell 2,CI candidate,2.5 (1.2-5.2),2.5,1.2,5.2,inside
+17185283,table 2 row 17 cell 2,CI candidate,0.6 (0.3-1.3),0.6,0.3,1.3,inside
+17185283,table 2 row 20 cell 2,CI candidate,1.1 (0.4-3.4),1.1,0.4,3.4,inside
+17185283,table 2 row 21 cell 2,CI candidate,2.1 (0.7-6.8),2.1,0.7,6.8,inside
+17185283,table 2 row 22 cell 2,CI candidate,2.7 (0.9-8.4),2.7,0.9,8.4,inside
+17185283,table 2 row 23 cell 2,CI candidate,4.1 (1.2-14.0),4.1,1.2,14.0,inside
+17185283,table 2 row 26 cell 2,CI candidate,2.4 (1.1-5.1),2.4,1.1,5.1,inside
+17185283,table 2 row 29 cell 2,CI candidate,18.9 (3.7-97.4),18.9,3.7,97.4,inside
+17185283,table 2 row 30 cell 2,CI candidate,1.006 (0.999-1.013),1.006,0.999,1.013,inside
+17185283,table 3 row 2 cell 4,CI candidate,18.4 (5.1-24.8),18.4,5.1,24.8,inside
+17185283,table 3 row 3 cell 4,CI candidate,21.1 (4.7-25.9),21.1,4.7,25.9,inside
+17185283,table 3 row 4 cell 4,CI candidate,32.2 (4.2-41.3),32.2,4.2,41.3,inside
+17185283,paragraph 17,AOR,"AOR = 4.1; 95% CI, 1.2-14.0",4.1,1.2,14.0,inside
+17185283,paragraph 17,AOR,"AOR = 3.7; 95% CI, 2.1-6.6",3.7,2.1,6.6,inside
+17185283,paragraph 17,AOR,"AOR = 0.3; 95% CI, 0.1-0.7",0.3,0.1,0.7,inside
+17185283,paragraph 17,AOR,"AOR = 0.5; 95% CI, 0.3-0.8",0.5,0.3,0.8,inside
+17185283,paragraph 17,AOR,"AOR = 0.6; 95% CI, 0.3-1.3",0.6,0.3,1.3,inside
+17185283,paragraph 17,AOR,"AOR = 2.4; 95% CI, 1.1-5.1",2.4,1.1,5.1,inside
+17185283,paragraph 18,OR,"OR = 4.6; 95% CI, 1.7-12.4",4.6,1.7,12.4,inside
+17185283,paragraph 18,OR,"OR = 2.1; 95% CI, 0.9-4.7",2.1,0.9,4.7,inside
+17185283,paragraph 20,AOR,"AOR = 0.99; 95% CI, 0.97-1.00",0.99,0.97,1.0,inside
+30478444,paragraph 11,OR,"OR = 1.56, 95% confidence interval [CI]: 1.53 - 1.60",1.56,1.53,1.6,inside
+30097723,table 3 row 3 cell 2,CI candidate,"1.67 (1.61, 1.74)",1.67,1.61,1.74,inside
+30097723,table 3 row 3 cell 4,CI candidate,"1.73 (1.63, 1.84)",1.73,1.63,1.84,inside
+30097723,table 3 row 3 cell 6,CI candidate,"1.02 (0.96, 1.10)",1.02,0.96,1.1,inside
+30097723,table 3 row 4 cell 2,CI candidate,"1.55 (1.49, 1.61)",1.55,1.49,1.61,inside
+30097723,table 3 row 4 cell 4,CI candidate,"1.68 (1.58, 1.77)",1.68,1.58,1.77,inside
+30097723,table 3 row 4 cell 6,CI candidate,"1.08 (1.01, 1.15)",1.08,1.01,1.15,inside
+30097723,table 3 row 5 cell 2,CI candidate,"2.79 (2.41, 3.25)",2.79,2.41,3.25,inside
+30097723,table 3 row 5 cell 4,CI candidate,"4.09 (3.20, 5.23)",4.09,3.2,5.23,inside
+30097723,table 3 row 5 cell 6,CI candidate,"1.43 (1.09, 1.87)",1.43,1.09,1.87,inside
+30097723,table 3 row 6 cell 2,CI candidate,"2.53 (2.28, 2.81)",2.53,2.28,2.81,inside
+30097723,table 3 row 6 cell 4,CI candidate,"2.87 (2.45, 3.35)",2.87,2.45,3.35,inside
+30097723,table 3 row 6 cell 6,CI candidate,"1.11 (0.93, 1.33)",1.11,0.93,1.33,inside
+30097723,table 4 row 3 cell 2,CI candidate,"1.08 (.98, 1.20)",1.08,0.98,1.2,inside
+30097723,table 4 row 3 cell 4,CI candidate,"1.22 (1.05, 1.42)",1.22,1.05,1.42,inside
+30097723,table 4 row 3 cell 6,CI candidate,"1.13 (0.95, 1.34)",1.13,0.95,1.34,inside
+30097723,table 4 row 4 cell 2,CI candidate,"1.12 (1.02, 1.23)",1.12,1.02,1.23,inside
+30097723,table 4 row 4 cell 4,CI candidate,"1.37 (1.15, 1.64)",1.37,1.15,1.64,inside
+30097723,table 4 row 4 cell 6,CI candidate,"1.24 (1.02, 1.50)",1.24,1.02,1.5,inside
+30097723,table 4 row 5 cell 2,CI candidate,"1.04 (.78, 1.36)",1.04,0.78,1.36,inside
+30097723,table 4 row 5 cell 4,CI candidate,"2.29 (1.09, 4.82)",2.29,1.09,4.82,inside
+30097723,table 4 row 5 cell 6,CI candidate,"2.20 (1.05, 4.63)",2.2,1.05,4.63,inside
+30097723,table 4 row 6 cell 2,CI candidate,"1.05 (.79, 1.39)",1.05,0.79,1.39,inside
+30097723,table 4 row 6 cell 4,CI candidate,"0.83 (.56, 1.23)",0.83,0.56,1.23,inside
+30097723,table 4 row 6 cell 6,CI candidate,"0.84 (0.53, 1.31)",0.84,0.53,1.31,inside
+30097723,paragraph 23,p:chi2,"χ2(1) = 11.27, p = 0.002",0.000788,,,compatible
+30097723,paragraph 23,p:chi2,"χ2(1) = 17.39, p < 0.001",3e-05,,,compatible
+30097723,paragraph 23,p:chi2,"χ2(1) = 0.19, p = 1.0",0.662917,,,review
+30097723,paragraph 25,OR,"OR 1.08, 95% CI 1.01, 1.15",1.08,1.01,1.15,inside
+30097723,paragraph 25,OR,"OR 1.43, 95% CI 1.09, 1.87",1.43,1.09,1.87,inside
+30097723,paragraph 26,OR,"OR 1.24, 95% CI 1.02, 1.50",1.24,1.02,1.5,inside
+30097723,paragraph 26,OR,"OR 2.20, 95% CI 1.05, 4.63",2.2,1.05,4.63,inside
+30097390,paragraph 26,SMD,"SMD -0.23, 95% CI -0.90 to 0.45",-0.23,-0.9,0.45,inside
+30097390,paragraph 27,OR,"OR 2.78, 95% CI 0.91-8.53",2.78,0.91,8.53,inside
+30097390,paragraph 28,SMD,"SMD -0.71, 95% CI -1.15 to -0.27",-0.71,-1.15,-0.27,inside
+30097390,paragraph 28,SMD,"SMD 0.09, 95% CI 0.01-0.18",0.09,0.01,0.18,inside
+30097390,paragraph 29,OR,"OR 0.69, 95% CI 0.52-0.91",0.69,0.52,0.91,inside
+30097390,paragraph 31,OR,"OR 2.69, 95% CI 1.40-5.16",2.69,1.4,5.16,inside
+30646132,table 1 row 3 cell 4,CI candidate,10.2 (9.6-10.8),10.2,9.6,10.8,inside
+30646132,table 1 row 5 cell 4,CI candidate,7.7 (7.0-8.5),7.7,7.0,8.5,inside
+30646132,table 1 row 6 cell 4,CI candidate,13.5 (12.6-14.5),13.5,12.6,14.5,inside
+30646132,table 1 row 8 cell 4,CI candidate,14.0 (13.1-15.0),14.0,13.1,15.0,inside
+30646132,table 1 row 9 cell 4,CI candidate,6.3 (5.6-7.0),6.3,5.6,7.0,inside
+30646132,table 1 row 11 cell 4,CI candidate,6.1 (5.2-7.0),6.1,5.2,7.0,inside
+30646132,table 1 row 12 cell 4,CI candidate,12.0 (11.1-12.9),12.0,11.1,12.9,inside
+30646132,table 1 row 13 cell 4,CI candidate,12.8 (11.0-14.5),12.8,11.0,14.5,inside
+30646132,table 1 row 14 cell 4,CI candidate,7.7 (6.0-9.4),7.7,6.0,9.4,inside
+30646132,table 1 row 16 cell 4,CI candidate,12.9 (11.2-14.6),12.9,11.2,14.6,inside
+30646132,table 1 row 17 cell 4,CI candidate,10.2 (9.0-11.5),10.2,9.0,11.5,inside
+30646132,table 1 row 18 cell 4,CI candidate,10.0 (8.6-11.3),10.0,8.6,11.3,inside
+30646132,table 1 row 19 cell 4,CI candidate,9.4 (8.4-10.4),9.4,8.4,10.4,inside
+30646132,table 1 row 20 cell 4,CI candidate,9.4 (8.0-10.8),9.4,8.0,10.8,inside
+30646132,table 1 row 22 cell 4,CI candidate,10.3 (8.8-11.8),10.3,8.8,11.8,inside
+30646132,table 1 row 23 cell 4,CI candidate,12.2 (10.8-13.6),12.2,10.8,13.6,inside
+30646132,table 1 row 24 cell 4,CI candidate,11.1 (10.1-12.1),11.1,10.1,12.1,inside
+30646132,table 1 row 25 cell 4,CI candidate,7.0 (6.1-7.8),7.0,6.1,7.8,inside
+30646132,table 2 row 5 cell 2,CI candidate,6.1 (5.7-6.5),6.1,5.7,6.5,inside
+30646132,table 2 row 5 cell 3,CI candidate,6.5 (6.1-6.9),6.5,6.1,6.9,inside
+30646132,table 2 row 5 cell 4,CI candidate,7.2 (6.8-7.7),7.2,6.8,7.7,inside
+30646132,table 2 row 5 cell 5,CI candidate,7.3 (6.9-7.8),7.3,6.9,7.8,inside
+30646132,table 2 row 5 cell 6,CI candidate,7.5 (7.0-8.0),7.5,7.0,8.0,inside
+30646132,table 2 row 5 cell 7,CI candidate,8.1 (7.6-8.7),8.1,7.6,8.7,inside
+30646132,table 2 row 5 cell 8,CI candidate,9.0 (8.5-9.6),9.0,8.5,9.6,inside
+30646132,table 2 row 5 cell 9,CI candidate,9.6 (9.0-10.1),9.6,9.0,10.1,inside
+30646132,table 2 row 5 cell 10,CI candidate,9.4 (8.8-9.9),9.4,8.8,9.9,inside
+30646132,table 2 row 5 cell 11,CI candidate,10.2 (9.6-10.8),10.2,9.6,10.8,inside
+30646132,table 2 row 7 cell 2,CI candidate,5.3 (4.9-5.8),5.3,4.9,5.8,inside
+30646132,table 2 row 7 cell 3,CI candidate,5.3 (4.8-5.7),5.3,4.8,5.7,inside
+30646132,table 2 row 7 cell 4,CI candidate,5.9 (5.4-6.5),5.9,5.4,6.5,inside
+30646132,table 2 row 7 cell 5,CI candidate,5.8 (5.2-6.4),5.8,5.2,6.4,inside
+30646132,table 2 row 7 cell 6,CI candidate,6.0 (5.4-6.6),6.0,5.4,6.6,inside
+30646132,table 2 row 7 cell 7,CI candidate,6.1 (5.5-6.7),6.1,5.5,6.7,inside
+30646132,table 2 row 7 cell 8,CI candidate,6.9 (6.2-7.5),6.9,6.2,7.5,inside
+30646132,table 2 row 7 cell 9,CI candidate,7.7 (7.1-8.4),7.7,7.1,8.4,inside
+30646132,table 2 row 7 cell 10,CI candidate,7.9 (7.2-8.6),7.9,7.2,8.6,inside
+30646132,table 2 row 7 cell 11,CI candidate,7.7 (7.0-8.5),7.7,7.0,8.5,inside
+30646132,table 2 row 8 cell 2,CI candidate,7.2 (6.6-7.8),7.2,6.6,7.8,inside
+30646132,table 2 row 8 cell 3,CI candidate,8.2 (7.5-8.9),8.2,7.5,8.9,inside
+30646132,table 2 row 8 cell 4,CI candidate,8.9 (8.2-9.7),8.9,8.2,9.7,inside
+30646132,table 2 row 8 cell 5,CI candidate,9.3 (8.6-10.0),9.3,8.6,10.0,inside
+30646132,table 2 row 8 cell 6,CI candidate,9.3 (8.4-10.2),9.3,8.4,10.2,inside
+30646132,table 2 row 8 cell 7,CI candidate,10.8 (9.8-11.8),10.8,9.8,11.8,inside
+30646132,table 2 row 8 cell 8,CI candidate,11.9 (10.9-12.9),11.9,10.9,12.9,inside
+30646132,table 2 row 8 cell 9,CI candidate,12.0 (11.1-12.9),12.0,11.1,12.9,inside
+30646132,table 2 row 8 cell 10,CI candidate,11.3 (10.4-12.3),11.3,10.4,12.3,inside
+30646132,table 2 row 8 cell 11,CI candidate,13.5 (12.6-14.5),13.5,12.6,14.5,inside
+30646132,table 2 row 10 cell 2,CI candidate,9.0 (8.4-9.6),9.0,8.4,9.6,inside
+30646132,table 2 row 10 cell 3,CI candidate,9.4 (8.8-10.1),9.4,8.8,10.1,inside
+30646132,table 2 row 10 cell 4,CI candidate,10.3 (9.6-11.1),10.3,9.6,11.1,inside
+30646132,table 2 row 10 cell 5,CI candidate,10.2 (9.5-10.9),10.2,9.5,10.9,inside
+30646132,table 2 row 10 cell 6,CI candidate,10.6 (9.7-11.5),10.6,9.7,11.5,inside
+30646132,table 2 row 10 cell 7,CI candidate,11.3 (10.4-12.2),11.3,10.4,12.2,inside
+30646132,table 2 row 10 cell 8,CI candidate,12.2 (11.4-13.0),12.2,11.4,13.0,inside
+30646132,table 2 row 10 cell 9,CI candidate,13.6 (12.7-14.4),13.6,12.7,14.4,inside
+30646132,table 2 row 10 cell 10,CI candidate,12.8 (12.0-13.7),12.8,12.0,13.7,inside
+30646132,table 2 row 10 cell 11,CI candidate,14.0 (13.1-15.0),14.0,13.1,15.0,inside
+30646132,table 2 row 11 cell 2,CI candidate,3.1 (2.7-3.5),3.1,2.7,3.5,inside
+30646132,table 2 row 11 cell 3,CI candidate,3.4 (2.9-3.8),3.4,2.9,3.8,inside
+30646132,table 2 row 11 cell 4,CI candidate,4.0 (3.5-4.4),4.0,3.5,4.4,inside
+30646132,table 2 row 11 cell 5,CI candidate,4.3 (3.8-4.9),4.3,3.8,4.9,inside
+30646132,table 2 row 11 cell 6,CI candidate,4.2 (3.7-4.7),4.2,3.7,4.7,inside
+30646132,table 2 row 11 cell 7,CI candidate,4.8 (4.1-5.5),4.8,4.1,5.5,inside
+30646132,table 2 row 11 cell 8,CI candidate,5.7 (5.1-6.4),5.7,5.1,6.4,inside
+30646132,table 2 row 11 cell 9,CI candidate,5.4 (4.8-6.0),5.4,4.8,6.0,inside
+30646132,table 2 row 11 cell 10,CI candidate,5.8 (5.2-6.4),5.8,5.2,6.4,inside
+30646132,table 2 row 11 cell 11,CI candidate,6.3 (5.6-7.0),6.3,5.6,7.0,inside
+30646132,table 2 row 13 cell 2,CI candidate,3.6 (2.9-4.3),3.6,2.9,4.3,inside
+30646132,table 2 row 13 cell 3,CI candidate,3.4 (2.8-4.0),3.4,2.8,4.0,inside
+30646132,table 2 row 13 cell 4,CI candidate,3.8 (3.2-4.5),3.8,3.2,4.5,inside
+30646132,table 2 row 13 cell 5,CI candidate,4.1 (3.5-4.7),4.1,3.5,4.7,inside
+30646132,table 2 row 13 cell 6,CI candidate,5.1 (4.2-6.0),5.1,4.2,6.0,inside
+30646132,table 2 row 13 cell 7,CI candidate,4.4 (3.6-5.2),4.4,3.6,5.2,inside
+30646132,table 2 row 13 cell 8,CI candidate,4.8 (4.2-5.5),4.8,4.2,5.5,inside
+30646132,table 2 row 13 cell 9,CI candidate,6.1 (5.3-6.9),6.1,5.3,6.9,inside
+30646132,table 2 row 13 cell 10,CI candidate,6.1 (5.4-6.8),6.1,5.4,6.8,inside
+30646132,table 2 row 13 cell 11,CI candidate,6.1 (5.2-7.0),6.1,5.2,7.0,inside
+30646132,table 2 row 14 cell 2,CI candidate,7.2 (6.7-7.7),7.2,6.7,7.7,inside
+30646132,table 2 row 14 cell 3,CI candidate,7.8 (7.2-8.4),7.8,7.2,8.4,inside
+30646132,table 2 row 14 cell 4,CI candidate,8.4 (7.8-9.1),8.4,7.8,9.1,inside
+30646132,table 2 row 14 cell 5,CI candidate,8.6 (7.9-9.2),8.6,7.9,9.2,inside
+30646132,table 2 row 14 cell 6,CI candidate,8.5 (7.7-9.2),8.5,7.7,9.2,inside
+30646132,table 2 row 14 cell 7,CI candidate,9.6 (8.7-10.5),9.6,8.7,10.5,inside
+30646132,table 2 row 14 cell 8,CI candidate,10.6 (9.7-11.4),10.6,9.7,11.4,inside
+30646132,table 2 row 14 cell 9,CI candidate,11.6 (10.8-12.4),11.6,10.8,12.4,inside
+30646132,table 2 row 14 cell 10,CI candidate,11.4 (10.6-12.2),11.4,10.6,12.2,inside
+30646132,table 2 row 14 cell 11,CI candidate,12.0 (11.1-12.9),12.0,11.1,12.9,inside
+30646132,table 2 row 15 cell 2,CI candidate,4.7 (3.9-5.5),4.7,3.9,5.5,inside
+30646132,table 2 row 15 cell 3,CI candidate,4.8 (4.0-5.6),4.8,4.0,5.6,inside
+30646132,table 2 row 15 cell 4,CI candidate,7.2 (6.1-8.3),7.2,6.1,8.3,inside
+30646132,table 2 row 15 cell 5,CI candidate,7.3 (5.9-8.6),7.3,5.9,8.6,inside
+30646132,table 2 row 15 cell 6,CI candidate,7.5 (6.3-8.8),7.5,6.3,8.8,inside
+30646132,table 2 row 15 cell 7,CI candidate,8.5 (7.2-9.9),8.5,7.2,9.9,inside
+30646132,table 2 row 15 cell 8,CI candidate,11.1 (9.7-12.5),11.1,9.7,12.5,inside
+30646132,table 2 row 15 cell 9,CI candidate,9.4 (8.1-10.7),9.4,8.1,10.7,inside
+30646132,table 2 row 15 cell 10,CI candidate,8.8 (7.6-10.0),8.8,7.6,10.0,inside
+30646132,table 2 row 15 cell 11,CI candidate,12.8 (11.0-14.5),12.8,11.0,14.5,inside
+30646132,table 2 row 16 cell 2,CI candidate,3.9 (2.6-5.2),3.9,2.6,5.2,inside
+30646132,table 2 row 16 cell 3,CI candidate,4.0 (2.7-5.3),4.0,2.7,5.3,inside
+30646132,table 2 row 16 cell 4,CI candidate,3.7 (2.4-5.0),3.7,2.4,5.0,inside
+30646132,table 2 row 16 cell 5,CI candidate,5.2 (3.6-6.7),5.2,3.6,6.7,inside
+30646132,table 2 row 16 cell 6,CI candidate,5.1 (3.7-6.5),5.1,3.7,6.5,inside
+30646132,table 2 row 16 cell 7,CI candidate,6.0 (4.2-7.9),6.0,4.2,7.9,inside
+30646132,table 2 row 16 cell 8,CI candidate,6.2 (4.6-7.7),6.2,4.6,7.7,inside
+30646132,table 2 row 16 cell 9,CI candidate,6.9 (5.3-8.5),6.9,5.3,8.5,inside
+30646132,table 2 row 16 cell 10,CI candidate,6.9 (5.5-8.4),6.9,5.5,8.4,inside
+30646132,table 2 row 16 cell 11,CI candidate,7.7 (6.0-9.4),7.7,6.0,9.4,inside
+30646132,table 2 row 18 cell 2,CI candidate,6.6 (5.5-7.6),6.6,5.5,7.6,inside
+30646132,table 2 row 18 cell 3,CI candidate,7.9 (6.5-9.3),7.9,6.5,9.3,inside
+30646132,table 2 row 18 cell 4,CI candidate,8.9 (7.6-10.3),8.9,7.6,10.3,inside
+30646132,table 2 row 18 cell 5,CI candidate,7.7 (6.3-9.0),7.7,6.3,9.0,inside
+30646132,table 2 row 18 cell 6,CI candidate,9.4 (7.9-10.9),9.4,7.9,10.9,inside
+30646132,table 2 row 18 cell 7,CI candidate,10.0 (8.2-11.8),10.0,8.2,11.8,inside
+30646132,table 2 row 18 cell 8,CI candidate,12.5 (11.0-14.1),12.5,11.0,14.1,inside
+30646132,table 2 row 18 cell 9,CI candidate,12.5 (11.0-14.1),12.5,11.0,14.1,inside
+30646132,table 2 row 18 cell 10,CI candidate,12.0 (10.5-13.5),12.0,10.5,13.5,inside
+30646132,table 2 row 18 cell 11,CI candidate,12.9 (11.2-14.6),12.9,11.2,14.6,inside
+30646132,table 2 row 19 cell 2,CI candidate,7.1 (6.1-8.1),7.1,6.1,8.1,inside
+30646132,table 2 row 19 cell 3,CI candidate,6.9 (5.9-8.0),6.9,5.9,8.0,inside
+30646132,table 2 row 19 cell 4,CI candidate,7.3 (6.2-8.4),7.3,6.2,8.4,inside
+30646132,table 2 row 19 cell 5,CI candidate,7.4 (6.4-8.4),7.4,6.4,8.4,inside
+30646132,table 2 row 19 cell 6,CI candidate,8.7 (7.3-10.1),8.7,7.3,10.1,inside
+30646132,table 2 row 19 cell 7,CI candidate,10.0 (8.3-11.7),10.0,8.3,11.7,inside
+30646132,table 2 row 19 cell 8,CI candidate,10.3 (8.7-11.8),10.3,8.7,11.8,inside
+30646132,table 2 row 19 cell 9,CI candidate,9.0 (7.8-10.1),9.0,7.8,10.1,inside
+30646132,table 2 row 19 cell 10,CI candidate,9.9 (8.6-11.2),9.9,8.6,11.2,inside
+30646132,table 2 row 19 cell 11,CI candidate,10.2 (9.0-11.5),10.2,9.0,11.5,inside
+30646132,table 2 row 20 cell 2,CI candidate,5.9 (5.1-6.7),5.9,5.1,6.7,inside
+30646132,table 2 row 20 cell 3,CI candidate,6.9 (6.1-7.8),6.9,6.1,7.8,inside
+30646132,table 2 row 20 cell 4,CI candidate,7.7 (6.8-8.6),7.7,6.8,8.6,inside
+30646132,table 2 row 20 cell 5,CI candidate,8.3 (7.2-9.5),8.3,7.2,9.5,inside
+30646132,table 2 row 20 cell 6,CI candidate,7.3 (6.3-8.2),7.3,6.3,8.2,inside
+30646132,table 2 row 20 cell 7,CI candidate,8.0 (6.9-9.2),8.0,6.9,9.2,inside
+30646132,table 2 row 20 cell 8,CI candidate,8.1 (7.1-9.0),8.1,7.1,9.0,inside
+30646132,table 2 row 20 cell 9,CI candidate,9.3 (8.4-10.3),9.3,8.4,10.3,inside
+30646132,table 2 row 20 cell 10,CI candidate,8.4 (7.5-9.4),8.4,7.5,9.4,inside
+30646132,table 2 row 20 cell 11,CI candidate,10.0 (8.6-11.3),10.0,8.6,11.3,inside
+30646132,table 2 row 21 cell 2,CI candidate,6.2 (5.5-7.0),6.2,5.5,7.0,inside
+30646132,table 2 row 21 cell 3,CI candidate,6.8 (5.9-7.7),6.8,5.9,7.7,inside
+30646132,table 2 row 21 cell 4,CI candidate,6.7 (5.9-7.5),6.7,5.9,7.5,inside
+30646132,table 2 row 21 cell 5,CI candidate,7.4 (6.4-8.3),7.4,6.4,8.3,inside
+30646132,table 2 row 21 cell 6,CI candidate,7.3 (6.3-8.3),7.3,6.3,8.3,inside
+30646132,table 2 row 21 cell 7,CI candidate,7.8 (6.7-8.8),7.8,6.7,8.8,inside
+30646132,table 2 row 21 cell 8,CI candidate,7.8 (6.8-8.9),7.8,6.8,8.9,inside
+30646132,table 2 row 21 cell 9,CI candidate,9.3 (8.2-10.5),9.3,8.2,10.5,inside
+30646132,table 2 row 21 cell 10,CI candidate,8.8 (7.8-9.9),8.8,7.8,9.9,inside
+30646132,table 2 row 21 cell 11,CI candidate,9.4 (8.4-10.4),9.4,8.4,10.4,inside
+30646132,table 2 row 22 cell 2,CI candidate,4.9 (4.0-5.8),4.9,4.0,5.8,inside
+30646132,table 2 row 22 cell 3,CI candidate,4.2 (3.6-4.9),4.2,3.6,4.9,inside
+30646132,table 2 row 22 cell 4,CI candidate,6.1 (5.2-7.0),6.1,5.2,7.0,inside
+30646132,table 2 row 22 cell 5,CI candidate,5.9 (5.1-6.8),5.9,5.1,6.8,inside
+30646132,table 2 row 22 cell 6,CI candidate,5.6 (4.6-6.6),5.6,4.6,6.6,inside
+30646132,table 2 row 22 cell 7,CI candidate,6.1 (5.0-7.1),6.1,5.0,7.1,inside
+30646132,table 2 row 22 cell 8,CI candidate,7.3 (6.1-8.4),7.3,6.1,8.4,inside
+30646132,table 2 row 22 cell 9,CI candidate,7.8 (6.5-9.2),7.8,6.5,9.2,inside
+30646132,table 2 row 22 cell 10,CI candidate,8.2 (6.8-9.5),8.2,6.8,9.5,inside
+30646132,table 2 row 22 cell 11,CI candidate,9.4 (8.0-10.8),9.4,8.0,10.8,inside
+30646132,table 2 row 24 cell 2,CI candidate,5.5 (4.7-6.3),5.5,4.7,6.3,inside
+30646132,table 2 row 24 cell 3,CI candidate,5.1 (4.2-6.0),5.1,4.2,6.0,inside
+30646132,table 2 row 24 cell 4,CI candidate,7.3 (6.4-8.2),7.3,6.4,8.2,inside
+30646132,table 2 row 24 cell 5,CI candidate,6.5 (5.5-7.5),6.5,5.5,7.5,inside
+30646132,table 2 row 24 cell 6,CI candidate,6.3 (5.1-7.5),6.3,5.1,7.5,inside
+30646132,table 2 row 24 cell 7,CI candidate,7.2 (6.0-8.4),7.2,6.0,8.4,inside
+30646132,table 2 row 24 cell 8,CI candidate,9.2 (7.9-10.5),9.2,7.9,10.5,inside
+30646132,table 2 row 24 cell 9,CI candidate,8.3 (7.0-9.6),8.3,7.0,9.6,inside
+30646132,table 2 row 24 cell 10,CI candidate,9.5 (8.3-10.7),9.5,8.3,10.7,inside
+30646132,table 2 row 24 cell 11,CI candidate,10.3 (8.8-11.8),10.3,8.8,11.8,inside
+30646132,table 2 row 25 cell 2,CI candidate,6.9 (6.1-7.6),6.9,6.1,7.6,inside
+30646132,table 2 row 25 cell 3,CI candidate,6.4 (5.6-7.2),6.4,5.6,7.2,inside
+30646132,table 2 row 25 cell 4,CI candidate,7.5 (6.6-8.4),7.5,6.6,8.4,inside
+30646132,table 2 row 25 cell 5,CI candidate,8.3 (7.2-9.3),8.3,7.2,9.3,inside
+30646132,table 2 row 25 cell 6,CI candidate,8.6 (7.5-9.7),8.6,7.5,9.7,inside
+30646132,table 2 row 25 cell 7,CI candidate,9.4 (8.1-10.7),9.4,8.1,10.7,inside
+30646132,table 2 row 25 cell 8,CI candidate,10.1 (8.8-11.3),10.1,8.8,11.3,inside
+30646132,table 2 row 25 cell 9,CI candidate,10.5 (9.3-11.7),10.5,9.3,11.7,inside
+30646132,table 2 row 25 cell 10,CI candidate,10.5 (9.4-11.6),10.5,9.4,11.6,inside
+30646132,table 2 row 25 cell 11,CI candidate,12.2 (10.8-13.6),12.2,10.8,13.6,inside
+30646132,table 2 row 26 cell 2,CI candidate,6.6 (5.9-7.2),6.6,5.9,7.2,inside
+30646132,table 2 row 26 cell 3,CI candidate,8.1 (7.3-8.9),8.1,7.3,8.9,inside
+30646132,table 2 row 26 cell 4,CI candidate,8.4 (7.6-9.2),8.4,7.6,9.2,inside
+30646132,table 2 row 26 cell 5,CI candidate,8.0 (7.2-8.8),8.0,7.2,8.8,inside
+30646132,table 2 row 26 cell 6,CI candidate,8.7 (7.8-9.6),8.7,7.8,9.6,inside
+30646132,table 2 row 26 cell 7,CI candidate,9.5 (8.5-10.5),9.5,8.5,10.5,inside
+30646132,table 2 row 26 cell 8,CI candidate,10.7 (9.8-11.7),10.7,9.8,11.7,inside
+30646132,table 2 row 26 cell 9,CI candidate,11.5 (10.6-12.4),11.5,10.6,12.4,inside
+30646132,table 2 row 26 cell 10,CI candidate,11.0 (10.0-12.0),11.0,10.0,12.0,inside
+30646132,table 2 row 26 cell 11,CI candidate,11.1 (10.1-12.1),11.1,10.1,12.1,inside
+30646132,table 2 row 27 cell 2,CI candidate,5.0 (4.2-5.9),5.0,4.2,5.9,inside
+30646132,table 2 row 27 cell 3,CI candidate,5.0 (4.2-5.7),5.0,4.2,5.7,inside
+30646132,table 2 row 27 cell 4,CI candidate,4.9 (4.1-5.8),4.9,4.1,5.8,inside
+30646132,table 2 row 27 cell 5,CI candidate,5.8 (5.0-6.7),5.8,5.0,6.7,inside
+30646132,table 2 row 27 cell 6,CI candidate,5.2 (4.4-5.9),5.2,4.4,5.9,inside
+30646132,table 2 row 27 cell 7,CI candidate,5.3 (4.5-6.1),5.3,4.5,6.1,inside
+30646132,table 2 row 27 cell 8,CI candidate,5.4 (4.5-6.3),5.4,4.5,6.3,inside
+30646132,table 2 row 27 cell 9,CI candidate,6.6 (5.7-7.5),6.6,5.7,7.5,inside
+30646132,table 2 row 27 cell 10,CI candidate,5.6 (4.8-6.4),5.6,4.8,6.4,inside
+30646132,table 2 row 27 cell 11,CI candidate,7.0 (6.1-7.8),7.0,6.1,7.8,inside
+29363986,table 1 row 4 cell 3,CI candidate,"9.4 [8.8, 9.9]",9.4,8.8,9.9,inside
+29363986,table 1 row 4 cell 5,CI candidate,"8.4 [7.9, 8.9]",8.4,7.9,8.9,inside
+29363986,table 1 row 5 cell 3,CI candidate,"9.9 [9.4, 10.5]",9.9,9.4,10.5,inside
+29363986,table 1 row 5 cell 5,CI candidate,"8.9 [8.4, 9.4]",8.9,8.4,9.4,inside
+29363986,table 1 row 6 cell 3,CI candidate,"10.5 [9.9, 11.1]",10.5,9.9,11.1,inside
+29363986,table 1 row 6 cell 5,CI candidate,"9.4 [8.9, 10.0]",9.4,8.9,10.0,inside
+29363986,table 1 row 8 cell 3,CI candidate,"12.9 [12.0, 13.8]",12.9,12.0,13.8,inside
+29363986,table 1 row 8 cell 4,CI candidate,"2.29 [2.04, 2.58]",2.29,2.04,2.58,inside
+29363986,table 1 row 8 cell 5,CI candidate,"11.5 [10.7, 12.4]",11.5,10.7,12.4,inside
+29363986,table 1 row 8 cell 6,CI candidate,"2.27 [2.01, 2.56]",2.27,2.01,2.56,inside
+29363986,table 1 row 9 cell 3,CI candidate,"5.6 [5.1, 6.2]",5.6,5.1,6.2,inside
+29363986,table 1 row 9 cell 5,CI candidate,"5.1 [4.6, 5.6]",5.1,4.6,5.6,inside
+29363986,table 1 row 11 cell 3,CI candidate,"2.4 [1.6, 3.7]",2.4,1.6,3.7,inside
+29363986,table 1 row 11 cell 4,CI candidate,"0.25 [0.17, 0.39]",0.25,0.17,0.39,inside
+29363986,table 1 row 11 cell 5,CI candidate,"2.1 [1.4, 3.2]",2.1,1.4,3.2,inside
+29363986,table 1 row 11 cell 6,CI candidate,"0.24 [0.16, 0.36]",0.24,0.16,0.36,inside
+29363986,table 1 row 12 cell 3,CI candidate,"9.6 [8.8, 10.5]",9.6,8.8,10.5,inside
+29363986,table 1 row 12 cell 5,CI candidate,"8.9 [8.2, 9.7]",8.9,8.2,9.7,inside
+29363986,table 1 row 13 cell 3,CI candidate,"13.6 [12.7, 14.6]",13.6,12.7,14.6,inside
+29363986,table 1 row 13 cell 4,CI candidate,"1.41 [1.26, 1.58]",1.41,1.26,1.58,inside
+29363986,table 1 row 13 cell 5,CI candidate,"11.9 [11.1, 12.8]",11.9,11.1,12.8,inside
+29363986,table 1 row 13 cell 6,CI candidate,"1.34 [1.19, 1.50]",1.34,1.19,1.5,inside
+29363986,table 1 row 15 cell 3,CI candidate,"9.4 [8.9, 10.0]",9.4,8.9,10.0,inside
+29363986,table 1 row 15 cell 5,CI candidate,"8.4 [7.9, 8.9]",8.4,7.9,8.9,inside
+29363986,table 1 row 16 cell 3,CI candidate,"12.0 [10.1, 14.1]",12.0,10.1,14.1,inside
+29363986,table 1 row 16 cell 4,CI candidate,"1.27 [1.06, 1.52]",1.27,1.06,1.52,inside
+29363986,table 1 row 16 cell 5,CI candidate,"10.7 [9.0, 12.6]",10.7,9.0,12.6,inside
+29363986,table 1 row 16 cell 6,CI candidate,"1.27 [1.06, 1.52]",1.27,1.06,1.52,inside
+29363986,table 1 row 17 cell 3,CI candidate,"7.1 [5.9, 8.6]",7.1,5.9,8.6,inside
+29363986,table 1 row 17 cell 4,CI candidate,"0.76 [0.62, 0.92]",0.76,0.62,0.92,inside
+29363986,table 1 row 17 cell 5,CI candidate,"6.6 [5.4, 8.0]",6.6,5.4,8.0,inside
+29363986,table 1 row 17 cell 6,CI candidate,"0.78 [0.63, 0.96]",0.78,0.63,0.96,inside
+29363986,table 1 row 19 cell 3,CI candidate,"6.7 [5.6, 8.0]",6.7,5.6,8.0,inside
+29363986,table 1 row 19 cell 4,CI candidate,"0.65 [0.54, 0.79]",0.65,0.54,0.79,inside
+29363986,table 1 row 19 cell 5,CI candidate,"6.0 [4.9, 7.3]",6.0,4.9,7.3,inside
+29363986,table 1 row 19 cell 6,CI candidate,"0.66 [0.54, 0.80]",0.66,0.54,0.8,inside
+29363986,table 1 row 20 cell 3,CI candidate,"10.2 [9.7, 10.8]",10.2,9.7,10.8,inside
+29363986,table 1 row 20 cell 5,CI candidate,"9.1 [8.6, 9.7]",9.1,8.6,9.7,inside
+29363986,table 1 row 22 cell 3,CI candidate,"10.4 [9.8, 11.0]",10.4,9.8,11.0,inside
+29363986,table 1 row 22 cell 5,CI candidate,"9.3 [8.8, 9.8]",9.3,8.8,9.8,inside
+29363986,table 1 row 23 cell 3,CI candidate,"3.8 [2.3, 6.2]",3.8,2.3,6.2,inside
+29363986,table 1 row 23 cell 4,CI candidate,"0.36 [0.22, 0.60]",0.36,0.22,0.6,inside
+29363986,table 1 row 23 cell 5,CI candidate,"3.4 [2.0, 5.8]",3.4,2.0,5.8,inside
+29363986,table 1 row 23 cell 6,CI candidate,"0.37 [0.21, 0.63]",0.37,0.21,0.63,inside
+29363986,table 1 row 24 cell 3,CI candidate,"1.3 [0.9, 2.1]",1.3,0.9,2.1,inside
+29363986,table 1 row 24 cell 4,CI candidate,"0.13 [0.08, 0.20]",0.13,0.08,0.2,inside
+29363986,table 1 row 24 cell 5,CI candidate,"1.1 [0.7, 1.7]",1.1,0.7,1.7,inside
+29363986,table 1 row 24 cell 6,CI candidate,"0.12 [0.07, 0.19]",0.12,0.07,0.19,inside
+29363986,table 1 row 26 cell 3,CI candidate,"8.5 [6.6, 10.9]",8.5,6.6,10.9,inside
+29363986,table 1 row 26 cell 4,CI candidate,"0.92 [0.71, 1.19]",0.92,0.71,1.19,inside
+29363986,table 1 row 26 cell 5,CI candidate,"7.8 [6.0, 10.1]",7.8,6.0,10.1,inside
+29363986,table 1 row 26 cell 6,CI candidate,"0.96 [0.73, 1.25]",0.96,0.73,1.25,inside
+29363986,table 1 row 27 cell 3,CI candidate,"10.2 [9.1, 11.5]",10.2,9.1,11.5,inside
+29363986,table 1 row 27 cell 4,CI candidate,"1.11 [0.97, 1.27]",1.11,0.97,1.27,inside
+29363986,table 1 row 27 cell 5,CI candidate,"9.5 [8.4, 10.7]",9.5,8.4,10.7,inside
+29363986,table 1 row 27 cell 6,CI candidate,"1.17 [1.02, 1.34]",1.17,1.02,1.34,inside
+29363986,table 1 row 28 cell 3,CI candidate,"9.2 [8.6, 9.8]",9.2,8.6,9.8,inside
+29363986,table 1 row 28 cell 5,CI candidate,"8.1 [7.6, 8.6]",8.1,7.6,8.6,inside
+29363986,table 1 row 30 cell 3,CI candidate,"10.6 [9.2, 12.1]",10.6,9.2,12.1,inside
+29363986,table 1 row 30 cell 4,CI candidate,"1.22 [1.04, 1.44]",1.22,1.04,1.44,inside
+29363986,table 1 row 30 cell 5,CI candidate,"10.0 [8.7, 11.5]",10.0,8.7,11.5,inside
+29363986,table 1 row 30 cell 6,CI candidate,"1.31 [1.12, 1.54]",1.31,1.12,1.54,inside
+29363986,table 1 row 31 cell 3,CI candidate,"10.0 [8.6, 11.5]",10.0,8.6,11.5,inside
+29363986,table 1 row 31 cell 4,CI candidate,"1.15 [0.98, 1.36]",1.15,0.98,1.36,inside
+29363986,table 1 row 31 cell 5,CI candidate,"8.7 [7.5, 10.2]",8.7,7.5,10.2,inside
+29363986,table 1 row 31 cell 6,CI candidate,"1.15 [0.97, 1.36]",1.15,0.97,1.36,inside
+29363986,table 1 row 32 cell 3,CI candidate,"8.7 [8.1, 9.3]",8.7,8.1,9.3,inside
+29363986,table 1 row 32 cell 5,CI candidate,"7.6 [7.1, 8.2]",7.6,7.1,8.2,inside
+29363986,table 1 row 34 cell 3,CI candidate,"12.5 [11.2, 13.8]",12.5,11.2,13.8,inside
+29363986,table 1 row 34 cell 4,CI candidate,"1.64 [1.45, 1.86]",1.64,1.45,1.86,inside
+29363986,table 1 row 34 cell 5,CI candidate,"11.6 [10.4, 12.9]",11.6,10.4,12.9,inside
+29363986,table 1 row 34 cell 6,CI candidate,"1.74 [1.54, 1.98]",1.74,1.54,1.98,inside
+29363986,table 1 row 35 cell 3,CI candidate,"7.6 [7.1, 8.1]",7.6,7.1,8.1,inside
+29363986,table 1 row 35 cell 5,CI candidate,"6.6 [6.2, 7.1]",6.6,6.2,7.1,inside
+29363986,table 1 row 36 cell 3,CI candidate,"16.0 [12.7, 20.1]",16.0,12.7,20.1,inside
+29363986,table 1 row 36 cell 4,CI candidate,"2.11 [1.66, 2.68]",2.11,1.66,2.68,inside
+29363986,table 1 row 36 cell 5,CI candidate,"12.9 [10.3, 16.0]",12.9,10.3,16.0,inside
+29363986,table 1 row 36 cell 6,CI candidate,"1.94 [1.54, 2.45]",1.94,1.54,2.45,inside
+29363986,table 1 row 37 cell 3,CI candidate,"7.5 [4.6, 12.0]",7.5,4.6,12.0,inside
+29363986,table 1 row 37 cell 4,CI candidate,"0.99 [0.61, 1.61]",0.99,0.61,1.61,inside
+29363986,table 1 row 37 cell 5,CI candidate,"7.4 [4.5, 11.9]",7.4,4.5,11.9,inside
+29363986,table 1 row 37 cell 6,CI candidate,"1.11 [0.68, 1.82]",1.11,0.68,1.82,inside
+29363986,table 1 row 38 cell 3,CI candidate,"6.1 [4.4, 8.3]",6.1,4.4,8.3,inside
+29363986,table 1 row 38 cell 4,CI candidate,"0.80 [0.58, 1.10]",0.8,0.58,1.1,inside
+29363986,table 1 row 38 cell 5,CI candidate,"5.4 [3.8, 7.6]",5.4,3.8,7.6,inside
+29363986,table 1 row 38 cell 6,CI candidate,"0.82 [0.58, 1.16]",0.82,0.58,1.16,inside
+29363986,table 1 row 40 cell 3,CI candidate,"8.4 [7.3, 9.5]",8.4,7.3,9.5,inside
+29363986,table 1 row 40 cell 4,CI candidate,"1.23 [0.99, 1.53]",1.23,0.99,1.53,inside
+29363986,table 1 row 40 cell 5,CI candidate,"7.7 [6.7, 8.9]",7.7,6.7,8.9,inside
+29363986,table 1 row 40 cell 6,CI candidate,"1.35 [1.08, 1.68]",1.35,1.08,1.68,inside
+29363986,table 1 row 41 cell 3,CI candidate,"10.1 [9.2, 11.0]",10.1,9.2,11.0,inside
+29363986,table 1 row 41 cell 4,CI candidate,"1.49 [1.22, 1.80]",1.49,1.22,1.8,inside
+29363986,table 1 row 41 cell 5,CI candidate,"9.3 [8.5, 10.2]",9.3,8.5,10.2,inside
+29363986,table 1 row 41 cell 6,CI candidate,"1.63 [1.34, 1.98]",1.63,1.34,1.98,inside
+29363986,table 1 row 42 cell 3,CI candidate,"11.0 [10.1, 12.0]",11.0,10.1,12.0,inside
+29363986,table 1 row 42 cell 4,CI candidate,"1.63 [1.34, 1.97]",1.63,1.34,1.97,inside
+29363986,table 1 row 42 cell 5,CI candidate,"9.8 [8.9, 10.7]",9.8,8.9,10.7,inside
+29363986,table 1 row 42 cell 6,CI candidate,"1.71 [1.41, 2.08]",1.71,1.41,2.08,inside
+29363986,table 1 row 43 cell 3,CI candidate,"6.8 [5.7, 8.0]",6.8,5.7,8.0,inside
+29363986,table 1 row 43 cell 5,CI candidate,"5.7 [4.8, 6.8]",5.7,4.8,6.8,inside
+29363986,table 1 row 45 cell 3,CI candidate,"11.8 [10.5, 13.2]",11.8,10.5,13.2,inside
+29363986,table 1 row 45 cell 4,CI candidate,"1.30 [1.14, 1.49]",1.3,1.14,1.49,inside
+29363986,table 1 row 45 cell 5,CI candidate,"10.9 [9.7, 12.3]",10.9,9.7,12.3,inside
+29363986,table 1 row 45 cell 6,CI candidate,"1.36 [1.19, 1.56]",1.36,1.19,1.56,inside
+29363986,table 1 row 46 cell 3,CI candidate,"9.0 [8.5, 9.6]",9.0,8.5,9.6,inside
+29363986,table 1 row 46 cell 5,CI candidate,"8.0 [7.5, 8.6]",8.0,7.5,8.6,inside
+29363986,table 2 row 4 cell 3,CI candidate,"62.0 [58.9, 65.0]",62.0,58.9,65.0,inside
+29363986,table 2 row 4 cell 5,CI candidate,"46.7 [43.7, 49.7]",46.7,43.7,49.7,inside
+29363986,table 2 row 4 cell 7,CI candidate,"59.9 [57.0, 62.7]",59.9,57.0,62.7,inside
+29363986,table 2 row 6 cell 3,CI candidate,"63.6 [59.8, 67.2]",63.6,59.8,67.2,inside
+29363986,table 2 row 6 cell 4,CI candidate,"1.09 [0.98, 1.22]",1.09,0.98,1.22,inside
+29363986,table 2 row 6 cell 5,CI candidate,"48.6 [44.9, 52.4]",48.6,44.9,52.4,inside
+29363986,table 2 row 6 cell 6,CI candidate,"1.16 [1.01, 1.33]",1.16,1.01,1.33,inside
+29363986,table 2 row 6 cell 7,CI candidate,"59.7 [56.1, 63.1]",59.7,56.1,63.1,inside
+29363986,table 2 row 6 cell 8,CI candidate,"0.99 [0.89, 1.09]",0.99,0.89,1.09,inside
+29363986,table 2 row 7 cell 3,CI candidate,"58.1 [52.9, 63.1]",58.1,52.9,63.1,inside
+29363986,table 2 row 7 cell 5,CI candidate,"42.0 [37.2, 47.0]",42.0,37.2,47.0,inside
+29363986,table 2 row 7 cell 7,CI candidate,"60.4 [55.3, 65.3]",60.4,55.3,65.3,inside
+29363986,table 2 row 9 cell 4,CI candidate,"0.27 [0.14, 0.49]",0.27,0.14,0.49,inside
+29363986,table 2 row 9 cell 5,CI candidate,"59.5 [40.2, 76.3]",59.5,40.2,76.3,inside
+29363986,table 2 row 9 cell 6,CI candidate,"1.16 [0.83, 1.61]",1.16,0.83,1.61,inside
+29363986,table 2 row 9 cell 7,CI candidate,"62.9 [43.3, 79.0]",62.9,43.3,79.0,inside
+29363986,table 2 row 9 cell 8,CI candidate,"1.01 [0.75, 1.37]",1.01,0.75,1.37,inside
+29363986,table 2 row 10 cell 3,CI candidate,"68.6 [64.3, 72.5]",68.6,64.3,72.5,inside
+29363986,table 2 row 10 cell 5,CI candidate,"51.4 [46.9, 55.9]",51.4,46.9,55.9,inside
+29363986,table 2 row 10 cell 7,CI candidate,"62.1 [57.7, 66.4]",62.1,57.7,66.4,inside
+29363986,table 2 row 11 cell 3,CI candidate,"62.1 [58.4, 65.8]",62.1,58.4,65.8,inside
+29363986,table 2 row 11 cell 4,CI candidate,"0.91 [0.83, 0.99]",0.91,0.83,0.99,inside
+29363986,table 2 row 11 cell 5,CI candidate,"41.7 [37.9, 45.6]",41.7,37.9,45.6,inside
+29363986,table 2 row 11 cell 6,CI candidate,"0.81 [0.71, 0.92]",0.81,0.71,0.92,inside
+29363986,table 2 row 11 cell 7,CI candidate,"57.9 [54.1, 61.5]",57.9,54.1,61.5,inside
+29363986,table 2 row 11 cell 8,CI candidate,"0.93 [0.85, 1.02]",0.93,0.85,1.02,inside
+29363986,table 2 row 13 cell 3,CI candidate,"63.3 [60.1, 66.3]",63.3,60.1,66.3,inside
+29363986,table 2 row 13 cell 5,CI candidate,"43.1 [40.0, 46.2]",43.1,40.0,46.2,inside
+29363986,table 2 row 13 cell 7,CI candidate,"57.4 [54.3, 60.5]",57.4,54.3,60.5,inside
+29363986,table 2 row 14 cell 3,CI candidate,"61.9 [53.2, 70.0]",61.9,53.2,70.0,inside
+29363986,table 2 row 14 cell 4,CI candidate,"0.98 [0.85, 1.13]",0.98,0.85,1.13,inside
+29363986,table 2 row 14 cell 5,CI candidate,"55.9 [47.2, 64.3]",55.9,47.2,64.3,inside
+29363986,table 2 row 14 cell 6,CI candidate,"1.30 [1.09, 1.54]",1.3,1.09,1.54,inside
+29363986,table 2 row 14 cell 7,CI candidate,"64.1 [55.2, 72.2]",64.1,55.2,72.2,inside
+29363986,table 2 row 14 cell 8,CI candidate,"1.12 [0.97, 1.29]",1.12,0.97,1.29,inside
+29363986,table 2 row 15 cell 3,CI candidate,"55.9 [45.2, 66.0]",55.9,45.2,66.0,inside
+29363986,table 2 row 15 cell 4,CI candidate,"0.88 [0.73, 1.07]",0.88,0.73,1.07,inside
+29363986,table 2 row 15 cell 5,CI candidate,"52.3 [42.2, 62.2]",52.3,42.2,62.2,inside
+29363986,table 2 row 15 cell 6,CI candidate,"1.21 [0.99, 1.49]",1.21,0.99,1.49,inside
+29363986,table 2 row 15 cell 7,CI candidate,"66.2 [57.4, 74.0]",66.2,57.4,74.0,inside
+29363986,table 2 row 15 cell 8,CI candidate,"1.15 [1.00, 1.32]",1.15,1.0,1.32,inside
+29363986,table 2 row 17 cell 3,CI candidate,"50.5 [40.8, 60.2]",50.5,40.8,60.2,inside
+29363986,table 2 row 17 cell 4,CI candidate,"0.78 [0.64, 0.96]",0.78,0.64,0.96,inside
+29363986,table 2 row 17 cell 5,CI candidate,"51.8 [42.2, 61.3]",51.8,42.2,61.3,inside
+29363986,table 2 row 17 cell 6,CI candidate,"1.14 [0.93, 1.39]",1.14,0.93,1.39,inside
+29363986,table 2 row 17 cell 7,CI candidate,"63.8 [54.5, 72.2]",63.8,54.5,72.2,inside
+29363986,table 2 row 17 cell 8,CI candidate,"1.08 [0.93, 1.25]",1.08,0.93,1.25,inside
+29363986,table 2 row 18 cell 3,CI candidate,"64.4 [61.5, 67.3]",64.4,61.5,67.3,inside
+29363986,table 2 row 18 cell 5,CI candidate,"45.6 [42.6, 48.6]",45.6,42.6,48.6,inside
+29363986,table 2 row 18 cell 7,CI candidate,"59.0 [56.1, 61.9]",59.0,56.1,61.9,inside
+29363986,table 2 row 20 cell 3,CI candidate,"63.0 [60.1, 65.9]",63.0,60.1,65.9,inside
+29363986,table 2 row 20 cell 5,CI candidate,"46.5 [43.5, 49.5]",46.5,43.5,49.5,inside
+29363986,table 2 row 20 cell 7,CI candidate,"59.5 [56.6, 62.4]",59.5,56.6,62.4,inside
+29363986,table 2 row 21 cell 4,CI candidate,"0.51 [0.26, 0.99]",0.51,0.26,0.99,inside
+29363986,table 2 row 21 cell 5,CI candidate,"49.1 [24.3, 74.4]",49.1,24.3,74.4,inside
+29363986,table 2 row 21 cell 6,CI candidate,"1.06 [0.60, 1.86]",1.06,0.6,1.86,inside
+29363986,table 2 row 21 cell 7,CI candidate,"67.4 [45.0, 84.0]",67.4,45.0,84.0,inside
+29363986,table 2 row 21 cell 8,CI candidate,"1.13 [0.83, 1.54]",1.13,0.83,1.54,inside
+29363986,table 2 row 22 cell 3,CI candidate,"37.6 [19.9, 59.3]",37.6,19.9,59.3,inside
+29363986,table 2 row 22 cell 4,CI candidate,"0.60 [0.34, 1.04]",0.6,0.34,1.04,inside
+29363986,table 2 row 22 cell 5,CI candidate,"53.7 [31.7, 74.4]",53.7,31.7,74.4,inside
+29363986,table 2 row 22 cell 6,CI candidate,"1.16 [0.75, 1.77]",1.16,0.75,1.77,inside
+29363986,table 2 row 22 cell 7,CI candidate,"55.0 [32.7, 75.4]",55.0,32.7,75.4,inside
+29363986,table 2 row 22 cell 8,CI candidate,"0.92 [0.61, 1.40]",0.92,0.61,1.4,inside
+29363986,table 2 row 24 cell 3,CI candidate,"60.4 [46.0, 73.2]",60.4,46.0,73.2,inside
+29363986,table 2 row 24 cell 4,CI candidate,"0.98 [0.77, 1.24]",0.98,0.77,1.24,inside
+29363986,table 2 row 24 cell 5,CI candidate,"55.1 [42.4, 67.2]",55.1,42.4,67.2,inside
+29363986,table 2 row 24 cell 6,CI candidate,"1.17 [0.92, 1.50]",1.17,0.92,1.5,inside
+29363986,table 2 row 24 cell 7,CI candidate,"69.7 [57.9, 79.3]",69.7,57.9,79.3,inside
+29363986,table 2 row 24 cell 8,CI candidate,"1.17 [0.99, 1.38]",1.17,0.99,1.38,inside
+29363986,table 2 row 25 cell 3,CI candidate,"63.6 [57.4, 69.4]",63.6,57.4,69.4,inside
+29363986,table 2 row 25 cell 4,CI candidate,"1.03 [0.93, 1.15]",1.03,0.93,1.15,inside
+29363986,table 2 row 25 cell 5,CI candidate,"42.2 [36.0, 48.7]",42.2,36.0,48.7,inside
+29363986,table 2 row 25 cell 6,CI candidate,"0.90 [0.76, 1.07]",0.9,0.76,1.07,inside
+29363986,table 2 row 25 cell 7,CI candidate,"56.3 [49.9, 62.4]",56.3,49.9,62.4,inside
+29363986,table 2 row 25 cell 8,CI candidate,"0.95 [0.84, 1.07]",0.95,0.84,1.07,inside
+29363986,table 2 row 26 cell 3,CI candidate,"61.6 [58.2, 64.9]",61.6,58.2,64.9,inside
+29363986,table 2 row 26 cell 5,CI candidate,"46.9 [43.6, 50.3]",46.9,43.6,50.3,inside
+29363986,table 2 row 26 cell 7,CI candidate,"59.5 [56.3, 62.7]",59.5,56.3,62.7,inside
+29363986,table 2 row 28 cell 3,CI candidate,"58.8 [52.1, 65.3]",58.8,52.1,65.3,inside
+29363986,table 2 row 28 cell 4,CI candidate,"0.92 [0.82, 1.05]",0.92,0.82,1.05,inside
+29363986,table 2 row 28 cell 5,CI candidate,"51.4 [44.4, 58.4]",51.4,44.4,58.4,inside
+29363986,table 2 row 28 cell 6,CI candidate,"1.19 [1.00, 1.41]",1.19,1.0,1.41,inside
+29363986,table 2 row 28 cell 7,CI candidate,"61.3 [54.3, 67.9]",61.3,54.3,67.9,inside
+29363986,table 2 row 28 cell 8,CI candidate,"1.07 [0.93, 1.22]",1.07,0.93,1.22,inside
+29363986,table 2 row 29 cell 3,CI candidate,"61.6 [53.4, 69.2]",61.6,53.4,69.2,inside
+29363986,table 2 row 29 cell 4,CI candidate,"0.97 [0.84, 1.12]",0.97,0.84,1.12,inside
+29363986,table 2 row 29 cell 5,CI candidate,"49.2 [41.5, 56.9]",49.2,41.5,56.9,inside
+29363986,table 2 row 29 cell 6,CI candidate,"1.14 [0.95, 1.36]",1.14,0.95,1.36,inside
+29363986,table 2 row 29 cell 7,CI candidate,"63.8 [56.6, 70.4]",63.8,56.6,70.4,inside
+29363986,table 2 row 29 cell 8,CI candidate,"1.11 [0.97, 1.27]",1.11,0.97,1.27,inside
+29363986,table 2 row 30 cell 3,CI candidate,"63.7 [60.0, 67.1]",63.7,60.0,67.1,inside
+29363986,table 2 row 30 cell 5,CI candidate,"43.3 [39.6, 47.0]",43.3,39.6,47.0,inside
+29363986,table 2 row 30 cell 7,CI candidate,"57.4 [53.6, 61.1]",57.4,53.6,61.1,inside
+29363986,table 2 row 32 cell 3,CI candidate,"63.6 [58.0, 68.9]",63.6,58.0,68.9,inside
+29363986,table 2 row 32 cell 4,CI candidate,"1.03 [0.93, 1.14]",1.03,0.93,1.14,inside
+29363986,table 2 row 32 cell 5,CI candidate,"55.0 [49.6, 60.2]",55.0,49.6,60.2,inside
+29363986,table 2 row 32 cell 6,CI candidate,"1.38 [1.21, 1.56]",1.38,1.21,1.56,inside
+29363986,table 2 row 32 cell 7,CI candidate,"67.5 [62.6, 72.1]",67.5,62.6,72.1,inside
+29363986,table 2 row 32 cell 8,CI candidate,"1.27 [1.15, 1.40]",1.27,1.15,1.4,inside
+29363986,table 2 row 33 cell 3,CI candidate,"62.0 [58.4, 65.4]",62.0,58.4,65.4,inside
+29363986,table 2 row 33 cell 5,CI candidate,"40.0 [36.7, 43.4]",40.0,36.7,43.4,inside
+29363986,table 2 row 33 cell 7,CI candidate,"53.3 [49.8, 56.8]",53.3,49.8,56.8,inside
+29363986,table 2 row 34 cell 3,CI candidate,"64.4 [53.4, 74.0]",64.4,53.4,74.0,inside
+29363986,table 2 row 34 cell 4,CI candidate,"1.04 [0.87, 1.23]",1.04,0.87,1.23,inside
+29363986,table 2 row 34 cell 5,CI candidate,"48.9 [37.8, 60.1]",48.9,37.8,60.1,inside
+29363986,table 2 row 34 cell 6,CI candidate,"1.22 [0.96, 1.57]",1.22,0.96,1.57,inside
+29363986,table 2 row 34 cell 7,CI candidate,"64.8 [53.4, 74.7]",64.8,53.4,74.7,inside
+29363986,table 2 row 34 cell 8,CI candidate,"1.21 [1.02, 1.45]",1.21,1.02,1.45,inside
+29363986,table 2 row 35 cell 3,CI candidate,"60.5 [38.0, 79.3]",60.5,38.0,79.3,inside
+29363986,table 2 row 35 cell 4,CI candidate,"0.98 [0.68, 1.41]",0.98,0.68,1.41,inside
+29363986,table 2 row 35 cell 5,CI candidate,"44.0 [23.1, 67.3]",44.0,23.1,67.3,inside
+29363986,table 2 row 35 cell 6,CI candidate,"1.10 [0.64, 1.90]",1.1,0.64,1.9,inside
+29363986,table 2 row 35 cell 7,CI candidate,"66.2 [41.6, 84.4]",66.2,41.6,84.4,inside
+29363986,table 2 row 35 cell 8,CI candidate,"1.24 [0.88, 1.76]",1.24,0.88,1.76,inside
+29363986,table 2 row 36 cell 3,CI candidate,"43.0 [28.3, 59.0]",43.0,28.3,59.0,inside
+29363986,table 2 row 36 cell 4,CI candidate,"0.69 [0.48, 1.01]",0.69,0.48,1.01,inside
+29363986,table 2 row 36 cell 5,CI candidate,"31.3 [19.5, 46.3]",31.3,19.5,46.3,inside
+29363986,table 2 row 36 cell 6,CI candidate,"0.78 [0.50, 1.22]",0.78,0.5,1.22,inside
+29363986,table 2 row 36 cell 7,CI candidate,"41.6 [27.0, 57.8]",41.6,27.0,57.8,inside
+29363986,table 2 row 36 cell 8,CI candidate,"0.78 [0.53, 1.15]",0.78,0.53,1.15,inside
+29363986,table 2 row 38 cell 3,CI candidate,"59.2 [52.1, 65.9]",59.2,52.1,65.9,inside
+29363986,table 2 row 38 cell 4,CI candidate,"1.13 [0.92, 1.39]",1.13,0.92,1.39,inside
+29363986,table 2 row 38 cell 5,CI candidate,"47.3 [40.2, 54.6]",47.3,40.2,54.6,inside
+29363986,table 2 row 38 cell 6,CI candidate,"0.84 [0.68, 1.04]",0.84,0.68,1.04,inside
+29363986,table 2 row 38 cell 7,CI candidate,"64.8 [57.9, 71.2]",64.8,57.9,71.2,inside
+29363986,table 2 row 38 cell 8,CI candidate,"0.97 [0.84, 1.12]",0.97,0.84,1.12,inside
+29363986,table 2 row 39 cell 3,CI candidate,"62.4 [57.1, 67.3]",62.4,57.1,67.3,inside
+29363986,table 2 row 39 cell 4,CI candidate,"1.19 [0.99, 1.43]",1.19,0.99,1.43,inside
+29363986,table 2 row 39 cell 5,CI candidate,"45.9 [40.9, 50.9]",45.9,40.9,50.9,inside
+29363986,table 2 row 39 cell 6,CI candidate,"0.82 [0.68, 0.98]",0.82,0.68,0.98,inside
+29363986,table 2 row 39 cell 7,CI candidate,"61.9 [56.8, 66.7]",61.9,56.8,66.7,inside
+29363986,table 2 row 39 cell 8,CI candidate,"0.92 [0.81, 1.05]",0.92,0.81,1.05,inside
+29363986,table 2 row 40 cell 3,CI candidate,"66.3 [61.5, 70.7]",66.3,61.5,70.7,inside
+29363986,table 2 row 40 cell 4,CI candidate,"1.26 [1.05, 1.52]",1.26,1.05,1.52,inside
+29363986,table 2 row 40 cell 5,CI candidate,"43.5 [38.8, 48.2]",43.5,38.8,48.2,inside
+29363986,table 2 row 40 cell 6,CI candidate,"0.78 [0.65, 0.93]",0.78,0.65,0.93,inside
+29363986,table 2 row 40 cell 7,CI candidate,"54.6 [49.9, 59.2]",54.6,49.9,59.2,inside
+29363986,table 2 row 40 cell 8,CI candidate,"0.81 [0.71, 0.93]",0.81,0.71,0.93,inside
+29363986,table 2 row 41 cell 3,CI candidate,"52.4 [43.6, 61.0]",52.4,43.6,61.0,inside
+29363986,table 2 row 41 cell 5,CI candidate,"56.1 [47.8, 64.0]",56.1,47.8,64.0,inside
+29363986,table 2 row 41 cell 7,CI candidate,"67.0 [59.9, 73.4]",67.0,59.9,73.4,inside
+29363986,table 2 row 43 cell 3,CI candidate,"61.1 [54.2, 67.6]",61.1,54.2,67.6,inside
+29363986,table 2 row 43 cell 4,CI candidate,"0.98 [0.87, 1.11]",0.98,0.87,1.11,inside
+29363986,table 2 row 43 cell 5,CI candidate,"39.0 [33.2, 45.1]",39.0,33.2,45.1,inside
+29363986,table 2 row 43 cell 6,CI candidate,"0.81 [0.68, 0.96]",0.81,0.68,0.96,inside
+29363986,table 2 row 43 cell 7,CI candidate,"49.0 [42.7, 55.4]",49.0,42.7,55.4,inside
+29363986,table 2 row 43 cell 8,CI candidate,"0.79 [0.69, 0.91]",0.79,0.69,0.91,inside
+29363986,table 2 row 44 cell 3,CI candidate,"62.2 [58.7, 65.4]",62.2,58.7,65.4,inside
+29363986,table 2 row 44 cell 5,CI candidate,"48.1 [44.8, 51.6]",48.1,44.8,51.6,inside
+29363986,table 2 row 44 cell 7,CI candidate,"61.9 [58.7, 65.0]",61.9,58.7,65.0,inside
+29363986,table 2 row 46 cell 3,CI candidate,"46.0 [41.4, 50.7]",46.0,41.4,50.7,inside
+29363986,table 2 row 46 cell 5,CI candidate,"32.1 [27.4, 37.1]",32.1,27.4,37.1,inside
+29363986,table 2 row 46 cell 7,CI candidate,"47.0 [42.2, 51.8]",47.0,42.2,51.8,inside
+29363986,table 2 row 47 cell 3,CI candidate,"70.3 [66.0, 74.3]",70.3,66.0,74.3,inside
+29363986,table 2 row 47 cell 4,CI candidate,"1.53 [1.36, 1.72]",1.53,1.36,1.72,inside
+29363986,table 2 row 47 cell 5,CI candidate,"52.4 [47.9, 56.8]",52.4,47.9,56.8,inside
+29363986,table 2 row 47 cell 6,CI candidate,"1.63 [1.37, 1.94]",1.63,1.37,1.94,inside
+29363986,table 2 row 47 cell 7,CI candidate,"64.5 [60.3, 68.6]",64.5,60.3,68.6,inside
+29363986,table 2 row 47 cell 8,CI candidate,"1.37 [1.22, 1.55]",1.37,1.22,1.55,inside
+29363986,table 2 row 48 cell 3,CI candidate,"81.6 [74.5, 87.0]",81.6,74.5,87.0,inside
+29363986,table 2 row 48 cell 4,CI candidate,"1.77 [1.56, 2.01]",1.77,1.56,2.01,inside
+29363986,table 2 row 48 cell 5,CI candidate,"71.2 [63.2, 78.0]",71.2,63.2,78.0,inside
+29363986,table 2 row 48 cell 6,CI candidate,"2.22 [1.85, 2.67]",2.22,1.85,2.67,inside
+29363986,table 2 row 48 cell 7,CI candidate,"82.7 [76.2, 87.7]",82.7,76.2,87.7,inside
+29363986,table 2 row 48 cell 8,CI candidate,"1.76 [1.56, 1.99]",1.76,1.56,1.99,inside
+29363986,table 2 row 51 cell 3,CI candidate,"66.6 [63.0, 70.0]",66.6,63.0,70.0,inside
+29363986,table 2 row 51 cell 4,CI candidate,"1.23 [1.10, 1.38]",1.23,1.1,1.38,inside
+29363986,table 2 row 51 cell 5,CI candidate,"57.5 [53.8, 61.1]",57.5,53.8,61.1,inside
+29363986,table 2 row 51 cell 6,CI candidate,"2.07 [1.67, 2.56]",2.07,1.67,2.56,inside
+29363986,table 2 row 51 cell 7,CI candidate,"73.1 [69.7, 76.2]",73.1,69.7,76.2,inside
+29363986,table 2 row 51 cell 8,CI candidate,"1.99 [1.70, 2.33]",1.99,1.7,2.33,inside
+29363986,table 2 row 52 cell 3,CI candidate,"54.0 [48.6, 59.3]",54.0,48.6,59.3,inside
+29363986,table 2 row 52 cell 5,CI candidate,"27.8 [22.5, 33.9]",27.8,22.5,33.9,inside
+29363986,table 2 row 52 cell 7,CI candidate,"36.8 [31.4, 42.5]",36.8,31.4,42.5,inside
+29363986,table 3 row 4 cell 2,CI candidate,"31.7 [29.0, 34.6]",31.7,29.0,34.6,inside
+29363986,table 3 row 4 cell 3,CI candidate,"30.3 [27.8, 33.0]",30.3,27.8,33.0,inside
+29363986,table 3 row 4 cell 4,CI candidate,"14.9 [12.5, 17.7]",14.9,12.5,17.7,inside
+29363986,table 3 row 4 cell 5,CI candidate,"23.0 [20.6, 25.6]",23.0,20.6,25.6,inside
+29363986,table 3 row 6 cell 2,CI candidate,"33.3 [29.8, 36.9]",33.3,29.8,36.9,inside
+29363986,table 3 row 6 cell 3,CI candidate,"30.4 [27.3, 33.7]",30.4,27.3,33.7,inside
+29363986,table 3 row 6 cell 4,CI candidate,"15.3 [12.3, 19.0]",15.3,12.3,19.0,inside
+29363986,table 3 row 6 cell 5,CI candidate,"21.0 [18.3, 24.0]",21.0,18.3,24.0,inside
+29363986,table 3 row 7 cell 2,CI candidate,"28.0 [23.9, 32.6]",28.0,23.9,32.6,inside
+29363986,table 3 row 7 cell 3,CI candidate,"30.2 [25.9, 35.0]",30.2,25.9,35.0,inside
+29363986,table 3 row 7 cell 4,CI candidate,"13.9 [10.6, 17.9]",13.9,10.6,17.9,inside
+29363986,table 3 row 7 cell 5,CI candidate,"28.0 [23.9, 32.6]",28.0,23.9,32.6,inside
+29363986,table 3 row 9 cell 4,CI candidate,"45.8 [26.3, 66.7]",45.8,26.3,66.7,inside
+29363986,table 3 row 9 cell 5,CI candidate,"36.0 [20.3, 55.4]",36.0,20.3,55.4,inside
+29363986,table 3 row 10 cell 2,CI candidate,"37.3 [33.0, 41.7]",37.3,33.0,41.7,inside
+29363986,table 3 row 10 cell 3,CI candidate,"31.5 [27.3, 35.9]",31.5,27.3,35.9,inside
+29363986,table 3 row 10 cell 4,CI candidate,"14.0 [11.4, 17.2]",14.0,11.4,17.2,inside
+29363986,table 3 row 10 cell 5,CI candidate,"17.3 [14.1, 20.9]",17.3,14.1,20.9,inside
+29363986,table 3 row 11 cell 2,CI candidate,"29.7 [26.0, 33.6]",29.7,26.0,33.6,inside
+29363986,table 3 row 11 cell 3,CI candidate,"32.5 [29.2, 36.0]",32.5,29.2,36.0,inside
+29363986,table 3 row 11 cell 4,CI candidate,"12.0 [9.6, 14.8]",12.0,9.6,14.8,inside
+29363986,table 3 row 11 cell 5,CI candidate,"25.8 [22.7, 29.2]",25.8,22.7,29.2,inside
+29363986,table 3 row 13 cell 2,CI candidate,"29.5 [26.8, 32.2]",29.5,26.8,32.2,inside
+29363986,table 3 row 13 cell 3,CI candidate,"33.8 [30.9, 36.9]",33.8,30.9,36.9,inside
+29363986,table 3 row 13 cell 4,CI candidate,"13.6 [11.3, 16.2]",13.6,11.3,16.2,inside
+29363986,table 3 row 13 cell 5,CI candidate,"23.1 [20.6, 25.9]",23.1,20.6,25.9,inside
+29363986,table 3 row 14 cell 2,CI candidate,"41.2 [32.6, 50.3]",41.2,32.6,50.3,inside
+29363986,table 3 row 14 cell 3,CI candidate,"20.8 [15.1, 27.9]",20.8,15.1,27.9,inside
+29363986,table 3 row 14 cell 4,CI candidate,"14.7 [10.1, 20.9]",14.7,10.1,20.9,inside
+29363986,table 3 row 14 cell 5,CI candidate,"23.3 [16.4, 32.1]",23.3,16.4,32.1,inside
+29363986,table 3 row 15 cell 2,CI candidate,"30.9 [22.3, 41.0]",30.9,22.3,41.0,inside
+29363986,table 3 row 15 cell 3,CI candidate,"25.6 [19.0, 33.5]",25.6,19.0,33.5,inside
+29363986,table 3 row 15 cell 4,CI candidate,"21.5 [12.1, 35.3]",21.5,12.1,35.3,inside
+29363986,table 3 row 15 cell 5,CI candidate,"22.1 [16.0, 29.7]",22.1,16.0,29.7,inside
+29363986,table 3 row 17 cell 2,CI candidate,"30.0 [22.0, 39.4]",30.0,22.0,39.4,inside
+29363986,table 3 row 17 cell 3,CI candidate,"20.9 [15.1, 28.3]",20.9,15.1,28.3,inside
+29363986,table 3 row 17 cell 4,CI candidate,"21.9 [13.3, 33.8]",21.9,13.3,33.8,inside
+29363986,table 3 row 17 cell 5,CI candidate,"27.2 [19.9, 36.0]",27.2,19.9,36.0,inside
+29363986,table 3 row 18 cell 2,CI candidate,"32.1 [29.3, 35.0]",32.1,29.3,35.0,inside
+29363986,table 3 row 18 cell 3,CI candidate,"32.3 [29.6, 35.2]",32.3,29.6,35.2,inside
+29363986,table 3 row 18 cell 4,CI candidate,"13.4 [11.4, 15.7]",13.4,11.4,15.7,inside
+29363986,table 3 row 18 cell 5,CI candidate,"22.1 [19.8, 24.7]",22.1,19.8,24.7,inside
+29363986,table 3 row 20 cell 2,CI candidate,"32.3 [29.5, 35.2]",32.3,29.5,35.2,inside
+29363986,table 3 row 20 cell 3,CI candidate,"30.9 [28.3, 33.6]",30.9,28.3,33.6,inside
+29363986,table 3 row 20 cell 4,CI candidate,"14.2 [12.2, 16.5]",14.2,12.2,16.5,inside
+29363986,table 3 row 20 cell 5,CI candidate,"22.7 [20.3, 25.3]",22.7,20.3,25.3,inside
+29363986,table 3 row 24 cell 2,CI candidate,"40.5 [28.4, 53.9]",40.5,28.4,53.9,inside
+29363986,table 3 row 24 cell 3,CI candidate,"20.6 [13.2, 30.7]",20.6,13.2,30.7,inside
+29363986,table 3 row 24 cell 5,CI candidate,"24.2 [15.7, 35.4]",24.2,15.7,35.4,inside
+29363986,table 3 row 25 cell 2,CI candidate,"30.5 [24.7, 36.8]",30.5,24.7,36.8,inside
+29363986,table 3 row 25 cell 3,CI candidate,"33.1 [27.3, 39.5]",33.1,27.3,39.5,inside
+29363986,table 3 row 25 cell 4,CI candidate,"11.7 [8.6, 15.8]",11.7,8.6,15.8,inside
+29363986,table 3 row 25 cell 5,CI candidate,"24.7 [19.6, 30.7]",24.7,19.6,30.7,inside
+29363986,table 3 row 26 cell 2,CI candidate,"30.6 [27.6, 33.8]",30.6,27.6,33.8,inside
+29363986,table 3 row 26 cell 3,CI candidate,"31.0 [28.1, 34.1]",31.0,28.1,34.1,inside
+29363986,table 3 row 26 cell 4,CI candidate,"16.2 [13.6, 19.3]",16.2,13.6,19.3,inside
+29363986,table 3 row 26 cell 5,CI candidate,"22.1 [19.5, 25.0]",22.1,19.5,25.0,inside
+29363986,table 3 row 28 cell 2,CI candidate,"35.5 [28.9, 42.7]",35.5,28.9,42.7,inside
+29363986,table 3 row 28 cell 3,CI candidate,"23.4 [18.3, 29.5]",23.4,18.3,29.5,inside
+29363986,table 3 row 28 cell 4,CI candidate,"16.1 [11.7, 21.6]",16.1,11.7,21.6,inside
+29363986,table 3 row 28 cell 5,CI candidate,"25.0 [19.2, 31.9]",25.0,19.2,31.9,inside
+29363986,table 3 row 29 cell 2,CI candidate,"33.4 [26.4, 41.3]",33.4,26.4,41.3,inside
+29363986,table 3 row 29 cell 3,CI candidate,"28.3 [22.5, 34.9]",28.3,22.5,34.9,inside
+29363986,table 3 row 29 cell 4,CI candidate,"15.8 [9.4, 25.4]",15.8,9.4,25.4,inside
+29363986,table 3 row 29 cell 5,CI candidate,"22.5 [17.2, 28.8]",22.5,17.2,28.8,inside
+29363986,table 3 row 30 cell 2,CI candidate,"29.1 [26.1, 32.4]",29.1,26.1,32.4,inside
+29363986,table 3 row 30 cell 3,CI candidate,"34.5 [31.2, 38.1]",34.5,31.2,38.1,inside
+29363986,table 3 row 30 cell 4,CI candidate,"14.0 [11.4, 17.1]",14.0,11.4,17.1,inside
+29363986,table 3 row 30 cell 5,CI candidate,"22.3 [19.4, 25.6]",22.3,19.4,25.6,inside
+29363986,table 3 row 32 cell 2,CI candidate,"38.0 [32.8, 43.5]",38.0,32.8,43.5,inside
+29363986,table 3 row 32 cell 3,CI candidate,"25.6 [21.4, 30.2]",25.6,21.4,30.2,inside
+29363986,table 3 row 32 cell 4,CI candidate,"17.1 [12.4, 22.9]",17.1,12.4,22.9,inside
+29363986,table 3 row 32 cell 5,CI candidate,"19.3 [15.8, 23.4]",19.3,15.8,23.4,inside
+29363986,table 3 row 33 cell 2,CI candidate,"25.7 [23.0, 28.6]",25.7,23.0,28.6,inside
+29363986,table 3 row 33 cell 3,CI candidate,"36.3 [32.9, 39.8]",36.3,32.9,39.8,inside
+29363986,table 3 row 33 cell 4,CI candidate,"14.1 [11.7, 16.9]",14.1,11.7,16.9,inside
+29363986,table 3 row 33 cell 5,CI candidate,"23.9 [20.8, 27.3]",23.9,20.8,27.3,inside
+29363986,table 3 row 34 cell 2,CI candidate,"36.9 [26.4, 48.8]",36.9,26.4,48.8,inside
+29363986,table 3 row 34 cell 3,CI candidate,"27.3 [18.3, 38.7]",27.3,18.3,38.7,inside
+29363986,table 3 row 34 cell 4,CI candidate,"11.9 [7.1, 19.2]",11.9,7.1,19.2,inside
+29363986,table 3 row 34 cell 5,CI candidate,"23.8 [15.7, 34.5]",23.8,15.7,34.5,inside
+29363986,table 3 row 36 cell 2,CI candidate,"22.8 [13.3, 36.4]",22.8,13.3,36.4,inside
+29363986,table 3 row 36 cell 3,CI candidate,"19.6 [11.2, 32.0]",19.6,11.2,32.0,inside
+29363986,table 3 row 36 cell 5,CI candidate,"49.1 [32.4, 66.0]",49.1,32.4,66.0,inside
+29363986,table 3 row 38 cell 2,CI candidate,"27.9 [21.6, 35.3]",27.9,21.6,35.3,inside
+29363986,table 3 row 38 cell 3,CI candidate,"31.8 [25.5, 38.9]",31.8,25.5,38.9,inside
+29363986,table 3 row 38 cell 4,CI candidate,"19.4 [14.4, 25.7]",19.4,14.4,25.7,inside
+29363986,table 3 row 38 cell 5,CI candidate,"20.9 [16.1, 26.6]",20.9,16.1,26.6,inside
+29363986,table 3 row 39 cell 2,CI candidate,"30.4 [26.1, 34.9]",30.4,26.1,34.9,inside
+29363986,table 3 row 39 cell 3,CI candidate,"32.0 [27.5, 36.8]",32.0,27.5,36.8,inside
+29363986,table 3 row 39 cell 4,CI candidate,"15.3 [11.7, 19.8]",15.3,11.7,19.8,inside
+29363986,table 3 row 39 cell 5,CI candidate,"22.4 [18.2, 27.1]",22.4,18.2,27.1,inside
+29363986,table 3 row 40 cell 2,CI candidate,"33.3 [29.0, 38.0]",33.3,29.0,38.0,inside
+29363986,table 3 row 40 cell 3,CI candidate,"32.9 [28.8, 37.3]",32.9,28.8,37.3,inside
+29363986,table 3 row 40 cell 4,CI candidate,"10.1 [7.6, 13.4]",10.1,7.6,13.4,inside
+29363986,table 3 row 40 cell 5,CI candidate,"23.6 [19.7, 28.0]",23.6,19.7,28.0,inside
+29363986,table 3 row 41 cell 2,CI candidate,"32.7 [25.4, 40.8]",32.7,25.4,40.8,inside
+29363986,table 3 row 41 cell 3,CI candidate,"19.6 [14.6, 25.9]",19.6,14.6,25.9,inside
+29363986,table 3 row 41 cell 4,CI candidate,"23.4 [14.8, 34.9]",23.4,14.8,34.9,inside
+29363986,table 3 row 41 cell 5,CI candidate,"24.3 [19.1, 30.4]",24.3,19.1,30.4,inside
+29363986,table 3 row 43 cell 2,CI candidate,"28.7 [23.8, 34.2]",28.7,23.8,34.2,inside
+29363986,table 3 row 43 cell 3,CI candidate,"32.5 [27.1, 38.4]",32.5,27.1,38.4,inside
+29363986,table 3 row 43 cell 4,CI candidate,"10.0 [6.7, 14.8]",10.0,6.7,14.8,inside
+29363986,table 3 row 43 cell 5,CI candidate,"28.8 [22.6, 35.9]",28.8,22.6,35.9,inside
+29363986,table 3 row 44 cell 2,CI candidate,"32.3 [29.2, 35.6]",32.3,29.2,35.6,inside
+29363986,table 3 row 44 cell 3,CI candidate,"29.9 [27.1, 32.9]",29.9,27.1,32.9,inside
+29363986,table 3 row 44 cell 4,CI candidate,"15.8 [13.1, 19.0]",15.8,13.1,19.0,inside
+29363986,table 3 row 44 cell 5,CI candidate,"21.9 [19.4, 24.7]",21.9,19.4,24.7,inside
+29363986,table 3 row 46 cell 2,CI candidate,"14.7 [12.1, 17.8]",14.7,12.1,17.8,inside
+29363986,table 3 row 46 cell 3,CI candidate,"31.5 [27.5, 35.7]",31.5,27.5,35.7,inside
+29363986,table 3 row 46 cell 4,CI candidate,"17.2 [13.0, 22.5]",17.2,13.0,22.5,inside
+29363986,table 3 row 46 cell 5,CI candidate,"36.6 [32.2, 41.3]",36.6,32.2,41.3,inside
+29363986,table 3 row 47 cell 2,CI candidate,"38.1 [33.8, 42.6]",38.1,33.8,42.6,inside
+29363986,table 3 row 47 cell 3,CI candidate,"32.4 [28.5, 36.6]",32.4,28.5,36.6,inside
+29363986,table 3 row 47 cell 4,CI candidate,"14.4 [11.3, 18.1]",14.4,11.3,18.1,inside
+29363986,table 3 row 47 cell 5,CI candidate,"15.1 [12.3, 18.4]",15.1,12.3,18.4,inside
+29363986,table 3 row 48 cell 2,CI candidate,"59.5 [51.0, 67.4]",59.5,51.0,67.4,inside
+29363986,table 3 row 48 cell 3,CI candidate,"22.0 [15.9, 29.6]",22.0,15.9,29.6,inside
+29363986,table 3 row 48 cell 4,CI candidate,"11.6 [7.2, 18.2]",11.6,7.2,18.2,inside
+29363986,table 3 row 48 cell 5,CI candidate,"6.9 [4.0, 11.6]",6.9,4.0,11.6,inside
+29363986,table 3 row 51 cell 2,CI candidate,"41.0 [37.4, 44.7]",41.0,37.4,44.7,inside
+29363986,table 3 row 51 cell 3,CI candidate,"25.7 [22.6, 29.1]",25.7,22.6,29.1,inside
+29363986,table 3 row 51 cell 4,CI candidate,"16.6 [14.0, 19.6]",16.6,14.0,19.6,inside
+29363986,table 3 row 51 cell 5,CI candidate,"16.7 [14.2, 19.5]",16.7,14.2,19.5,inside
+29363986,table 3 row 52 cell 2,CI candidate,"15.5 [11.8, 20.2]",15.5,11.8,20.2,inside
+29363986,table 3 row 52 cell 3,CI candidate,"38.5 [34.0, 43.3]",38.5,34.0,43.3,inside
+29363986,table 3 row 52 cell 4,CI candidate,"12.1 [7.8, 18.3]",12.1,7.8,18.3,inside
+29363986,table 3 row 52 cell 5,CI candidate,"33.9 [29.2, 38.9]",33.9,29.2,38.9,inside
+28103833,table 1 row 4 cell 5,CI candidate,"6.02 (4.88, 7.72)",6.02,4.88,7.72,inside
+28103833,table 1 row 5 cell 5,CI candidate,"7.51 (5.15, 10.27)",7.51,5.15,10.27,inside
+28103833,table 1 row 6 cell 5,CI candidate,"5.62 (4.06, 7.41)",5.62,4.06,7.41,inside
+28103833,table 1 row 7 cell 5,CI candidate,"5.63 (3.24, 8.63)",5.63,3.24,8.63,inside
+28103833,table 1 row 8 cell 5,CI candidate,"5.05 (3.72, 6.57)",5.05,3.72,6.57,inside
+28103833,table 1 row 10 cell 5,CI candidate,"6.16 (4.54, 8.02)",6.16,4.54,8.02,inside
+28103833,table 1 row 11 cell 5,CI candidate,"5.42 (4.54, 6.38)",5.42,4.54,6.38,inside
+28103833,table 1 row 12 cell 5,CI candidate,"8.90 (4.47, 14.64)",8.9,4.47,14.64,inside
+28103833,table 1 row 13 cell 5,CI candidate,"7.47 (3.52, 12.74)",7.47,3.52,12.74,inside
+28103833,table 1 row 14 cell 5,CI candidate,"6.33 (1.36, 14.56)",6.33,1.36,14.56,inside
+28103833,table 1 row 15 cell 5,CI candidate,"9.99 (8.28, 11.83)",9.99,8.28,11.83,inside
+28103833,table 1 row 16 cell 5,CI candidate,"6.82 (4.85, 9.11)",6.82,4.85,9.11,inside
+28103833,table 1 row 17 cell 5,CI candidate,"3.49 (1.75, 5.79)",3.49,1.75,5.79,inside
+28103833,table 1 row 19 cell 5,CI candidate,"6.37 (5.43, 7.38)",6.37,5.43,7.38,inside
+28103833,table 1 row 20 cell 5,CI candidate,"4.12 (1.78, 7.38)",4.12,1.78,7.38,inside
+28103833,table 1 row 22 cell 5,CI candidate,"7.65 (5.87, 9.64)",7.65,5.87,9.64,inside
+28103833,table 1 row 23 cell 5,CI candidate,"6.35 (5.19, 7.61)",6.35,5.19,7.61,inside
+28103833,table 1 row 24 cell 5,CI candidate,"5.21 (4.24, 6.28)",5.21,4.24,6.28,inside
+28103833,table 1 row 27 cell 5,CI candidate,"5.47 (4.61, 6.41)",5.47,4.61,6.41,inside
+28103833,table 1 row 28 cell 5,CI candidate,"7.46 (5.60, 9.56)",7.46,5.6,9.56,inside
+28103833,table 1 row 30 cell 5,CI candidate,"6.20 (5.22, 6.68)",6.2,5.22,6.68,inside
+28103833,table 1 row 31 cell 5,CI candidate,"6.72 (4.39, 9.51)",6.72,4.39,9.51,inside
+28103833,table 1 row 32 cell 5,CI candidate,"5.78 (4.94, 6.68)",5.78,4.94,6.68,inside
+28103833,table 1 row 34 cell 5,CI candidate,"6.00 (1.99, 9.51)",6.0,1.99,9.51,inside
+28103833,table 1 row 35 cell 5,CI candidate,"5.47 (4.64, 6.42)",5.47,4.64,6.42,inside
+28103833,table 1 row 36 cell 5,CI candidate,"7.29 (4.59, 8.35)",7.29,4.59,8.35,inside
+28103833,table 1 row 37 cell 5,CI candidate,"6.96 (4.12, 10.48)",6.96,4.12,10.48,inside
+28103833,table 1 row 38 cell 5,CI candidate,"9.43 (3.74, 17.35)",9.43,3.74,17.35,inside
+28103833,table 1 row 39 cell 5,CI candidate,"8.05 (6.82, 9.39)",8.05,6.82,9.39,inside
+28103833,table 1 row 41 cell 5,CI candidate,"5.74 (4.48, 7.14)",5.74,4.48,7.14,inside
+28103833,table 1 row 42 cell 5,CI candidate,"6.72 (5.46, 8.11)",6.72,5.46,8.11,inside
+28103833,table 1 row 44 cell 5,CI candidate,"8.17 (6.94, 9.50)",8.17,6.94,9.5,inside
+28103833,table 1 row 45 cell 5,CI candidate,"6.22 (5.07, 7.48)",6.22,5.07,7.48,inside
+28103833,table 1 row 47 cell 5,CI candidate,"3.24 (2.52, 4.04)",3.24,2.52,4.04,inside
+28103833,table 1 row 48 cell 5,CI candidate,"1.16 (0.87, 1.48)",1.16,0.87,1.48,inside
+28103833,table 1 row 49 cell 5,CI candidate,"1.71 (1.33, 2.13)",1.71,1.33,2.13,inside
+27866355,paragraph 14,OR,OR 1.6; 95% CI 1.3-2.0,1.6,1.3,2.0,inside
+27866355,paragraph 15,OR,OR 1.6; 95% CI 1.3-1.9,1.6,1.3,1.9,inside
+27866355,paragraph 15,OR,OR 1.4; 95% CI 1.1-1.9,1.4,1.1,1.9,inside
+27866355,paragraph 18,OR,OR 2.6; 95% CI 2.1-3.3,2.6,2.1,3.3,inside
+28219628,table 3 row 2 cell 5,CI candidate,-0.15 (-0.22 - -0.08),-0.15,-0.22,-0.08,inside
+28219628,table 3 row 3 cell 5,CI candidate,-019 (-0.26 - -0.11),-19.0,-0.26,-0.11,review
+28219628,table 3 row 4 cell 5,CI candidate,-011 (-0.18 - -0.03),-11.0,-0.18,-0.03,review
+28219628,table 3 row 5 cell 5,CI candidate,-0.11 (-0.18 - -0.03),-0.11,-0.18,-0.03,inside
+28219628,table 3 row 6 cell 5,CI candidate,-0.00 (-0.07 - 0),-0.0,-0.07,0.0,inside
+28219628,table 3 row 7 cell 5,CI candidate,-0.14 (-0.21 - -0.07),-0.14,-0.21,-0.07,inside
+28219628,table 3 row 8 cell 5,CI candidate,-0.03 (0.03 - -0.10),-0.03,0.03,-0.1,review
+28219628,table 3 row 9 cell 5,CI candidate,-0.10 (0.04 - -0.16),-0.1,0.04,-0.16,review
+28219628,table 4 row 3 cell 4,CI candidate,-019(-0.29 - 0.10),-19.0,-0.29,0.1,review
+28219628,table 4 row 3 cell 7,CI candidate,-0.04(-0.22 - 0.12),-0.04,-0.22,0.12,inside
+28219628,table 4 row 3 cell 10,CI candidate,-0.10(-0.23 - -0.03),-0.1,-0.23,-0.03,inside
+28219628,table 4 row 4 cell 4,CI candidate,-018(-028 - -0.08),-18.0,-28.0,-0.08,inside
+28219628,table 4 row 4 cell 7,CI candidate,-014(-0.31 - 0.03),-14.0,-0.31,0.03,review
+28219628,table 4 row 4 cell 10,CI candidate,-0.14(-0.27 - -0.01),-0.14,-0.27,-0.01,inside
+28219628,table 4 row 5 cell 4,CI candidate,-013(-0.23 - -0.04),-13.0,-0.23,-0.04,review
+28219628,table 4 row 5 cell 7,CI candidate,-0.10(-0.27 - 0.07),-0.1,-0.27,0.07,inside
+28219628,table 4 row 5 cell 10,CI candidate,-0.07(-0.20 - 0.05),-0.07,-0.2,0.05,inside
+28219628,table 4 row 6 cell 4,CI candidate,-0.12(-0.22 - -0.03),-0.12,-0.22,-0.03,inside
+28219628,table 4 row 6 cell 7,CI candidate,-0.24(-0.42 - -0.08),-0.24,-0.42,-0.08,inside
+28219628,table 4 row 6 cell 10,CI candidate,0.06(-0.07 - 0.19),0.06,-0.07,0.19,inside
+28219628,table 4 row 7 cell 4,CI candidate,-001(-011 - 0.08),-1.0,-11.0,0.08,inside
+28219628,table 4 row 7 cell 7,CI candidate,002(-0.15 - 0.20),2.0,-0.15,0.2,review
+28219628,table 4 row 7 cell 10,CI candidate,0.04(-0.08 - 0.17),0.04,-0.08,0.17,inside
+28219628,table 4 row 8 cell 4,CI candidate,-018(-028 - -0.09),-18.0,-28.0,-0.09,inside
+28219628,table 4 row 8 cell 7,CI candidate,-0.02(-0.19 - 0.15),-0.02,-0.19,0.15,inside
+28219628,table 4 row 8 cell 10,CI candidate,-0.08(-0.21 - 0.05),-0.08,-0.21,0.05,inside
+28219628,table 4 row 9 cell 4,CI candidate,001(0.06 - -0.10),1.0,0.06,-0.1,review
+28219628,table 4 row 9 cell 7,CI candidate,0.03(-0.15 - 0.21),0.03,-0.15,0.21,inside
+28219628,table 4 row 9 cell 10,CI candidate,-0.07(-0.20 - -0.06),-0.07,-0.2,-0.06,inside
+28219628,table 4 row 10 cell 4,CI candidate,-014(0.04 - -0.24),-14.0,0.04,-0.24,review
+28219628,table 4 row 10 cell 7,CI candidate,-0.13(-0.30 - 0.04),-0.13,-0.3,0.04,inside
+28219628,table 4 row 10 cell 10,CI candidate,0.01(0.06 - -0.12),0.01,0.06,-0.12,review
+28219628,table 5 row 3 cell 3,CI candidate,-0.12 (-0.21 - -0.03),-0.12,-0.21,-0.03,inside
+28219628,table 5 row 4 cell 3,CI candidate,-0.18 (-0.27 - -0.10),-0.18,-0.27,-0.1,inside
+28219628,table 5 row 5 cell 3,CI candidate,-0.10 (-0.19 - -0.01),-0.1,-0.19,-0.01,inside
+28219628,table 5 row 6 cell 3,CI candidate,-0.08 (-0.17 - 0.003),-0.08,-0.17,0.003,inside
+28219628,table 5 row 7 cell 3,CI candidate,0.01 (-0.07 - 0.10),0.01,-0.07,0.1,inside
+28219628,table 5 row 8 cell 3,CI candidate,-0.13 (-0.22 - -0.04),-0.13,-0.22,-0.04,inside
+28219628,table 5 row 9 cell 3,CI candidate,-0.03 (0.04 - -0.12),-0.03,0.04,-0.12,review
+28219628,table 5 row 10 cell 3,CI candidate,-0.06 (0.04 - -0.16),-0.06,0.04,-0.16,review
+27276220,abstract,p:z,"z = 1.904, P < .001",0.05691,,,review
+27276220,abstract,p:z,"z = 1.738, P < .001",0.082211,,,review
+27276220,abstract,p:z,"z = 1.447, P < .001",0.147897,,,review
+27276220,abstract,p:z,"z = 1.229, P < .001",0.219072,,,review
+27276220,abstract,p:z,"z = 2.113, P < .001",0.034601,,,review
+27276220,abstract,p:z,"z = 1.622, P < .001",0.104803,,,review
+27276220,abstract,p:z,"z = 1.229, P < .001",0.219072,,,review
+26315982,abstract,odds ratio,"odds ratio=1.20, 95% CI=1.05-1.37",1.2,1.05,1.37,inside
+26315982,abstract,odds ratio,"odds ratio=1.55, 95% CI=1.32-1.81",1.55,1.32,1.81,inside
+23171097,abstract,hazard ratio,"hazard ratio, 0.68; 95% confidence interval [CI], 0.63 to 0.73",0.68,0.63,0.73,inside
+23171097,abstract,hazard ratio,"hazard ratio, 0.59; 95% CI, 0.50 to 0.70",0.59,0.5,0.7,inside
+12049444,abstract,p:F,"F(4,60) = 3.13, p < .05",0.020977,,,compatible
+12091262,abstract,OR,OR 2.11; 95% CI 1.11-4.03,2.11,1.11,4.03,inside
+12091262,abstract,OR,OR 20.83; 95% CI 3.05-142.08,20.83,3.05,142.08,inside
+12091262,abstract,OR,OR 1.48; 95% CI 1.04-2.12,1.48,1.04,2.12,inside
+31675080,table 2 row 4 cell 2,CI candidate,0.851 (0.833-0.869),0.851,0.833,0.869,inside
+31675080,table 2 row 4 cell 4,CI candidate,0.836 (0.816-0.856),0.836,0.816,0.856,inside
+31675080,table 2 row 5 cell 2,CI candidate,0.689 (0.672-0.705),0.689,0.672,0.705,inside
+31675080,table 2 row 5 cell 4,CI candidate,0.622 (0.606-0.639),0.622,0.606,0.639,inside
+31675080,table 2 row 6 cell 2,CI candidate,0.559 (0.545-0.574),0.559,0.545,0.574,inside
+31675080,table 2 row 6 cell 4,CI candidate,0.413 (0.400-0.425),0.413,0.4,0.425,inside
+31675080,table 2 row 7 cell 2,CI candidate,0.375 (0.363-0.388),0.375,0.363,0.388,inside
+31675080,table 2 row 7 cell 4,CI candidate,0.226 (0.217-0.235),0.226,0.217,0.235,inside
+31675080,table 2 row 8 cell 2,CI candidate,0.094 (0.088-0.101),0.094,0.088,0.101,inside
+31675080,table 2 row 8 cell 4,CI candidate,0.051 (0.047-0.056),0.051,0.047,0.056,inside
+31675080,table 2 row 11 cell 2,CI candidate,0.943 (0.928-0.959),0.943,0.928,0.959,inside
+31675080,table 2 row 11 cell 4,CI candidate,0.860 (0.846-0.875),0.86,0.846,0.875,inside
+31675080,table 2 row 14 cell 2,CI candidate,0.248 (0.240-0.257),0.248,0.24,0.257,inside
+31675080,table 2 row 14 cell 4,CI candidate,0.215 (0.208-0.222),0.215,0.208,0.222,inside
+31675080,table 2 row 15 cell 2,CI candidate,0.373 (0.357-0.389),0.373,0.357,0.389,inside
+31675080,table 2 row 15 cell 4,CI candidate,0.341 (0.327-0.356),0.341,0.327,0.356,inside
+31675080,table 2 row 16 cell 2,CI candidate,0.362 (0.352-0.372),0.362,0.352,0.372,inside
+31675080,table 2 row 16 cell 4,CI candidate,0.313 (0.304-0.321),0.313,0.304,0.321,inside
+31675080,table 2 row 17 cell 2,CI candidate,0.273 (0.236-0.317),0.273,0.236,0.317,inside
+31675080,table 2 row 17 cell 4,CI candidate,0.247 (0.213-0.286),0.247,0.213,0.286,inside
+31675080,table 2 row 18 cell 2,CI candidate,0.745 (0.670-0.829),0.745,0.67,0.829,inside
+31675080,table 2 row 18 cell 4,CI candidate,0.712 (0.640-0.792),0.712,0.64,0.792,inside
+31675080,table 2 row 19 cell 2,CI candidate,0.317 (0.308-0.326),0.317,0.308,0.326,inside
+31675080,table 2 row 19 cell 4,CI candidate,0.282 (0.274-0.290),0.282,0.274,0.29,inside
+31675080,table 2 row 22 cell 2,CI candidate,1.131 (1.093-1.171),1.131,1.093,1.171,inside
+31675080,table 2 row 22 cell 4,CI candidate,1.754 (1.689-1.822),1.754,1.689,1.822,inside
+31675080,table 2 row 23 cell 2,CI candidate,0.641 (0.628-0.654),0.641,0.628,0.654,inside
+31675080,table 2 row 23 cell 4,CI candidate,0.852 (0.833-0.872),0.852,0.833,0.872,inside
+31675080,table 2 row 24 cell 2,CI candidate,0.174 (0.158-0.190),0.174,0.158,0.19,inside
+31675080,table 2 row 24 cell 4,CI candidate,0.815 (0.739-0.899),0.815,0.739,0.899,inside
+31675080,table 2 row 25 cell 2,CI candidate,0.536 (0.525-0.548),0.536,0.525,0.548,inside
+31675080,table 2 row 25 cell 4,CI candidate,0.725 (0.709-0.742),0.725,0.709,0.742,inside
+31675080,table 2 row 28 cell 2,CI candidate,0.278 (0.267-0.290),0.278,0.267,0.29,inside
+31675080,table 2 row 28 cell 4,CI candidate,0.944 (0.895-0.994),0.944,0.895,0.994,inside
+31675080,table 2 row 29 cell 2,CI candidate,1.430 (1.363-1.500),1.43,1.363,1.5,inside
+31675080,table 2 row 29 cell 4,CI candidate,0.910 (0.865-0.957),0.91,0.865,0.957,inside
+31675080,table 2 row 30 cell 2,CI candidate,0.881 (0.859-0.904),0.881,0.859,0.904,inside
+31675080,table 2 row 30 cell 4,CI candidate,0.808 (0.785-0.831),0.808,0.785,0.831,inside
+31675080,table 2 row 31 cell 2,CI candidate,0.618 (0.606-0.629),0.618,0.606,0.629,inside
+31675080,table 2 row 31 cell 4,CI candidate,0.837 (0.819-0.856),0.837,0.819,0.856,inside
+31675080,table 2 row 34 cell 2,CI candidate,1.051 (0.988-1.119),1.051,0.988,1.119,inside
+31675080,table 2 row 34 cell 4,CI candidate,0.940 (0.883-1.001),0.94,0.883,1.001,inside
+31675080,table 2 row 35 cell 2,CI candidate,1.377 (1.299-1.459),1.377,1.299,1.459,inside
+31675080,table 2 row 35 cell 4,CI candidate,0.951 (0.896-1.009),0.951,0.896,1.009,inside
+31675080,table 2 row 36 cell 2,CI candidate,1.641 (1.545-1.743),1.641,1.545,1.743,inside
+31675080,table 2 row 36 cell 4,CI candidate,0.894 (0.839-0.953),0.894,0.839,0.953,inside
+31675080,table 2 row 37 cell 2,CI candidate,1.905 (1.764-2.058),1.905,1.764,2.058,inside
+31675080,table 2 row 37 cell 4,CI candidate,0.926 (0.853-1.006),0.926,0.853,1.006,inside
+31675080,table 2 row 38 cell 2,CI candidate,2.034 (1.744-2.372),2.034,1.744,2.372,inside
+31675080,table 2 row 38 cell 4,CI candidate,0.940 (0.802-1.101),0.94,0.802,1.101,inside
+31675080,table 2 row 39 cell 2,CI candidate,1.566 (1.477-1.660),1.566,1.477,1.66,inside
+31675080,table 2 row 39 cell 4,CI candidate,1.919 (0.806-4.566),1.919,0.806,4.566,inside
+31675080,table 2 row 42 cell 2,CI candidate,1.484 (1.449-1.520),1.484,1.449,1.52,inside
+31675080,table 2 row 42 cell 4,CI candidate,1.380 (1.345-1.416),1.38,1.345,1.416,inside
+31675080,table 2 row 43 cell 2,CI candidate,1.903 (1.852-1.955),1.903,1.852,1.955,inside
+31675080,table 2 row 43 cell 4,CI candidate,1.788 (1.732-1.846),1.788,1.732,1.846,inside
+31675080,table 2 row 44 cell 2,CI candidate,2.156 (2.062-2.256),2.156,2.062,2.256,inside
+31675080,table 2 row 44 cell 4,CI candidate,2.107 (2.001-2.218),2.107,2.001,2.218,inside
+31675080,table 2 row 45 cell 2,CI candidate,1.597 (1.561-1.635),1.597,1.561,1.635,inside
+31675080,table 2 row 45 cell 4,CI candidate,0.830 (0.349-1.971),0.83,0.349,1.971,inside
+31675080,table 2 row 48 cell 2,CI candidate,1.316 (1.290-1.342),1.316,1.29,1.342,inside
+31675080,table 2 row 48 cell 4,CI candidate,1.760 (1.720-1.801),1.76,1.72,1.801,inside
+31675080,table 3 row 3 cell 3,CI candidate,7.788 (7.648-7.932),7.788,7.648,7.932,inside
+31675080,table 3 row 3 cell 5,CI candidate,4.118 (4.030-4.207),4.118,4.03,4.207,inside
+31675080,table 3 row 4 cell 3,CI candidate,8.566 (8.363-8.774),8.566,8.363,8.774,inside
+31675080,table 3 row 4 cell 5,CI candidate,4.722 (4.556-4.894),4.722,4.556,4.894,inside
+31675080,table 3 row 5 cell 3,CI candidate,5.139 (5.044-5.236),5.139,5.044,5.236,inside
+31675080,table 3 row 5 cell 5,CI candidate,2.438 (2.385-2.491),2.438,2.385,2.491,inside
+31675080,table 3 row 6 cell 3,CI candidate,3.083 (2.952-3.219),3.083,2.952,3.219,inside
+31675080,table 3 row 6 cell 5,CI candidate,0.775 (0.739-0.812),0.775,0.739,0.812,inside
+31675080,table 3 row 7 cell 3,CI candidate,5.947 (5.764-6.135),5.947,5.764,6.135,inside
+31675080,table 3 row 7 cell 5,CI candidate,0.477 (0.457-0.499),0.477,0.457,0.499,inside
+31675080,table 3 row 8 cell 3,CI candidate,2.925 (2.840-3.011),2.925,2.84,3.011,inside
+31675080,table 3 row 8 cell 5,CI candidate,1.108 (1.072-1.146),1.108,1.072,1.146,inside
+31675080,table 3 row 9 cell 3,CI candidate,2.636 (2.575-2.698),2.636,2.575,2.698,inside
+31675080,table 3 row 9 cell 5,CI candidate,1.156 (1.125-1.187),1.156,1.125,1.187,inside
+31675080,table 3 row 10 cell 3,CI candidate,15.869 (15.100-16.677),15.869,15.1,16.677,inside
+31675080,table 3 row 10 cell 5,CI candidate,5.192 (4.926-5.473),5.192,4.926,5.473,inside
+31675080,table 3 row 11 cell 3,CI candidate,2.236 (2.038-2.454),2.236,2.038,2.454,inside
+31675080,table 3 row 11 cell 5,CI candidate,0.950 (0.861-1.048),0.95,0.861,1.048,inside
+31675080,table 4 row 3 cell 4,CI candidate,1.752 (1.718-1.787),1.752,1.718,1.787,inside
+31675080,table 4 row 3 cell 6,CI candidate,0.911 (0.892-0.930),0.911,0.892,0.93,inside
+31675080,table 4 row 4 cell 4,CI candidate,1.812 (1.770-1.854),1.812,1.77,1.854,inside
+31675080,table 4 row 4 cell 6,CI candidate,1.303 (1.272-1.334),1.303,1.272,1.334,inside
+31675080,table 4 row 5 cell 4,CI candidate,1.766 (1.715-1.818),1.766,1.715,1.818,inside
+31675080,table 4 row 5 cell 6,CI candidate,1.289 (1.251-1.329),1.289,1.251,1.329,inside
+31675080,paragraph 15,OR,"OR, 0.375; 95% CI, 0.363-0.388",0.375,0.363,0.388,inside
+31675080,paragraph 15,OR,"OR, 0.094; 95% CI, 0.088-0.101",0.094,0.088,0.101,inside
+31675080,paragraph 15,OR,"OR, 0.943; 95% CI, 0.928-0.959",0.943,0.928,0.959,inside
+31675080,paragraph 15,OR,"OR, 0.248; 95% CI, 0.240-0.257",0.248,0.24,0.257,inside
+31675080,paragraph 15,OR,"OR, 0.273; 95% CI, 0.236-0.317",0.273,0.236,0.317,inside
+31675080,paragraph 15,OR,"OR, 1.131; 95% CI, 1.093-1.171",1.131,1.093,1.171,inside
+31675080,paragraph 15,OR,"OR, 0.278; 95% CI, 0.267-0.290",0.278,0.267,0.29,inside
+31675080,paragraph 15,OR,"OR, 0.881; 95% CI, 0.859-0.904",0.881,0.859,0.904,inside
+31675080,paragraph 15,OR,"OR, 0.618; 95% CI, 0.606-0.629",0.618,0.606,0.629,inside
+31675080,paragraph 15,OR,"OR, 1.430; 95% CI, 1.363-1.500",1.43,1.363,1.5,inside
+31675080,paragraph 15,OR,"OR, 1.905; 95% CI, 1.764-2.058",1.905,1.764,2.058,inside
+31675080,paragraph 15,OR,"OR, 2.034; 95% CI, 1.744-2.372",2.034,1.744,2.372,inside
+31675080,paragraph 15,OR,"OR, 1.903; 95% CI, 1.852-1.955",1.903,1.852,1.955,inside
+31675080,paragraph 15,OR,"OR, 2.156; 95% CI, 2.062-2.256",2.156,2.062,2.256,inside
+31675080,paragraph 15,OR,"OR, 0.910; 95% CI, 0.865-0.957",0.91,0.865,0.957,inside
+31675080,paragraph 15,OR,"OR, 0.926; 95% CI, 0.853-1.006",0.926,0.853,1.006,inside
+31675080,paragraph 15,OR,"OR, 0.940; 95% CI, 0.802-1.101",0.94,0.802,1.101,inside
+31675080,paragraph 16,OR,"OR, 15.869; 95% CI, 15.100-16.677",15.869,15.1,16.677,inside
+31675080,paragraph 16,OR,"OR, 8.566; 95% CI, 8.363-8.774",8.566,8.363,8.774,inside
+31675080,paragraph 16,OR,"OR, 7.788; 95% CI, 7.648-7.932",7.788,7.648,7.932,inside
+31675080,paragraph 16,OR,"OR, 5.947; 95% CI, 5.764-6.135",5.947,5.764,6.135,inside
+31675080,paragraph 16,OR,"OR, 5.139; 95% CI, 5.044-5.236",5.139,5.044,5.236,inside
+31675080,paragraph 16,OR,"OR, 5.192; 95% CI, 4.926-5.473",5.192,4.926,5.473,inside
+31675080,paragraph 16,OR,"OR, 4.118; 95% CI, 4.030-4.207",4.118,4.03,4.207,inside
+31675080,paragraph 16,OR,"OR, 4.722; 95% CI, 4.556-4.894",4.722,4.556,4.894,inside
+31675080,paragraph 16,OR,"OR, 2.438; 95% CI, 2.385-2.491",2.438,2.385,2.491,inside
+31675080,paragraph 16,OR,"OR, 0.775; 95% CI, 0.739-0.812",0.775,0.739,0.812,inside
+31675080,paragraph 16,OR,"OR, 0.477; 95% CI, 0.457-0.499",0.477,0.457,0.499,inside
+31675080,paragraph 16,OR,"OR, 0.950; 95% CI, 0.861-1.048",0.95,0.861,1.048,inside
+31675080,paragraph 17,OR,"OR, 1.752; 95% CI, 1.718-1.787",1.752,1.718,1.787,inside
+31675080,paragraph 17,OR,"OR, 1.812; 95% CI, 1.770-1.854",1.812,1.77,1.854,inside
+31675080,paragraph 17,OR,"OR, 1.303; 95% CI, 1.272-1.334",1.303,1.272,1.334,inside
+31675080,paragraph 17,OR,"OR, 1.289; 95% CI, 1.251-1.329",1.289,1.251,1.329,inside
+31675080,paragraph 17,OR,"OR, 0.911; 95% CI, 0.892-0.930",0.911,0.892,0.93,inside
+31675080,paragraph 19,OR,"OR, 1.656; 95% CI, 1.564-1.753",1.656,1.564,1.753,inside
+31675080,paragraph 19,OR,"OR, 1.323; 95% CI, 1.280-1.368",1.323,1.28,1.368,inside
+30054261,abstract,OR,"OR 1.60, 95% CI 1.57-1.63",1.6,1.57,1.63,inside
+29744873,abstract,RR,"RR 1.36, 95% CI 1.17 to 1.57",1.36,1.17,1.57,inside
+29744873,abstract,RR,"RR 1.61, 95% CI 1.48 to 1.74",1.61,1.48,1.74,inside
+29744873,abstract,RR,"RR 2.58, 95% CI 1.24 to 5.34",2.58,1.24,5.34,inside
+29744873,abstract,RR,"RR 15.06, 95% CI 2.12 to 106.83",15.06,2.12,106.83,inside
+27238063,abstract,SMD,"SMD = 0.30, 95% CI = -0.10 to 0.70",0.3,-0.1,0.7,inside
+27238063,abstract,SMD,"SMD = 0.13, 95% CI = -0.09 to 0.36",0.13,-0.09,0.36,inside
+26599576,abstract,RR,"RR 1.29, 95% CI 1.10 to 1.51",1.29,1.1,1.51,inside
+26599576,abstract,RR,"RR 1.60, 95% CI 1.15 to 2.23",1.6,1.15,2.23,inside
+26599576,abstract,RR,"RR 3.66, 95% CI 2.56 to 5.23",3.66,2.56,5.23,inside
+26599576,abstract,SMD,"SMD -0.87, 95% CI -1.04 to -0.71",-0.87,-1.04,-0.71,inside
+26599576,abstract,SMD,"SMD 0.61, 95% CI 0.42 to 0.80",0.61,0.42,0.8,inside
+26780581,abstract,OR,OR=1.22 (95% CI=1.11-1.34,1.22,1.11,1.34,inside
+26780581,abstract,OR,OR=1.30 (95% CI=1.12-1.50,1.3,1.12,1.5,inside
+24477798,abstract,hazard ratio,"hazard ratio, 1.47; 95% CI, 1.32-1.63",1.47,1.32,1.63,inside
+24477798,abstract,hazard ratio,"hazard ratio, 0.42; 95% CI, 0.23-0.75",0.42,0.23,0.75,inside
+23460687,abstract,odds ratio,"odds ratio, 2.6; 95% CI, 1.8-3.8",2.6,1.8,3.8,inside
+21300675,abstract,odds ratio,odds ratio: 4.14 [95% confidence interval: 3.34-5.15,4.14,3.34,5.15,inside
+21300675,abstract,odds ratio,odds ratio: 5.18 [95% confidence interval: 4.47-6.01,5.18,4.47,6.01,inside
+28837827,abstract,SMD,"SMD=0.34, 95% CI=0.23-0.45",0.34,0.23,0.45,inside
+28837827,abstract,SMD,"SMD=0.24, 95% CI=0.15-0.34",0.24,0.15,0.34,inside
+28837827,abstract,SMD,"SMD=0.50, 95% CI=0.21-0.8",0.5,0.21,0.8,inside
+28659039,abstract,odds ratio,"odds ratio=0.65, 95% CI=0.64-0.67",0.65,0.64,0.67,inside
+28659039,abstract,odds ratio,"odds ratio=0.69, 95% CI=0.67-0.71",0.69,0.67,0.71,inside
+28659039,abstract,odds ratio,"odds ratio=0.81, 95% CI=0.78-0.85",0.81,0.78,0.85,inside
+28659039,abstract,odds ratio,"odds ratio=0.86, 95% CI= 0.82-0.91",0.86,0.82,0.91,inside
+28242872,abstract,OR,"OR=17.77, 95% CI: 9.80-32.22",17.77,9.8,32.22,inside
+28242872,abstract,OR,"OR=4.33, 95% CI: 3.21-5.85",4.33,3.21,5.85,inside
+28242872,abstract,OR,"OR=4.59, 95% CI: 4.39-4.80",4.59,4.39,4.8,inside
+27086545,abstract,hazard ratio,"hazard ratio = 0.58; 95% confidence interval, 0.51-0.67",0.58,0.51,0.67,inside
+27086545,abstract,hazard ratio,"hazard ratio = 0.80; 95% confidence interval, 0.70-0.92",0.8,0.7,0.92,inside
+24942388,abstract,hazard ratio,"hazard ratio 1.31, 95% confidence interval 1.19 to 1.44",1.31,1.19,1.44,inside
+25158998,abstract,hazard ratio,hazard ratio: 0.69; 95% confidence interval: 0.57-0.84,0.69,0.57,0.84,inside
+22901345,abstract,p:z,"z = 2.32, P = .02",0.020341,,,compatible
+22901345,abstract,p:z,"z = 2.30, P = .02",0.021448,,,compatible
+22161373,abstract,SMD,SMD -0.32; 95% CI -0.83 to 0.18,-0.32,-0.83,0.18,inside
+22161373,abstract,SMD,SMD -0.48; 95% CI -0.84 to -0.13,-0.48,-0.84,-0.13,inside
+22161373,abstract,MD,MD -10.52; 95% CI -20.55 to -0.48,-10.52,-20.55,-0.48,inside
+22161373,abstract,MD,MD -7.54; 95% CI -24.38 to 9.30,-7.54,-24.38,9.3,inside
+21156266,abstract,OR,"OR = 1.35, 95% confidence interval = 1.11-1.64",1.35,1.11,1.64,inside
+21156266,abstract,OR,"OR = 2.36, 95% confidence interval = 1.71-3.27",2.36,1.71,3.27,inside
+31389973,abstract,HR,"HR, 4.64; 95% CI, 4.11-5.25",4.64,4.11,5.25,inside
+31389973,abstract,HR,"HR, 1.41; 95% CI, 0.97-2.04",1.41,0.97,2.04,inside
+31389973,abstract,HR,"HR, 1.32; 95% CI, 0.94-1.85",1.32,0.94,1.85,inside
+31389973,abstract,HR,"HR, 1.13; 95% CI, 0.88-1.45",1.13,0.88,1.45,inside
+31389973,abstract,HR,"HR, 2.14; 95% CI, 1.71-2.68",2.14,1.71,2.68,inside
+31389973,abstract,HR,"HR, 1.75; 95% CI, 1.23-2.48",1.75,1.23,2.48,inside
+31390039,abstract,hazard ratio,"hazard ratio, 1.07; 95% CI, 1.00-1.17",1.07,1.0,1.17,inside
+31390039,abstract,hazard ratio,"hazard ratio, 2.09; 95% CI, 1.62-2.71",2.09,1.62,2.71,inside
+31390039,abstract,hazard ratio,"hazard ratio, 1.30; 95% CI, 1.10-1.52",1.3,1.1,1.52,inside
+31390039,abstract,hazard ratio,"hazard ratio, 2.00; 95% CI, 1.09-3.68",2.0,1.09,3.68,inside
+29566425,abstract,SMD,"SMD -0.16, 95% CI -0.52 to 0.19",-0.16,-0.52,0.19,inside
+29566425,abstract,SMD,"SMD -1.22, 95% CI -2.03 to -0.41",-1.22,-2.03,-0.41,inside
+29566425,abstract,SMD,"SMD -0.84, 95% CI -1.18 to -0.50",-0.84,-1.18,-0.5,inside
+29566425,abstract,SMD,"SMD -0.80, 95% CI -1.31 to -0.30",-0.8,-1.31,-0.3,inside
+29566425,abstract,SMD,"SMD -0.58, 95% CI -0.98 to -0.17",-0.58,-0.98,-0.17,inside
+29566425,abstract,SMD,"SMD -0.44, 95% CI -0.88 to -0.01",-0.44,-0.88,-0.01,inside
+29566425,abstract,SMD,"SMD -0.36, 95% CI -0.60 to -0.11",-0.36,-0.6,-0.11,inside
+29566425,abstract,SMD,"SMD -0.45, 95% CI -0.71 to -0.19",-0.45,-0.71,-0.19,inside
+29566425,abstract,SMD,"SMD 0.21, 95% CI -0.29 to 0.71",0.21,-0.29,0.71,inside
+29566425,abstract,SMD,"SMD -0.58, 95% CI -1.08 to -0.08",-0.58,-1.08,-0.08,inside
+29484650,abstract,OR,OR 1.37; 95% CI: 0.77-2.45,1.37,0.77,2.45,inside
+29484650,abstract,OR,"OR 5.27, 95% CI: 1.85-14.96",5.27,1.85,14.96,inside
+29288161,abstract,OR,OR: 1.60; 95% CI: 1.45-1.76,1.6,1.45,1.76,inside
+29288161,abstract,OR,OR: 1.75; 95% CI: 1.51-2.02,1.75,1.51,2.02,inside
+29288161,abstract,OR,OR: 1.54; 95% CI: 1.40-1.70,1.54,1.4,1.7,inside
+29255083,abstract,OR,OR = 2.25 [95% CI 1.56 to 3.26,2.25,1.56,3.26,inside
+29255083,abstract,OR,OR = 4.05 [95% CI 2.38 to 6.87,4.05,2.38,6.87,inside
+29255083,abstract,SMD,"SMD = 0.74, 95% CI 0.35 to 1.13",0.74,0.35,1.13,inside
+29255083,abstract,SMD,"SMD = 0.55, 95% CI 0.42 to 0.68",0.55,0.42,0.68,inside
+28359274,abstract,OR,"OR: 1.80, 95% CI: 1.57 - 2.07",1.8,1.57,2.07,inside
+28359274,abstract,OR,"OR: 1.13, 95% CI: 0.88 - 1.47",1.13,0.88,1.47,inside
+28236285,abstract,SMD,"SMD 0.09, 95% CI 0.03-0.15",0.09,0.03,0.15,inside
+28236285,abstract,SMD,"SMD 0.16, 95% CI 0.04-0.27",0.16,0.04,0.27,inside
+28138007,abstract,odds ratio,odds ratio: 7.07; 95% confidence interval: 2.65-18.84,7.07,2.65,18.84,inside
+26249301,abstract,OR,"OR=1.29, 95% CI 1.22-1.37",1.29,1.22,1.37,inside
+20631199,abstract,odds ratio,"odds ratio=2.21, 95% confidence interval=1.18, 4.13",2.21,1.18,4.13,inside
+30535156,abstract,OR,"OR, 3.70; 95% CI, 1.67-8.21",3.7,1.67,8.21,inside
+30535156,abstract,OR,"OR, 13.05; 95% CI, 9.86-17.27",13.05,9.86,17.27,inside
+30535156,abstract,OR,"OR, 4.35; 95% CI, 2.43-7.79",4.35,2.43,7.79,inside
+28459927,abstract,OR,"OR, 3.35; 95% CI, 3.00-3.75",3.35,3.0,3.75,inside
+28459927,abstract,OR,"OR, 1.39; 95% CI, 1.25-1.53",1.39,1.25,1.53,inside
+28459927,abstract,HR,"HR, 1.52; 95% CI, 1.40-1.65",1.52,1.4,1.65,inside
+28477799,abstract,aOR,"aOR, 1.34; 95% CI, 1.16-1.55",1.34,1.16,1.55,inside
+28477799,abstract,aOR,"aOR, 1.55; 95% CI, 1.26-1.90",1.55,1.26,1.9,inside
+28477799,abstract,aOR,"aOR, 1.47; 95% CI, 1.23-1.75",1.47,1.23,1.75,inside
+28477799,abstract,aOR,"aOR, 1.39; 95% CI, 1.12-1.72",1.39,1.12,1.72,inside
+27993933,abstract,OR,"OR 1.18, 95% CI 1.02 to 1.36",1.18,1.02,1.36,inside
+27993933,abstract,OR,"OR 2.29, 95% CI 1.97 to 2.66",2.29,1.97,2.66,inside
+27021056,abstract,OR,"OR 2.33, 95 % CI = 1.6-3.39",2.33,1.6,3.39,inside
+27021056,abstract,OR,"OR 2.09, 95 % CI = 1.04-4.18",2.09,1.04,4.18,inside
+27021056,abstract,OR,"OR 1.85, 95 % CI = 1.06-3.24",1.85,1.06,3.24,inside
+27021056,abstract,OR,"OR 1.8, 95 % CI = 1.1-2.95",1.8,1.1,2.95,inside
+26030626,abstract,OR,OR 2.23 95% CI 1.57-3.16,2.23,1.57,3.16,inside
+24964928,abstract,OR,"OR = 2.42 [95% CI, 2.36-2.49",2.42,2.36,2.49,inside
+24964928,abstract,OR,"OR = 2.28 [95% CI, 2.17-2.40",2.28,2.17,2.4,inside
+24964928,abstract,OR,"OR = 2.24 [95% CI, 2.06-2.43",2.24,2.06,2.43,inside
+24964928,abstract,OR,"OR = 1.59 [95% CI, 1.47-1.73",1.59,1.47,1.73,inside
+24964928,abstract,OR,"OR = 1.57 [95% CI, 1.45-1.70",1.57,1.45,1.7,inside
+24964928,abstract,OR,"OR = 1.39 [95% CI, 1.35-1.43",1.39,1.35,1.43,inside
+24964928,abstract,OR,"OR = 1.51 [95% CI, 1.08-2.10",1.51,1.08,2.1,inside
+24964928,abstract,OR,"OR = 2.02 [95% CI, 1.47-2.79",2.02,1.47,2.79,inside
+24964928,abstract,OR,"OR = 1.51 [95% CI, 1.36-1.67",1.51,1.36,1.67,inside
+30986731,abstract,OR,OR: 0.65; 95% CI: 044 - 0.97,0.65,44.0,0.97,review
+30986731,abstract,OR,OR: 1.41; 95% CI: 1.15-1.74,1.41,1.15,1.74,inside
+30191778,abstract,r,r = 0.32; 95% CI 0.29-0.34,0.32,0.29,0.34,inside
+30191778,abstract,r,r = 0.38; 95% CI 0.35-0.40,0.38,0.35,0.4,inside
+30191778,abstract,r,r = 0.24; 95% CI 0.21-0.26,0.24,0.21,0.26,inside
+30191778,abstract,r,r = 0.33; 95% CI 0.23-0.43,0.33,0.23,0.43,inside
+29980754,abstract,OR,"OR = 2.08, 95% CI = 1.42-3.05",2.08,1.42,3.05,inside
+29980754,abstract,OR,"OR = 1.72, 95% CI = 1.02-2.88",1.72,1.02,2.88,inside
+29980754,abstract,OR,"OR = 1.87, 95% CI = 0.87-4.18",1.87,0.87,4.18,inside
+29980754,abstract,OR,"OR = 2.90, 95% CI = 1.29-6.48",2.9,1.29,6.48,inside
+29980754,abstract,OR,"OR = 4.47, 95% CI = 1.97-10.13",4.47,1.97,10.13,inside
+29980754,abstract,OR,"OR = 6.53, 95% CI = 2.43-17.57",6.53,2.43,17.57,inside
+29700813,abstract,hazard ratio,"hazard ratio 1.44, 95% CI 1.04-2.01",1.44,1.04,2.01,inside
+29700813,abstract,odds ratio,"odds ratio 1.77, 95% CI 1.09-2.89",1.77,1.09,2.89,inside
+24231201,abstract,SMD,"SMD .60, 95% CI: -.79 to -.41",0.6,-0.79,-0.41,review
+24231201,abstract,SMD,"SMD .24, 95% CI: -.33 to -.15",0.24,-0.33,-0.15,review
+24231201,abstract,SMD,"SMD .62, 95% CI: -.90 to -.34",0.62,-0.9,-0.34,review
+24231201,abstract,SMD,"SMD .41, 95% CI: -.55 to -.27",0.41,-0.55,-0.27,review
+22200325,abstract,RR,"RR: 1.5, 95% confidence interval [CI]: 1.2-1.8",1.5,1.2,1.8,inside
+22200325,abstract,RR,"RR: 2.1, 95% CI: 1.3-3.6",2.1,1.3,3.6,inside
+22200325,abstract,RR,"RR: 1.7, 95% CI: 1.1-2.7",1.7,1.1,2.7,inside
+22200325,abstract,RR,"RR: 2.8, 95% CI: 1.6-4.9",2.8,1.6,4.9,inside
+20494269,abstract,OR,"OR = 10.3, 95% CI 2.7-39.3",10.3,2.7,39.3,inside
+20494269,abstract,OR,"OR = 3.4, 95% CI 1.7-6.9",3.4,1.7,6.9,inside
+20494269,abstract,OR,"OR = 2.5, 95% CI 1.3-4.7",2.5,1.3,4.7,inside
+20494269,abstract,OR,"OR = 3.1, 95% CI 1.0-9.1",3.1,1.0,9.1,inside
+21743986,abstract,MD,MD -17.2; 95% CI -27.9 to -6.5,-17.2,-27.9,-6.5,inside
+21743986,abstract,MD,MD -3.4; 95% CI -6.0 to -0.9,-3.4,-6.0,-0.9,inside
+21743986,abstract,MD,MD 6.8; 95% CI 1.8 to 11.7,6.8,1.8,11.7,inside
+21743986,abstract,MD,MD 6.2; 95% CI 1.7 to 10.6,6.2,1.7,10.6,inside
+21743986,abstract,MD,MD 4.5; 95% CI 1.2 to 7.1,4.5,1.2,7.1,inside
+21743986,abstract,MD,MD 3.0; 95% CI 1.2 to 4.8,3.0,1.2,4.8,inside
+21743986,abstract,MD,MD = 2.2; 95% CI 1.0 to 3.4,2.2,1.0,3.4,inside

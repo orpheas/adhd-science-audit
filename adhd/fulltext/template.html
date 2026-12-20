@@ -3,12 +3,17 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4vw 20px;background:#f6f7f4;color:#142f38;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,48px);letter-spacing:-.04em;margin:8px 0}p{max-width:820px}small,a{color:#08665d}small{font-weight:650;letter-spacing:.04em}
 nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:inherit;border:1px solid #afc4c0;background:white;color:inherit;border-radius:6px;max-width:100%}input{flex:1;min-width:200px}button{cursor:pointer}button:disabled{opacity:.45}details{background:#fff;margin:9px 0;border:1px solid #d5e0dc;padding:14px;border-radius:9px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}summary span{display:block;color:#52686a;font-size:14px;font-weight:400;margin-top:6px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px;border-bottom:1px solid #ddd}tr.review{background:#fff2dc}article{overflow:auto}#stats{background:#133d42;color:white;padding:18px;border-radius:9px;margin:18px 0;display:flex;gap:28px;flex-wrap:wrap}strong{font-size:25px;display:block}#count{margin:12px 0;color:#435c5d}
+#views button[aria-pressed=true]{background:#08665d;color:white}#views button{font-weight:600}#stats{gap:16px;justify-content:space-between}article a{display:inline-block;margin:4px 8px 4px 0}article p{margin:8px 0}select[hidden]{display:none}
 </style>
-<small>ADHD RESEARCH &nbsp; / &nbsp; 2020–2025</small>
-<h1>Full-text audit</h1>
+<small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
+<h1>ADHD research explorer</h1>
+<nav id="views"><button data-view="history">Earlier papers · 1971–2019</button>
+<button data-view="trials">NICE comparisons · 1980–2017</button>
+<button data-view="current">Full texts · 2020–2025</button></nav>
 <div id="stats"></div>
-<p>Choose a paper to inspect extracted numbers. Amber rows need context. They can reflect rounding, adjusted tests or extraction errors. A paper with zero checks had no matching numbers. Missing files disproportionately affect 2025.</p>
+<p id="note">Choose a paper to inspect extracted numbers. Amber rows need context. They can reflect rounding, adjusted tests or extraction errors. A paper with zero checks had no matching numbers. Missing files disproportionately affect 2025.</p>
 <nav><input id="query" type="search" placeholder="Search title, ID or funder" aria-label="Search title, ID or funder">
+<select id="decade" aria-label="Decade"></select>
 <select id="year" aria-label="Publication year"><option value="">All years</option></select>
 <select id="mode" aria-label="Filter">
 <option value="ok">Analyzed papers</option><option value="all">Entire sample</option><option value="review">Needs numerical review</option><option value="notice">Linked notices</option><option value="funding">Funding name matches</option><option value="assets">Selected files</option><option value="missing">Missing XML</option></select></nav>
@@ -17,11 +22,18 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 <script>
 const data=/*DATA*/;
 const el=id=>document.getElementById(id), add=(parent,tag,text='')=>{let n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
+const [earlier,plots]=/*OLDER*/;
+const currentNote=el('note').textContent;
+const currentOptions=el('mode').innerHTML;
+let view,items;
 const ok=data.filter(p=>p.status==='ok');
-for(const [n,name] of [[data.length,'sampled'],[ok.length,'analyzed'],[ok.filter(p=>p.tests.length).length,'with numerical checks'],[ok.reduce((a,p)=>a+p.tests.length,0),'checks']]){
+function renderStats(stats){
+ el('stats').replaceChildren();
+ for(const [n,name] of stats){
  const box=add(el('stats'),'div');add(box,'strong',n.toLocaleString('en-US'));box.append(name)
+ }
 }
-for(const y of [...new Set(data.map(p=>p.year))])add(el('year'),'option',y);
+const currentStats=[[data.length,'sampled'],[ok.length,'analyzed'],[ok.filter(p=>p.tests.length).length,'with numerical checks'],[ok.reduce((a,p)=>a+p.tests.length,0),'checks']];
 let start=0;
 function detail(box,p){
  const article=add(box,'article');
@@ -37,20 +49,90 @@ function detail(box,p){
  for(const h of ['XML location','Test','Printed','Recomputed','Screen'])add(head,'th',h);
  for(const t of p.tests){const row=add(table,'tr');row.className=t[4];for(const v of t)add(row,'td',v)}
 }
-function draw(){
+function drawRecent(){
  const q=el('query').value.toLowerCase(),year=el('year').value,m=el('mode').value;
  const rows=data.filter(p=>(!year||p.year===year)&&[p.title,p.pmc,p.pmid,p.funding_sources,p.funding_name_hits].join(' ').toLowerCase().includes(q)&&
  ({all:true,ok:p.status==='ok',review:p.flags,notice:p.linked_notices,funding:p.funding_name_hits,assets:p.files.length,missing:p.status==='FileNotFoundError'})[m]);
+ renderRows(rows)
+}
+function renderRows(rows){
  const main=document.querySelector('main');main.replaceChildren();
  el('count').textContent=rows.length?(start+1)+'–'+Math.min(start+25,rows.length)+' of '+rows.length+' records':'No matching records';
  for(const p of rows.slice(start,start+25)){
+ if(view!=='current'){olderRow(main,p);continue}
  const box=add(main,'details'),s=add(box,'summary',p.title);
  add(s,'span',[p.year,p.pmc,p.status==='ok'?p.tests.length+' checks':p.status,p.flags+' for review',p.linked_notices?'linked notice':''].filter(Boolean).join(' · '));
  box.ontoggle=()=>{if(box.open&&!box.querySelector('article'))detail(box,p)}
  }
  el('prev').disabled=start===0;el('next').disabled=start+25>=rows.length
 }
-for(const id of ['query','year','mode'])el(id).oninput=()=>{start=0;draw()};
+function link(parent,label,url){
+ const a=add(parent,'a',label+' ↗');a.href=url;a.target='_blank';a.rel='noopener'
+}
+function olderRow(main,p){
+ const box=add(main,'details');
+ if(view==='trials'){
+  const title=add(box,'summary',p.study+' · '+p.arms);
+  add(title,'span',p.caption+' · Figure '+p.figure);
+  const a=add(box,'article');
+  add(a,'p','Published '+p.metric+' '+p.printed+' ['+p.low+', '+p.high+']');
+  add(a,'p','Recalculated '+p.metric+' '+p.calc+' ['+p.calc_low+', '+p.calc_high+']');
+  for(const i of [1,2])add(a,'div','Group '+i+' · mean '+p['mean'+i]+' · SD '+p['sd'+i]+' · n = '+p['n'+i]);
+  link(a,'NICE review C · page '+p.page,'https://www.nice.org.uk/guidance/ng87/evidence/c-pharmacological-efficacy-and-sequencing-pdf-4783686303#page='+p.page);
+  return
+ }
+ const title=add(box,'summary',p.title);
+ add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':''].filter(Boolean).join(' · '));
+ const a=add(box,'article');
+ link(a,'Open PubMed record','https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/');
+ if(p.notices){
+  add(a,'p','Check linked notices before relying on this version.');
+  for(const entry of p.notices.split(/ [|] |; /)){
+   const id=entry.match(/(\d+)$/);
+   if(id)link(a,entry.replace('Retractedand','Retracted and'),'https://pubmed.ncbi.nlm.nih.gov/'+id[1]+'/');
+   else add(a,'p',entry)
+  }
+ }
+ if(p.pmc)link(a,'View PMC record','https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/');
+ if(p.historical_tests){
+  const table=add(a,'table'),head=add(table,'tr');
+  for(const name of ['Location','Printed','Screen'])add(head,'th',name);
+  for(const row of p.historical_tests){
+   const tr=add(table,'tr');if(row[2].startsWith('review'))tr.className='review';
+   for(const v of row)add(tr,'td',v)
+  }
+ }
+ add(a,'p','Cited in the full-text sample');
+ for(const id of p.sources.split(' '))link(a,id,'https://pmc.ncbi.nlm.nih.gov/articles/'+id+'/')
+}
+function draw(){
+ if(view==='current')return drawRecent();
+ const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
+ const rows=items.filter(p=>(!year||p.year===year)&&(!d||p.year.startsWith(d))&&
+ (view==='history'?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure]).join(' ').toLowerCase().includes(q)
+ &&(m==='all'||(m==='intervals'&&p.historical_tests)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
+ renderRows(rows)
+}
+function years(){
+ const d=el('decade').value;el('year').replaceChildren(new Option('All years',''));
+ for(const year of [...new Set(items.map(p=>p.year))].sort())if(year.startsWith(d))el('year').add(new Option(year,year))
+}
+function choose(next){
+ view=next;items=view==='history'?earlier:view==='trials'?plots:data;
+ for(const btn of document.querySelectorAll('#views button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
+ const recent=view==='current',past=view==='history';
+ el('query').value='';el('query').placeholder=recent?'Search title, ID or funder':past?'Search title, author, journal or ID':'Search study, drug or outcome';
+ el('query').setAttribute('aria-label',el('query').placeholder);
+ el('decade').hidden=recent;el('decade').replaceChildren(new Option('All decades',''));
+ for(const d of [...new Set(items.map(p=>p.year.slice(0,3)))].sort())el('decade').add(new Option(d+'0s',d));
+ years();
+ el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option>MD</option><option>SMD</option>';
+ el('note').textContent=recent?currentNote:past?'Older references cited by the 2020–2025 sample, ordered by citing papers in that sample. This is a selective index. Earlier diagnostic terms have different meanings. Open a record for PubMed, citing papers and available checks. Amber marks possible discrepancies, including rounding or adjustments. Citation counts reflect this sample only.':'Trial rows from NICE evidence review C. MD means mean difference and SMD means standardized mean difference. Brackets show 95% confidence intervals. Outcomes can repeat within a study. Matching calculations do not validate the underlying data.';
+ renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.year<'2000').length,'before 2000'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.length,'comparisons'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
+ start=0;draw()
+}
+for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>choose(btn.dataset.view);
+for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='decade')years();start=0;draw()};
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
-draw()
+choose('history')
 </script></html>
