@@ -8,7 +8,14 @@ The top 100 ranged from 463 to 3,811 citations. We screened 20 full texts and 79
 
 All 13 automated flags came from [one brain-volume paper](https://pubmed.ncbi.nlm.nih.gov/28219628/) at rank 47. The archived tables include possible missing decimal points and reversed interval endpoints. A [published correction](https://pubmed.ncbi.nlm.nih.gov/28506628/) is linked. Whether it covers those specific entries remains unresolved. No flagged p-value in this subset met our rounding-aware threshold rule.
 
-[Individual evidence notes](impact_notes.json) cover every record with at least 1,000 citations, including one availability note. Of these 21, only one had its full text screened. The rest were 19 abstracts and one metadata record.
+[Individual evidence notes](impact_notes.json) cover the top 50. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
+
+## Checking two US survey estimates
+
+When the same children and weights contribute to both estimates, the proportion ever diagnosed times the proportion still current among them equals the overall current proportion. We checked the Results sections manually, separately from the automated flags above.
+
+* [2011 survey, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/#T1) reports 11.0% ever diagnosed and 8.8% current. The Results give 82.3% current among those ever diagnosed. Multiplication gives 9.053%. Even the lower bounds for rounding to one decimal place give 10.95 × 82.25 / 100 = 9.006375%, above the upper rounding bound of 8.85%. But the table includes 76,015 respondents for ever diagnosed and 75,840 for current ADHD. The difference of 175 respondents is unweighted. Resolving this would require weighted totals by response status and the denominator used for 82.3%. The published figures alone do not establish an error.
+* [2016 survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/) gives 9.4 × 89.4 / 100 = 8.4036%, consistent with 8.4%. This checks internal arithmetic only. The survey redesign and different age ranges preclude reading the difference between the two headline figures as a trend.
 
 ## Following influential claims into later papers
 

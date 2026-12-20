@@ -145,7 +145,7 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual({r['pmid'] for r in rows},{r['pmid'] for r in read('history')})
         self.assertEqual(rows,sorted(rows,key=lambda r:(-int(r['citations']),r['pmid'])))
         notes=json.loads(Path(__file__).with_name('impact_notes.json').read_text())
-        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['citations'])>=1000})
+        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['rank'])<=50})
         self.assertEqual(sum(int(r['checks']) for r in rows[:100]),507)
         self.assertEqual(sum(bool(r['notices']) for r in rows[:100]),7)
         self.assertEqual({r['pmid'] for r in rows[:100] if int(r['flags'])},{'28219628'})
