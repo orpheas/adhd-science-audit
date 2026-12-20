@@ -68,11 +68,21 @@ def render_images():
     <p>475 figures from 138 papers · 192 of 192 possible matches screened.
     We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
     The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <h3>Can MRI models classify new patients?</h3>
+    <section class="impact risk"><b>Possible training and test overlap · Firouzi et al.</b>
+    <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. Additional training exclusions could resolve this.</p></section>
+    <details><summary>Check all four tasks and compare two other MRI studies</summary>
+    <p>Potential overlap after removing ambiguous entries, counting each task separately</p>
+    <ul><li>Balanced groups · 43 of 132</li><li>Unbalanced groups · 69 of 173</li><li>ADHD subtypes · 43 of 103</li><li>Three classes · 69 of 173</li></ul>
+    <p>These are reconstructions from supplementary lists. Only the actual training records could confirm which scans entered each model.</p>
+    <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7517519/#entropy-22-00893-t001">Zhang et al.</a> report 1,019 participants. Site rows total 797. Their 68.6% accuracy reproduces when each site counts equally.</p>
+    <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7851168/">Zhang-James et al.</a> report held-out structural MRI AUCs of 0.64 in children and 0.56 in adults. The adult confidence interval includes chance. AUC measures ranking across thresholds.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VALIDATION.md">See the fold counts and validation checks</a></p>
     <section class="impact risk"><b>Material limitation · SPECT diagnostic accuracy</b>
     <p>The reported perfect classification has no documented independent patient test. The scan comparison below shows different activity patterns.
     <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md#material-limitation-in-a-spect-study">See the validation review and Table 1 recalculations</a>.</p></section>
     <h3>Follow-up · 40 regional tests need clarification</h3>
-    <p>Using the published group sizes and assuming the spreads are standard deviations, none of the 40 F statistics in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T3">Table 3</a> reproduced within rounding. The left caudate gives 8.41 versus 3.9 printed. All 40 point estimates still meet the nominal .05 threshold. Regional sample sizes and model details could explain differences.</p>
+    <p>Using the published group sizes and assuming the spreads are standard deviations, none of the 40 F statistics in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T3">Table 3</a> reproduced within rounding. The left caudate gives 8.41 versus 3.9 printed. All 40 point estimates still meet the nominal .05 threshold. With 1,006 ADHD cases, substituting 57 controls for 129 reconciles 38 rows within rounding. Both thalamus rows still differ. The actual regional sample sizes remain unknown.</p>
     <details><summary>Related SPECT papers · Where did the reference images come from?</summary>
     <p>Seven matches across papers emerged from a separate 49-figure screen. Six involved recurring teaching illustrations. The seventh links two papers outside ADHD. Compare the left columns below. The healthy and normal-BMI images look very similar in both views. The 2020 text describes three men while its caption refers to averaging. The source of the reference images needs clarification.</p>
     <div class="pair"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4488529/#pone.0129659.g003">2015 · Healthy control, Fig. 3</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7683049/#jad-77-jad200655-g006">2020 · Normal BMI, Fig. 6</a></div>

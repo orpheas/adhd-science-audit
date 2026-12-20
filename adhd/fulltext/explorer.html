@@ -47,11 +47,21 @@ main summary:hover{color:#08665d}
     <p>475 figures from 138 papers · 192 of 192 possible matches screened.
     We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
     The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <h3>Can MRI models classify new patients?</h3>
+    <section class="impact risk"><b>Possible training and test overlap · Firouzi et al.</b>
+    <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. Additional training exclusions could resolve this.</p></section>
+    <details><summary>Check all four tasks and compare two other MRI studies</summary>
+    <p>Potential overlap after removing ambiguous entries, counting each task separately</p>
+    <ul><li>Balanced groups · 43 of 132</li><li>Unbalanced groups · 69 of 173</li><li>ADHD subtypes · 43 of 103</li><li>Three classes · 69 of 173</li></ul>
+    <p>These are reconstructions from supplementary lists. Only the actual training records could confirm which scans entered each model.</p>
+    <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7517519/#entropy-22-00893-t001">Zhang et al.</a> report 1,019 participants. Site rows total 797. Their 68.6% accuracy reproduces when each site counts equally.</p>
+    <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7851168/">Zhang-James et al.</a> report held-out structural MRI AUCs of 0.64 in children and 0.56 in adults. The adult confidence interval includes chance. AUC measures ranking across thresholds.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VALIDATION.md">See the fold counts and validation checks</a></p>
     <section class="impact risk"><b>Material limitation · SPECT diagnostic accuracy</b>
     <p>The reported perfect classification has no documented independent patient test. The scan comparison below shows different activity patterns.
     <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md#material-limitation-in-a-spect-study">See the validation review and Table 1 recalculations</a>.</p></section>
     <h3>Follow-up · 40 regional tests need clarification</h3>
-    <p>Using the published group sizes and assuming the spreads are standard deviations, none of the 40 F statistics in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T3">Table 3</a> reproduced within rounding. The left caudate gives 8.41 versus 3.9 printed. All 40 point estimates still meet the nominal .05 threshold. Regional sample sizes and model details could explain differences.</p>
+    <p>Using the published group sizes and assuming the spreads are standard deviations, none of the 40 F statistics in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T3">Table 3</a> reproduced within rounding. The left caudate gives 8.41 versus 3.9 printed. All 40 point estimates still meet the nominal .05 threshold. With 1,006 ADHD cases, substituting 57 controls for 129 reconciles 38 rows within rounding. Both thalamus rows still differ. The actual regional sample sizes remain unknown.</p>
     <details><summary>Related SPECT papers · Where did the reference images come from?</summary>
     <p>Seven matches across papers emerged from a separate 49-figure screen. Six involved recurring teaching illustrations. The seventh links two papers outside ADHD. Compare the left columns below. The healthy and normal-BMI images look very similar in both views. The 2020 text describes three men while its caption refers to averaging. The source of the reference images needs clarification.</p>
     <div class="pair"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4488529/#pone.0129659.g003">2015 · Healthy control, Fig. 3</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7683049/#jad-77-jad200655-g006">2020 · Normal BMI, Fig. 6</a></div>
@@ -225,6 +235,9 @@ const rankedHeadlines={
  12411225:["context", "The atomoxetine safety observations cover six weeks."],
 };
 const judgments={
+ 39424632:['risk','The 97.23% baseline accuracy may include people represented in training.','Removing second scans only from the test fold leaves 70 of 174 first-scan entries with the same person listed in other folds in Table S3. After excluding ambiguous subjects, 69 of 173 remain. Actual training lists are needed to verify overlap.','PMC11489689/#Tab8'],
+ 33286662:['verify','Site rows add to 797 participants while the paper reports 1,019.','The 68.6% equal-site mean reproduces. Weighting by the disputed site totals gives 66.1%. The KKI sex counts also disagree with the ADHD subtotal.','PMC7517519/#entropy-22-00893-t001'],
+ 33526765:['context','The adult MRI model scored 0.56 AUC on held-out data, with chance inside the interval.','The age-specific MRI-only models had test AUCs of 0.56 in adults (95% CI 0.49–0.62) and 0.64 in children (0.58–0.69). AUC describes ranking across thresholds.','PMC7851168/'],
  34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. None of 40 Table 3 F statistics reproduced under ordinary one-way ANOVA with the stated group sizes and assumed SDs. All 40 central estimates remain nominally significant. See Image forensics for assumptions.','PMC8653781/#T1'],
  9000892:['context','The proposed inhibition theory does not establish a single cause of ADHD.','The paper makes predictions that require independent testing.'],
  17541055:['context','The 5.29% prevalence estimate applies to children and adolescents.','Differences in diagnostic methods limit comparisons across countries and ages.'],
@@ -357,6 +370,7 @@ function findingDetail(a,p){
  add(panel,'p',why||descriptions[level]);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
+ if(['39424632','33286662','33526765','34899414'].includes(p.pmid))link(panel,'Review the validation checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VALIDATION.md');
  if(p.pmid==='25721181')link(panel,'Read the corrected Table 2','https://pmc.ncbi.nlm.nih.gov/articles/PMC4718926/');
  if(p.pmid==='16116936')link(panel,'Compare the publisher abstract','https://doi.org/10.1017/S003329170500499X');
  if(p.pmid==='19715181')link(panel,'Compare the randomized-trial review','https://pubmed.ncbi.nlm.nih.gov/27238063/');
