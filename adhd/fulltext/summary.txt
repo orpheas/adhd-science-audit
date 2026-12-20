@@ -1,0 +1,25 @@
+Sample 2280 Status {'ok': 1926, 'notice': 29, 'retracted': 1, 'FileNotFoundError': 324}
+Included by year {'2020': 374, '2021': 372, '2022': 372, '2023': 373, '2024': 377, '2025': 58}
+Europe PMC fallback in analysis 50
+Included with erratum links 34
+tables 5563 in 1729 papers
+figures 4411 in 1492 papers
+checks 12297 in 644 papers
+funding_marker 1212
+funding_sources 873
+conflict_marker 1310
+funding_name_hits 52
+Pairs below are counts of items and distinct papers
+Table CI (7608, 186) review (62, 26)
+Prose CI (1344, 227) review (19, 13)
+P values (3345, 344) review (429, 148)
+Possible one-tail (34, 12)
+Odds (214, 15) review (22, 3)
+figure listed (4515, 1487) selected (543, 181) read (218, 76)
+Repeated hash groups 0
+supplement listed (1535, 854) selected (106, 69) read (43, 27)
+Repeated hash groups 0
+rows 19415 in 43 files
+repeat_rows 68 in 9 files
+error_cells 1812 in 2 files
+formulas 10126 in 5 files

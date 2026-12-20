@@ -1,5 +1,7 @@
 # Audit Science (`audit.science`)
 
+[Full-text audit and searchable results](adhd/fulltext/README.md)
+
 [Six-area review and interval audit](adhd/reviews/README.md)
 
 [Cross-study audit of ADHD drug trials and six reviews](adhd/cohort/README.md)
