@@ -24,19 +24,13 @@ payload=json.dumps(list(papers.values()),ensure_ascii=False,separators=(',',':')
 # label is not a unique identifier and a plot can contain many comparisons.
 import csv
 archive={r['pmid']:r for r in read('history')}
-with Path('../reviews/papers.csv').open() as stream:
-    for row in csv.DictReader(stream):
-        if row['pmid'] in archive and int(row['year'])<2020:
-            archive[row['pmid']].update(notices=row['notices'],abstract=row['abstract'])
-with Path('../reviews/intervals.csv').open() as stream:
-    for row in csv.DictReader(stream):
-        p=archive.get(row['pmid'])
-        if p and p.get('abstract')=='1':
-            p.setdefault('intervals',[]).append([row['match'],row['inside']])
+notes=json.loads(Path('context.json').read_text())
+for row in read('reference_flags'):
+    archive[row['pmid']].setdefault('refs',[]).append([row[k] for k in ('pmc','reason','year','title')])
 for row in read('older_coverage'):
     p=archive[row['pmid']]
     p.update(row)
-    p.pop('intervals',None)
+    p['note']=notes.get(row['pmid'],'')
 for row in read('older_checks'):
     p=archive[row['pmid']]
     result=row['status']
@@ -44,10 +38,9 @@ for row in read('older_checks'):
         result+=' · recalculated p = '+row['estimate_or_recomputed_p']
     p.setdefault('historical_tests',[]).append([row['location'],row['printed'],result])
 for p in archive.values():
-    if p.get('intervals'):
-        p['historical_tests']=[['abstract',raw,'inside' if inside=='1' else 'review'] for raw,inside in p.pop('intervals')]
-    if 'source' not in p:
-        p['source']='abstract' if p.get('abstract')=='1' else 'citation'
+    tests=p.get('historical_tests',[])
+    tests.sort(key=lambda t:not t[2].startswith('review'))
+    p['flags']=sum(t[2].startswith('review') for t in tests)
 extra=json.dumps([list(archive.values()),read('forest')],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 Path('explorer.html').write_text(Path('template.html').read_text()
     .replace('/*DATA*/',payload).replace('/*OLDER*/',extra))

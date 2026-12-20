@@ -36,9 +36,28 @@ class HistoryTests(unittest.TestCase):
         index={r['pmid']:r for r in read('history')}
         coverage=read('older_coverage')
         counts=Counter(r['pmid'] for r in read('older_checks'))
-        self.assertEqual(len({r['pmid'] for r in coverage}),1552)
+        self.assertEqual(len(coverage),len(index))
+        self.assertEqual({r['pmid'] for r in coverage},set(index))
         for row in coverage:
             self.assertIn(row['pmid'],index)
             self.assertEqual(int(row['count']),counts[row['pmid']])
             if row['source']=='excluded':
                 self.assertEqual(int(row['count']),0)
+
+    def test_reference_checks(self):
+        from references import compare
+        base=dict(title='ADHD in adults',year='2000')
+        self.assertFalse(compare(base,'2001','ADHD IN ADULTS.'))
+        self.assertIn('year',compare(base,'1998',base['title']))
+        self.assertIn('title',compare(base,'2000','ADHD treatment trials'))
+        index={r['pmid']:r for r in read('history')}
+        for r in read('reference_flags'):
+            base=index[r['pmid']]
+            self.assertIn(r['pmc'],base['sources'].split())
+            self.assertEqual(r['reason'],compare(base,r['year'],r['title']))
+
+    def test_review_notes(self):
+        import json
+        from pathlib import Path
+        notes=json.loads(Path(__file__).with_name('context.json').read_text())
+        self.assertEqual(set(notes),{r['pmid'] for r in read('older_checks') if r['status']=='review'})

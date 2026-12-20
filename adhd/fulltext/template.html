@@ -82,7 +82,7 @@ function olderRow(main,p){
   return
  }
  const title=add(box,'summary',p.title);
- add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':''].filter(Boolean).join(' · '));
+ add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':(['abstract','full text'].includes(p.source)?'no matching statistics':'no numerical screen'),p.flags?p.flags+' flagged':'',p.note?'context reviewed':'',p.refs?'reference differences':''].filter(Boolean).join(' · '));
  const a=add(box,'article');
  link(a,'Open PubMed record','https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/');
  if(p.notices){
@@ -94,6 +94,14 @@ function olderRow(main,p){
   }
  }
  if(p.pmc)link(a,'View PMC record','https://pmc.ncbi.nlm.nih.gov/articles/'+p.pmc+'/');
+ if(p.note)add(a,'p','Source context · '+p.note);
+ if(p.refs){
+  add(a,'b','Differences across citations');
+  for(const [id,reason,year,title] of p.refs){
+   link(a,id,'https://pmc.ncbi.nlm.nih.gov/articles/'+id+'/');
+   add(a,'p',reason+' · '+year+' · '+title)
+  }
+ }else if(+p.citing_papers===1)add(a,'p','Only one citing paper in the sample. No independent citation comparison.');
  if(p.historical_tests){
   const table=add(a,'table'),head=add(table,'tr');
   for(const name of ['Location','Printed','Screen'])add(head,'th',name);
@@ -110,7 +118,7 @@ function draw(){
  const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
  const rows=items.filter(p=>(!year||p.year===year)&&(!d||p.year.startsWith(d))&&
  (view==='history'?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure]).join(' ').toLowerCase().includes(q)
- &&(m==='all'||(m==='intervals'&&p.historical_tests)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
+ &&(m==='all'||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
  renderRows(rows)
 }
 function years(){
@@ -126,9 +134,9 @@ function choose(next){
  el('decade').hidden=recent;el('decade').replaceChildren(new Option('All decades',''));
  for(const d of [...new Set(items.map(p=>p.year.slice(0,3)))].sort())el('decade').add(new Option(d+'0s',d));
  years();
- el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option>MD</option><option>SMD</option>';
- el('note').textContent=recent?currentNote:past?'Older references cited by the 2020–2025 sample, ordered by citing papers in that sample. This is a selective index. Earlier diagnostic terms have different meanings. Open a record for PubMed, citing papers and available checks. Amber marks possible discrepancies, including rounding or adjustments. Citation counts reflect this sample only.':'Trial rows from NICE evidence review C. MD means mean difference and SMD means standardized mean difference. Brackets show 95% confidence intervals. Outcomes can repeat within a study. Matching calculations do not validate the underlying data.';
- renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.year<'2000').length,'before 2000'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.length,'comparisons'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
+ el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="flags">Numerical flags</option><option value="refs">Reference differences</option><option value="none">Screened without matching statistics</option><option value="metadata">Metadata only</option><option value="excluded">Excluded records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option>MD</option><option>SMD</option>';
+ el('note').textContent=recent?currentNote:past?'Ordered by citations in the 2020–2025 sample. Only records with text could be screened for numbers. Amber rows are leads. Context notes cover flagged passages only. Reference differences mark title word overlap below 50% or years more than one apart within this sample. Single citations cannot corroborate a record. Notice searches are incomplete.':'Trial rows from NICE evidence review C. MD means mean difference and SMD means standardized mean difference. Brackets show 95% confidence intervals. Outcomes can repeat within a study. Matching calculations do not validate the underlying data.';
+ renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.length,'comparisons'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
  start=0;draw()
 }
 for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>choose(btn.dataset.view);

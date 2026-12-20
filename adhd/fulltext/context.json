@@ -1,0 +1,16 @@
+{
+  "28219628": "Tables 3–5 in the archived XML include apparent missing decimal points such as −019 and reversed interval endpoints. The automated reading of −019 as −19 is unreliable. Check the linked erratum and typeset tables before interpreting effect sizes.",
+  "27276220": "The abstract describes fMRI and voxel-based meta-analysis results. The seven z values may use a map-specific reference distribution. Ordinary normal-tail probabilities cannot adjudicate these results. Two errata are linked. Their scope remains unverified.",
+  "30097723": "Table notes specify Bonferroni adjustment for chi-square tests. The unadjusted p of 0.663 would reach the cap of 1 after even two comparisons. This could explain the reported 1.0.",
+  "19281801": "The correlation notation may give sample size instead of degrees of freedom. Using n = 25 for r = 0.53 gives two-sided p about 0.0064. The three flagged F tests remain below 0.05 on recalculation. Check original precision and notation.",
+  "19285351": "The spatial working memory passage gives F(2,48) = 3.95 with p below 0.01. The ordinary F tail gives 0.0258, below 0.05 but above 0.01. Verify which comparison the reported probability describes.",
+  "24231201": "The abstract gives positive standardized differences with entirely negative intervals. This also occurs for executive memory (0.26 versus −0.39 to −0.13), missed by the parser. Magnitudes versus signed outcomes could explain this. Check coding before interpreting direction.",
+  "30986731": "The healthy diet result has a lower bound printed as 044 in the abstract. A missing decimal is plausible. The authors describe observational evidence, which cannot establish a protective effect here.",
+  "18837591": "The two divorce comparisons use χ²(488). Treating 488 as a sample size and using one degree of freedom yields p = 0.0046 and 0.1426, consistent with the text. The automated degrees-of-freedom reading is questionable.",
+  "19393254": "The EEG paragraphs list adjusted probabilities separately. Six ordinary F tails differ from the adjacent values, but each stays on the same side of 0.05. Check repeated-measures corrections and rounding.",
+  "19730275": "The CSF volume passage pairs F(1,43) = 41 with p = 0.84. The ordinary tail is about 9.47 × 10⁻⁸. A missing decimal or transcription issue is possible. The separate F printed as 0.00 could conceal rounding. Displayed recomputations of zero are rounded.",
+  "16601645": "The medication diversion abstract pairs z = 0.00 with p below 0.05. A conventional two-sided normal test gives 1. Check the original test and any handling of the zero cell before drawing conclusions.",
+  "19643116": "For the congruency interaction, F(1,57) = 3.27 gives p = 0.0758 versus 0.04 printed. Using two numerator degrees of freedom as in a nearby group comparison gives 0.0452. The correct model requires verification. The other flag is near a rounding boundary.",
+  "27073011": "The resting heart rate variability abstract gives g = 0.06 outside 0.18 to 0.29. The adjacent Z = 0.48 and p = 0.63 agree with each other. A missing minus sign is plausible but unverified.",
+  "27390695": "For open-label trials the abstract pairs Z = 1.17 with p = 0.09. A two-sided normal test gives 0.242. Both exceed 0.05. The Z = 0.68 result may reflect rounding."
+}

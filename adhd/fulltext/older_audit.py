@@ -5,6 +5,8 @@ from audit import ET,checks,scan_text,extract,clean
 import re
 import csv
 import html
+from pathlib import Path
+import odds
 
 
 def batch(ids):
@@ -42,7 +44,11 @@ def screen(r):
         root=ET.parse(path).getroot()
         if root.findtext("./front/article-meta/article-id[@pub-id-type='pmid']")==pmid and root.find('.//body//p') is not None:
             status='full text'
-            hits=list(checks(root))
+            for i,table in enumerate(root.iter('table-wrap'),1):
+                for row,pair,b,ratio,value,ok in odds.screen(table):
+                    hits.append([f'table {i} row {row} pair {pair}','exp(B)',
+                        f'B = {b}, OR = {ratio}',value,'','','compatible' if ok else 'review'])
+            hits.extend(checks(root))
     if status=='metadata' and r.get('abstractText'):
         status='abstract'
         text=html.unescape(re.sub(r'</?[a-zA-Z][^>]*>', ' ',r['abstractText']))
@@ -54,22 +60,30 @@ def screen(r):
     return [pmid,pmc,status,notices,len(hits)],hits
 
 
-if __name__=='__main__':
-    rows=read('history')
-    ids=[r['pmid'] for r in rows if int(r['year'])<2000]
-    for d in ['200','201']:
-        ids.extend([r['pmid'] for r in rows if r['year'].startswith(d)][:500])
-    with cf.ThreadPoolExecutor(4) as pool:
-        records=[r for group in pool.map(batch,[ids[i:i+80] for i in range(0,len(ids),80)]) for r in group]
-    print('records',len(records),'PMC',sum(bool(r.get('pmcid')) for r in records),flush=True)
-    with cf.ThreadPoolExecutor(8) as pool:
-        list(pool.map(download,records))
+def rebuild():
+    index=read('history')
+    records={}
+    fallback=Path('../reviews/raw.json')
+    if fallback.exists():
+        records.update(json.loads(fallback.read_text()))
+    for path in sorted(CACHE.glob('historical-*.json')):
+        for r in json.loads(path.read_text())['resultList']['result']:
+            if r.get('source')=='MED':
+                records[r['id']]=r
     with open('older_coverage.csv','w') as f,open('older_checks.csv','w') as g:
         out=csv.writer(f,lineterminator='\n')
         ledger=csv.writer(g,lineterminator='\n')
         out.writerow(['pmid','pmc','source','notices','count'])
         ledger.writerow('pmid location metric printed estimate_or_recomputed_p low high status'.split())
-        for r in records:
+        for item in index:
+            r=records.get(item['pmid'])
+            if not r:
+                out.writerow([item['pmid'],'','citation','',0])
+                continue
             meta,hits=screen(r)
             out.writerow(meta)
             ledger.writerows([r['id'],*hit] for hit in hits)
+
+
+if __name__=='__main__':
+    rebuild()

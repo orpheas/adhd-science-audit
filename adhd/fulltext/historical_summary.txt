@@ -1,7 +1,7 @@
-Decade | Indexed | Full texts | Abstracts only | With numerical checks | Checks
-1970s | 32 | 0 | 18 | 0 | 0
-1980s | 67 | 0 | 48 | 0 | 0
-1990s | 453 | 0 | 438 | 1 | 1
-2000s | 2736 | 45 | 448 | 25 | 404
-2010s | 7267 | 30 | 696 | 95 | 1091
-Total | 10555 | 75 | 1648 | 121 | 1496
+Decade | Indexed | Full texts | Abstracts only | With numerical checks | Checks | Flagged papers | Reference differences (papers)
+1970s | 32 | 0 | 18 | 0 | 0 | 0 | 0
+1980s | 67 | 0 | 48 | 0 | 0 | 0 | 0
+1990s | 453 | 0 | 438 | 1 | 1 | 0 | 7
+2000s | 2736 | 45 | 448 | 25 | 404 | 7 | 27
+2010s | 7267 | 31 | 707 | 99 | 1110 | 7 | 141
+Total | 10555 | 76 | 1659 | 125 | 1515 | 14 | 175
