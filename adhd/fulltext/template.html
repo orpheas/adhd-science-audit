@@ -25,12 +25,24 @@ main summary:hover{color:#08665d}
 #guide h2{font-size:19px;margin:12px 0}
 #guide>p{margin:6px 0 10px}
 @media(max-width:600px){body{padding:14px}#focus button{font-size:13px;padding:7px}#stats{font-size:13px}#stats div{width:45%}article table{min-width:470px}}
+#images h2{margin-bottom:6px;letter-spacing:-.03em}
+#images .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:12px}
+#images figure{margin:0}#images figcaption{font-size:14px;margin:6px 0}
+#images .frame{position:relative;display:block;background:white}
+#images img{width:100%;display:block}
+#images .mark{position:absolute;border:2px solid #e03816;box-shadow:0 0 0 1px white,inset 0 0 0 1px white;pointer-events:none}
+#hideboxes:checked~div .mark{display:none}
+#images input{min-width:auto}
+#images summary small{display:block;margin-top:5px}
+@media(max-width:600px){#images .pair{grid-template-columns:1fr}}
 </style>
 <small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
 <h1>ADHD research explorer</h1>
 <nav id="views"><button data-view="reviews">Paper reviews</button><button data-view="cited">Most cited · Top 200</button><button data-view="history">Earlier papers · 1971–2019</button>
 <button data-view="trials">NICE comparisons · 1980–2017</button>
-<button data-view="current">Full texts · 2020–2025</button></nav>
+<button data-view="current">Full texts · 2020–2025</button><button data-view="images">Image forensics</button></nav>
+<section id="images" hidden><!--IMAGE_REPORT--></section>
+<div id="records">
 <div id="stats"></div>
 <p id="note">Choose a paper to inspect extracted numbers. Amber rows need context. They can reflect rounding, adjusted tests or extraction errors. A paper with zero checks had no matching numbers. Missing files disproportionately affect 2025.</p>
 <section id="guide" hidden><h2>Selected review summaries</h2>
@@ -45,7 +57,7 @@ main summary:hover{color:#08665d}
 <p id="meaning"></p>
 <div id="count" aria-live="polite"></div><main></main>
 <nav><button id="prev">Previous</button><button id="next">Next</button></nav>
-<footer>Automated checks can miss errors or flag valid results. This research tool does not give medical advice.<br>
+</div><footer>Automated checks can miss errors or flag valid results. This research tool does not give medical advice.<br>
 <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd">Methods and data</a> · <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd/mta">MTA follow-up</a> · <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd/medication">Medication audit</a></footer>
 <script>
 const reviews=/*REVIEWS*/;
@@ -194,6 +206,9 @@ function years(){
 function choose(next){
  focus='all';view=next;items=view==='cited'?cited:view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
  for(const btn of document.querySelectorAll('#views button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
+ el('images').hidden=view!=='images';
+ el('records').hidden=view==='images';
+ if(view==='images')return;
  el('guide').hidden=view!=='reviews';
  if(view==='reviews'){
   el('query').value='';el('query').placeholder='Search title, topic, PMID or DOI';el('query').setAttribute('aria-label',el('query').placeholder);
@@ -229,6 +244,6 @@ function route(){if(location.hash==='#issues'){
  choose('cited');el('mode').value=location.hash.slice(1);draw()
 }else if(location.hash==='#models'){
  choose('trials');el('mode').value='switch';draw()
-}else choose(['history','cited','trials','current'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
+}else choose(['history','cited','trials','current','images'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
 window.onhashchange=route;route()
 </script></html>

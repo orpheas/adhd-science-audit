@@ -86,7 +86,9 @@ with Path('../reviews/intervals.csv').open() as stream:
         paper['flags']+=int(flag)
         paper['historical_tests'].append(['abstract',row['match'],'review' if flag else 'inside'])
 review_data=json.dumps(list(reviews.values())[::-1],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+from imaging_report import render_images
 Path('explorer.html').write_text(Path('template.html').read_text()
+    .replace('<!--IMAGE_REPORT-->',render_images())
     .replace('/*FINDINGS*/',Path('findings.js').read_text())
     .replace('<!--SUMMARIES-->',''.join(summaries)).replace('/*REVIEWS*/',review_data)
     .replace('/*DATA*/',payload).replace('/*OLDER*/',extra))

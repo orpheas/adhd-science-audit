@@ -5,6 +5,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path='/usr/bin/chromium', args=['--no-sandbox'])
     page = browser.new_page(viewport={'width': 375, 'height': 750})
+    page.set_default_timeout(5000)
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.set_content(Path(__file__).with_name('explorer.html').read_text())
@@ -61,5 +62,19 @@ with sync_playwright() as pw:
     page.locator('main summary').click()
     assert '−0.23 to 0.55' in page.inner_text('main .impact')
     assert page.locator('main .impact a[href*="PMC4718926"]').count() == 1
+    page.click("[data-view=images]")
+    page.wait_for_selector("#images .mark")
+    for item in page.locator("#images details summary").all():
+        if not item.locator("..").evaluate("e=>e.open"):
+            item.click()
+    page.wait_for_function("Array.from(document.querySelectorAll('#images img')).filter(i=>i.naturalWidth).length===8")
+    for width in (375,1280):
+        page.set_viewport_size({"width":width,"height":750})
+        assert page.evaluate("document.body.scrollWidth") <= width
+        assert page.locator("#images .mark:visible").count() == 8
+    page.check("#hideboxes")
+    assert not page.locator("#images .mark:visible").count()
+    page.click("[data-view=reviews]")
+    assert page.locator("#records").is_visible()
     assert not errors, errors
     browser.close()

@@ -1,0 +1,74 @@
+"""Render reviewed matches from the frozen scan, without needing the PMC cache."""
+import base64
+import hashlib
+from html import escape
+from pathlib import Path
+from report import read
+
+credits = {
+    'PMC7306625': ('Criaud et al. © 2020', '4.0'),
+    'PMC2453122': ('Ellison-Wright et al. © 2008, licensee BioMed Central Ltd.', '2.0'),
+    'PMC7287276': ('Lam et al. © 2020', '4.0'),
+    'PMC9046584': ('Aster et al. © 2022', '4.0'),
+    'PMC7600704': ('Ju et al. © 2020', '4.0'),
+}
+
+cases = [
+    (15, 'Brain maps · Similar anatomy, different findings', 'Moderate',
+     'The grayscale anatomy aligns after a horizontal flip at z = 10. Ellison-Wright explicitly describes a template. The red regions differ. Criaud reports left-sided activation (Table 4, peak x = −29 at z = 10), consistent with the L label. Ellison-Wright reports right-sided gray matter reduction. A shared display template is plausible. The images alone cannot establish its origin.',
+     ['Fig. 2 · Middle slice, fMRI', 'Fig. 1 · Gray matter meta-analysis']),
+    (4, 'Cortical thickness · The review credits the original map', 'High',
+     'The maps in panel B compare 17 persistent ADHD cases with 57 controls. The review adds an arrow and explicitly credits reproduction with permission in its caption. Count this as one result when weighing the evidence.',
+     ['Proal et al. · Fig. 1B', 'Castellanos et al. · Fig. 2']),
+    (5, 'fMRI · One result appears twice in the same paper', 'High',
+     'The graphical abstract repeats a map from the main figure to summarize the finding. Both displays belong to the same analysis.',
+     ['Graphical abstract', 'Fig. 1']),
+    (52, 'SPECT · The matcher picked up the medication labels', 'High',
+     'The boxes cover the shared “-MPH” lettering. The caption describes one person scanned seven days apart. This match gives no information about whether the scans are independent acquisitions.',
+     ['Fig. 3 · Off medication', 'Fig. 3 · On medication']),
+    (146, 'Protein blots · Similar layout, different bands', 'Moderate',
+     'The boxes span both blots and charts. The panels share condition labels and axes. DAT and DRD2 bands differ in shape and intensity. The published image is too small to resolve the provenance of the β-actin controls. Original uncropped blots would be needed.',
+     ['Fig. 2B · DAT', 'Fig. 2C · DRD2']),
+]
+
+def panel(row, box, label):
+    pmc = row['pmc']
+    url = f'https://pmc.ncbi.nlm.nih.gov/articles/{pmc}/#{row["figure"]}'
+    title = escape(row['title'])
+    if pmc not in credits:
+        return f'<p><a href="{url}">{label}</a><br>{title}</p>'
+    author, version = credits[pmc]
+    data = (Path('comparisons') / row['file']).read_bytes()
+    assert hashlib.sha256(data).hexdigest() == row['sha256']
+    encoded = base64.b64encode(data).decode()
+    x,y,u,v = [100*float(n) for n in box.split()]
+    style = f'left:{x:.2f}%;top:{y:.2f}%;width:{u-x:.2f}%;height:{v-y:.2f}%'
+    return f"""<figure><strong>{label}</strong>
+    <a class="frame" href="{url}"><img alt="{author}, {label}" src="data:image/jpeg;base64,{encoded}">
+    <span class="mark" style="{style}"></span></a>
+    <figcaption>{author} · <a href="https://creativecommons.org/licenses/by/{version}/">CC BY {version}</a>
+    <br><a href="{url}">{title}</a></figcaption></figure>"""
+
+def render_images():
+    rows = [r for r in read('imaging_sources') if r['sha256']]
+    hits = read('imaging_hits')
+    assert (len(rows), len(set(r['pmc'] for r in rows)), len(hits)) == (475,138,192)
+    assert [i for i,h in enumerate(hits) if rows[int(h['left'])]['pmc'] != rows[int(h['right'])]['pmc']] == [4,15,58,156,174,188]
+    out = ["""<h2>Image forensics</h2>
+    <p><strong>No convincing evidence of misleading duplication in 26 reviewed matches.</strong>
+    One map appears in two papers with explicit credit. Counting it twice would overstate the evidence.</p>
+    <p>475 figures from 138 papers · 192 possible matches · 166 awaiting review.
+    We visually checked all 6 matches between papers and 20 within papers. No two complete images had identical pixels.
+    The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <p>Boxes show where similar features clustered. Confidence refers to the explanation for each match.
+    Select a figure to open its source. The original images are unchanged.</p>
+    <input type="checkbox" id="hideboxes"><label for="hideboxes"> Hide comparison boxes</label><div>"""]
+    for i,title,confidence,note,labels in cases:
+        hit = hits[i]
+        pair = ''.join(panel(rows[int(hit[side])],hit['box'+str(j+1)],labels[j])
+                       for j,side in enumerate(('left','right')))
+        opened = ' open' if i == 15 else ''
+        out.append(f'<details{opened}><summary>{title}<small>{confidence} confidence · Match #{i}</small></summary><p>{note}</p><div class="pair">{pair}</div></details>')
+    out.append("""</div><p>The other four matches between papers involved similar brain backgrounds or chart labels.
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md">See all 26 assessments, limitations and methods</a>.</p>""")
+    return ''.join(out)
