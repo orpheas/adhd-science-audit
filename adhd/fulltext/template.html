@@ -12,7 +12,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 </style>
 <small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
 <h1>ADHD research explorer</h1>
-<nav id="views"><button data-view="reviews">Paper reviews</button><button data-view="cited">Most cited · Top 100</button><button data-view="history">Earlier papers · 1971–2019</button>
+<nav id="views"><button data-view="reviews">Paper reviews</button><button data-view="cited">Most cited · Top 125</button><button data-view="history">Earlier papers · 1971–2019</button>
 <button data-view="trials">NICE comparisons · 1980–2017</button>
 <button data-view="current">Full texts · 2020–2025</button></nav>
 <div id="stats"></div>
@@ -34,7 +34,7 @@ const reviews=/*REVIEWS*/;
 const data=/*DATA*/;
 const el=id=>document.getElementById(id), add=(parent,tag,text='')=>{let n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
 const [earlier,plots]=/*OLDER*/;
-const cited=earlier.filter(p=>p.rank<=100).sort((a,b)=>a.rank-b.rank);
+const cited=earlier.filter(p=>p.insight).sort((a,b)=>a.rank-b.rank);
 const currentNote=el('note').textContent;
 const currentOptions=el('mode').innerHTML;
 let view,items;
@@ -156,8 +156,8 @@ function draw(){
  if(view==='current')return drawRecent();
  const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
  const rows=items.filter(p=>(p.years||p.year).split(' ').some(y=>(!year||y===year)&&(!d||y.startsWith(d)))&&
- (view==='reviews'?[p.title,p.pmid,p.topics,p.doi]:(view==='history'||view==='cited')?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
- &&(m==='all'||(m==='ranks76'&&p.rank>=76&&p.rank<=100)||(m==='ranks51'&&p.rank>=51&&p.rank<=75)||(m==='batch'&&p.rank>=22&&p.rank<=50)||(m==='thousand'&&p.citations>=1000)||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='cross'&&p.cross)||(m==='withdrawn'&&/retract/i.test(p.notices))||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests?.length)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
+ (view==='reviews'?[p.title,p.pmid,p.topics,p.doi]:(view==='history'||view==='cited')?[p.title,p.author,p.journal,p.pmid,p.sources,p.insight]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
+ &&(m==='all'||(m==='top100'&&p.rank<=100)||(m==='ranks101'&&p.rank>=101&&p.rank<=125)||(m==='ranks76'&&p.rank>=76&&p.rank<=100)||(m==='ranks51'&&p.rank>=51&&p.rank<=75)||(m==='batch'&&p.rank>=22&&p.rank<=50)||(m==='thousand'&&p.citations>=1000)||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='cross'&&p.cross)||(m==='withdrawn'&&/retract/i.test(p.notices))||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests?.length)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
  renderRows(rows)
 }
 function years(){
@@ -186,8 +186,8 @@ function choose(next){
  el('note').textContent=recent?currentNote:past?'Ordered by citations in the 2020–2025 sample. Only records with text could be screened for numbers. Amber rows are leads. A 0.05 crossing compares reported and ordinary unadjusted p-values after allowing for rounding. Adjustment, notation or extraction can explain a difference. Only selected records have context notes. Reference differences mark title word overlap below 50% or years more than one apart within this sample. Single citations cannot corroborate a record. Notice searches are incomplete.':'NICE review C. Fixed effect assumes one shared effect. Random effects allow it to vary across studies. Sensitivity means the 95% interval includes no effect in one analysis and excludes it in another. No effect is 1 for risk ratios (RR) and Peto odds ratios (OR), 0 for risk differences (RD) and mean differences (MD or standardized SMD). Year filters include pools with any matching row. Outcomes can repeat.';
  renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.filter(p=>!p.omissions).length,'trial rows'],[items.filter(p=>p.omissions).length,'pooled estimates'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
  if(view==='cited'){
-  el('mode').replaceChildren(...[['Top 100','all'],['Ranks 22–50','batch'],['Ranks 51–75','ranks51'],['Ranks 76–100','ranks76'],['1,000+ citations','thousand'],['Linked notices','notices'],['With numerical checks','intervals'],['Numerical flags','flags'],['Full text screened','full text']].map(([label,key])=>new Option(label,key)));
-  el('note').textContent='Ranked within 10,555 papers from 1971–2019 by Europe PMC citation counts captured in December 2026. Counts vary by database and favor older work. Open a record for source links and checks. All 100 have notes based on 20 full texts, 79 abstracts and one metadata record. A flag needs verification.';
+  el('mode').replaceChildren(...[['Top 125','all'],['Top 100','top100'],['Ranks 22–50','batch'],['Ranks 51–75','ranks51'],['Ranks 76–100','ranks76'],['Ranks 101–125','ranks101'],['1,000+ citations','thousand'],['Linked notices','notices'],['With numerical checks','intervals'],['Numerical flags','flags'],['Full text screened','full text']].map(([label,key])=>new Option(label,key)));
+  el('note').textContent='Ranked within 10,555 papers from 1971–2019 by Europe PMC citation counts captured in December 2026. Counts vary by database and favor older work. Open a record for source links and checks. All 125 have notes based on 22 full texts, 102 abstracts and one metadata record. A flag needs verification.';
   renderStats([[items.length,'ranked papers'],[items.filter(p=>p.citations>=1000).length,'with 1,000+ citations'],[items.filter(p=>p.historical_tests).length,'with numerical checks'],[items.filter(p=>p.notices).length,'with notices']]);
  }
  start=0;draw()
@@ -195,7 +195,7 @@ function choose(next){
 for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>{location.hash=btn.dataset.view;choose(btn.dataset.view)};
 for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='decade')years();start=0;draw()};
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
-function route(){if(['#batch','#ranks51','#ranks76'].includes(location.hash)){
+function route(){if(['#batch','#ranks51','#ranks76','#ranks101','#top100'].includes(location.hash)){
  choose('cited');el('mode').value=location.hash.slice(1);draw()
 }else if(location.hash==='#models'){
  choose('trials');el('mode').value='switch';draw()
