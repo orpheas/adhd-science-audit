@@ -212,6 +212,7 @@ function findingDetail(a,p){
  add(panel,'p',why||descriptions[level]);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
+ if(p.pmid==='39424632')link(panel,'See the random-label experiment','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/RANDOM_LABELS.md');
  if(p.pmid==='39424632')link(panel,'Check scan availability and accuracy arithmetic','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VOXELS.md');
  if(['39424632','33286662','33526765','34899414'].includes(p.pmid))link(panel,'Review the validation checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VALIDATION.md');
  if(p.pmid==='25721181')link(panel,'Read the corrected Table 2','https://pmc.ncbi.nlm.nih.gov/articles/PMC4718926/');

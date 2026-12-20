@@ -76,6 +76,14 @@ def render_images():
     <section class="impact risk"><b>Possible training and test overlap · Firouzi et al.</b>
     <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. After removing inconsistent entries and checking public run availability, 68 of 172 still have a second run in another fold. Additional training exclusions could resolve this.</p></section>
     <p>The 97.23% and 99.05% averages also do not fit a single five-fold evaluation with one decision per listed first scan. Different exclusions or repeated fits could change that calculation. <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VOXELS.md">See the public scan checks and fold arithmetic</a>.</p>
+    <section class="impact context"><b>Can a scan predict a coin flip?</b>
+    <p>We gave each person a random binary label and copied the label from the most similar training scan. In the reconstructed unbalanced split, 57 of 172 test scans had another run from the same person as their closest match.</p>
+    <p>Repeat participants allowed · <strong>66.5%</strong><br>
+    <meter min="0" max="100" value="66.542" style="width:100%" aria-label="Random labels with repeat participants">66.5%</meter></p>
+    <p>Test participants excluded from training · <strong>50.0%</strong><br>
+    <meter min="0" max="100" value="50.028" style="width:100%" aria-label="Random labels with test participants excluded">50.0%</meter></p>
+    <p>These are averages from 10,000 random assignments. This experiment shows a possible shortcut. It cannot tell us whether the published model used it or how well it diagnoses ADHD.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/RANDOM_LABELS.md">See the random-label experiment and controls</a></section>
     <details><summary>Check all four tasks and compare two other MRI studies</summary>
     <p>Potential overlap after excluding inconsistent records and missing public runs, counting each task separately</p>
     <ul><li>Balanced groups · 42 of 131</li><li>Unbalanced groups · 68 of 172</li><li>ADHD subtypes · 43 of 103</li><li>Three classes · 68 of 172</li></ul>
