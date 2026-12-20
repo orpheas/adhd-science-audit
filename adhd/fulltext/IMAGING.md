@@ -1,5 +1,6 @@
 # ADHD figure audit
 
+[Follow-up on model validation, participant counts and SPECT sample sizes](VALIDATION.md)
 [Follow-up on 40 regional tests, related SPECT images and laboratory panels](SPECT.md)
 **No convincing instance of misleading duplication emerged from 192 visually screened matches.** There is one credited reproduction across papers. Avoid counting it as independent evidence. The first pass covered six cross-paper and 20 within-paper matches. We screened the other 166 within-paper matches on contact sheets with feature boxes, then inspected selected panels at publication resolution. This is visual triage. No raw scans or uncropped laboratory data were authenticated.
 
