@@ -8,9 +8,30 @@ The top 100 ranged from 463 to 3,811 citations. We screened 20 full texts and 79
 
 All 13 automated flags came from [one brain-volume paper](https://pubmed.ncbi.nlm.nih.gov/28219628/) at rank 47. The archived tables include possible missing decimal points and reversed interval endpoints. A [published correction](https://pubmed.ncbi.nlm.nih.gov/28506628/) is linked. Whether it covers those specific entries remains unresolved. No flagged p-value in this subset met our rounding-aware threshold rule.
 
-[Individual evidence notes](impact_notes.json) cover the top 175. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
+[Individual evidence notes](impact_notes.json) cover the top 200. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
 
 Ranks 76–100 (463–525 citations) add five full-text screens and 20 abstract reviews. The following manual checks are separate from the automated flags.
+
+## Checks for ranks 176–200
+
+This group ranges from 342 to 364 citations. Three full-text screens and 20 abstract reviews bring the running total to 34 full texts and 163 abstracts. Ranks 189 and 200 had only metadata, bringing the number without substantive assessments to three. The automated screen matched no numerical statements in this batch. The manual checks below illustrate why that does not establish accuracy.
+
+### Three findings that affect interpretation
+
+* [Age and sex differences, rank 181](https://pmc.ncbi.nlm.nih.gov/articles/PMC3101894/). The 9.2% figure refers to a parent-rated symptom definition. The authors did not require onset before age seven or impairment across multiple settings. They explicitly describe the criteria as DSM-IV-like. The population was drawn from families with at least four full siblings.
+* [Subtype stability, rank 185](https://pubmed.ncbi.nlm.nih.gov/16061767/). Of children initially in the combined group, 31/83 (37.3%) met criteria for another subtype at least twice in six subsequent assessments. The corresponding count for initially inattentive children was 6/12 (50%). The percentages agree with the abstract. Counting a change of subtype as remission would misclassify children who still met ADHD criteria.
+* [Cognitive training, rank 198](https://pmc.ncbi.nlm.nih.gov/articles/PMC4382075/). Overall, probably blinded ratings showed a small total symptom benefit across 11 trials (0.20, 95% CI 0.01 to 0.40). Restricting to six active-control trials gave 0.22 (−0.09 to 0.53). The point estimates are similar. The restricted estimate is less precise. Crossing zero does not establish that the effects differ. Working-memory performance and clinical symptoms are separate outcomes.
+
+### Correction and source checks
+
+The [published erratum](https://pmc.ncbi.nlm.nih.gov/articles/PMC4718926/) for rank 198 changes two confidence intervals in Table 2. Both corrected intervals include zero and contain the printed estimate. The authors state that the findings are unchanged. The impact label concerns interpretation of the treatment comparisons.
+
+| Outcome | Estimate | Archived 95% CI | Corrected 95% CI | Reported p |
+|---|---:|---|---|---:|
+| ADHD total, active controls, raters closest to treatment (7 trials) | 0.16 | 0.23 to 0.55 | −0.23 to 0.55 | .41 |
+| Arithmetic (5 trials) | 0.01 | −0.13 to 0.11 | −0.11 to 0.13 | .84 |
+
+For [rank 196](https://pubmed.ncbi.nlm.nih.gov/16116936/), the [publisher metadata](https://api.crossref.org/works/10.1017/S003329170500499X) resolves two ambiguous strings in the index. The publisher uses centered decimal points for 0.62 and 0.64. The scope of the correction for [rank 180](https://pubmed.ncbi.nlm.nih.gov/15642646/) remains unverified.
 
 ## Checks for ranks 151–175
 
