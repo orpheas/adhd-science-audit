@@ -1,0 +1,146 @@
+study,year,events1,n1,events2,n2,printed,low,high,page,figure,caption,arms,metric,calc,calc_low,calc_high,max_gap
+Greenhill 2006,2006,13,53,7,61,2.14,0.92,4.96,529,2,ADHD total symptoms parent/ teacher rated at 4 weeks (SNAP-IV parent-teacher composite scores of </=1),Methylphenidate Placebo,RR,2.137466,0.921001,4.960649,0.00253369
+Arabgol 2015,2015,2,20,3,18,0.60,0.11,3.19,530,8,Discontinuation due to adverse events at 6 weeks,Risperidone Methylphenidate,RR,0.6,0.112718,3.19382,0.00381953
+Safavi 2016,2016,16,21,13,21,1.23,0.82,1.86,531,12,CGI-I score of 1 or 2 (6 weeks PT),Risperidone and MPH Methylphenidate,RR,1.230769,0.815177,1.858237,0.00482255
+Safavi 2016,2016,5,21,0,21,9.17,1.45,58.07,531,14,Discontinued due to adverse events (6 weeks PT),Risperidone and MPH Methylphenidate,Peto OR,9.172558,1.448956,58.066515,0.00348473
+Greenhill 2002,2002,125,154,78,156,1.62,1.36,1.93,534,27,Clinical Global Impressions score of 1 or 2 at 3 to 9 weeks,Methylphenidate Placebo,RR,1.623377,1.363586,1.932662,0.00358645
+Pliszka 2000,2000,13,20,5,18,2.34,1.04,5.27,534,27,Clinical Global Impressions score of 1 or 2 at 3 to 9 weeks,Methylphenidate Placebo,RR,2.34,1.039556,5.267251,0.00274895
+Wolraich 2001,2001,45,95,15,89,2.81,1.69,4.67,534,27,Clinical Global Impressions score of 1 or 2 at 3 to 9 weeks,Methylphenidate Placebo,RR,2.810526,1.69142,4.670074,0.00142018
+Greenhill 2002,2002,2,155,0,159,7.63,0.48,122.58,535,29,Discontinuation due to adverse events at 3 to 16 weeks,Methylphenidate Placebo,Peto OR,7.631614,0.475128,122.580849,0.00487244
+Pliszka 2000,2000,1,20,0,18,6.69,0.13,338.79,535,29,Discontinuation due to adverse events at 3 to 16 weeks,Methylphenidate Placebo,Peto OR,6.685894,0.131945,338.785966,0.00410556
+Palumbo 2008,2008,1,29,0,30,7.65,0.15,385.67,535,29,Discontinuation due to adverse events at 3 to 16 weeks,Methylphenidate Placebo,Peto OR,7.648295,0.151676,385.666843,0.00315718
+Simonoff 2013,2013,5,61,0,61,7.91,1.33,47.05,535,29,Discontinuation due to adverse events at 3 to 16 weeks,Methylphenidate Placebo,Peto OR,7.911964,1.330582,47.046473,0.00352729
+Greenhill 2002,2002,0,155,0,159,0.00,-0.01,0.01,535,30,Serious adverse events at 3 weeks,MPH Placebo,RD,0.0,-0.012388,0.012388,0.00238816
+Coghill 2013,2013,57,107,13,106,4.34,2.53,7.45,537,42,Clinical Global Impressions – Improvement (score of 1 or 2) at 4 to 7 weeks,OROS methylphenidate Placebo,RR,4.343638,2.533244,7.447838,0.00363767
+Wolraich 2001,2001,44,94,15,89,2.78,1.67,4.62,537,42,Clinical Global Impressions – Improvement (score of 1 or 2) at 4 to 7 weeks,OROS methylphenidate Placebo,RR,2.777305,1.668948,4.621729,0.00269504
+Coghill 2013,2013,2,112,4,111,0.50,0.09,2.65,538,45,Discontinuation due to adverse events at 4 to 7 weeks,OROS methylphenidate Placebo,RR,0.495536,0.092636,2.650748,0.00446429
+Findling 2008,2008,2,91,1,85,1.87,0.17,20.23,538,45,Discontinuation due to adverse events at 4 to 7 weeks,OROS methylphenidate Placebo,RR,1.868132,0.17252,20.229031,0.00252021
+Wolraich 2001,2001,1,94,1,89,0.95,0.06,14.91,538,45,Discontinuation due to adverse events at 4 to 7 weeks,OROS methylphenidate Placebo,RR,0.946809,0.060129,14.908772,0.00319149
+Wolraich 2001,2001,45,95,44,94,1.01,0.75,1.37,539,50,Clinical global impressions – improvement (score of 1 or 2) at 4 weeks,IR MPH OROS MPH,RR,1.011962,0.747978,1.369113,0.002022
+Wolraich 2001,2001,1,94,1,89,0.95,0.06,14.91,539,51,Discontinuation due to adverse events at 4 weeks,IR MPH OROS MPH,RR,0.946809,0.060129,14.908772,0.00319149
+Coghill 2013,2013,75,104,13,106,5.88,3.49,9.92,540,53,CGI-I scores of 1 or 2 at 7 weeks,Lisdexamfetamine Placebo,RR,5.880178,3.485381,9.920432,0.00461891
+Childress 2014,2014,20,218,1,72,6.61,0.90,48.35,540,56,Discontinuation due to adverse events at 4-7 weeks,Lisdexamfet. Placebo,RR,6.605505,0.902385,48.352625,0.00449541
+Coghill 2013,2013,5,113,4,111,1.23,0.34,4.45,540,56,Discontinuation due to adverse events at 4-7 weeks,Lisdexamfet. Placebo,RR,1.227876,0.338529,4.453617,0.00361701
+Coghill 2013,2013,57,107,75,104,0.74,0.60,0.91,541,58,CGI-I scores of 1 or 2 at 7 weeks,Methylphenidate Lisdexamfetamine,RR,0.738692,0.596411,0.914915,0.00491498
+Coghill 2013,2013,2,72,5,80,0.44,0.09,2.22,541,61,Discontinuation due to adverse events at 7 weeks,Methylphenidate Lisdexamfetamine,RR,0.444444,0.088962,2.220399,0.00444444
+Arnold 2006,2006,9,16,4,16,2.25,0.87,5.83,542,64,Treatment response at 6 to 12 weeks (defined as 25% reduction in ABC-H and CGI-I of 1 or 2 or a 25% reduction on ADHD-RS investigator rated total scores),Atomoxetine Placebo,RR,2.25,0.868106,5.831659,0.00189369
+Geller 2007,2007,54,64,10,69,5.82,3.25,10.43,542,64,Treatment response at 6 to 12 weeks (defined as 25% reduction in ABC-H and CGI-I of 1 or 2 or a 25% reduction on ADHD-RS investigator rated total scores),Atomoxetine Placebo,RR,5.821875,3.250734,10.42664,0.00335986
+Arnold 2006,2006,9,16,4,16,2.25,0.87,5.83,546,82,CGI-I score of 1 or 2 at 4 to 13 weeks,Atomoxetine Placebo,RR,2.25,0.868106,5.831659,0.00189369
+Bangs 2007,2007,33,69,12,67,2.67,1.51,4.72,546,82,CGI-I score of 1 or 2 at 4 to 13 weeks,Atomoxetine Placebo,RR,2.67029,1.511947,4.716071,0.00392921
+Huss 2014,2014,63,112,49,111,1.27,0.98,1.66,546,82,CGI-I score of 1 or 2 at 4 to 13 weeks,Atomoxetine Placebo,RR,1.274235,0.977156,1.661632,0.00423469
+Kratochvil 2011,2011,18,49,10,44,1.62,0.84,3.12,546,82,CGI-I score of 1 or 2 at 4 to 13 weeks,Atomoxetine Placebo,RR,1.616327,0.837778,3.118383,0.00367347
+Arnold 2006,2006,1,16,0,16,7.39,0.15,372.38,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,7.389056,0.146618,372.38489,0.00488968
+Block 2009,2009,3,195,2,93,0.70,0.11,4.62,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,0.699395,0.105897,4.619153,0.00410309
+Dell'Agnello 2009,2009,3,105,0,32,3.76,0.25,55.62,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,3.759312,0.254076,55.622894,0.00407572
+Gau 2007,2007,1,72,0,34,4.36,0.07,290.40,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,4.358911,0.065428,290.395906,0.00457172
+Handen 2015,2015,11,53,18,46,0.42,0.18,0.99,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,0.415517,0.175227,0.985315,0.00477268
+Hervas 2014,2014,5,112,2,111,2.39,0.53,10.74,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,2.391097,0.532436,10.738093,0.00243568
+Kelsey 2004,2004,6,133,1,64,2.35,0.47,11.74,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,2.353908,0.472132,11.73588,0.00411977
+Kratochvil 2011,2011,0,44,3,49,0.14,0.01,1.42,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,0.143684,0.014529,1.420996,0.00452869
+Michelson 2001,2001,7,213,0,84,4.15,0.79,21.87,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,4.150443,0.787759,21.867311,0.00268899
+Michelson 2002,2002,2,85,1,86,1.99,0.20,19.36,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,1.986674,0.203889,19.357958,0.00388891
+Spencer 2008,2008,2,61,1,56,1.81,0.18,17.77,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,1.808459,0.18405,17.769795,0.0040496
+Takahashi 2009,2009,2,183,0,62,3.84,0.16,93.56,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,3.835529,0.157245,93.556182,0.00447136
+Wehmeier 2011,2011,3,63,2,62,1.49,0.25,8.84,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,1.487096,0.25026,8.836629,0.00337143
+Wehmeier 2012,2012,1,63,1,62,0.98,0.06,15.91,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,0.983998,0.060854,15.910994,0.0039983
+Weiss 2005,2005,6,101,0,52,4.79,0.86,26.69,547,85,Discontinuation due to adverse events at 3 to 10 weeks,Atomoxetine Placebo,Peto OR,4.789265,0.859511,26.686176,0.00382437
+Allen 2005,2005,2,76,1,72,1.89,0.18,20.45,548,86,Discontinuation due to adverse events at 12-18 weeks,Atomoxetine Placebo,RR,1.894737,0.175584,20.446175,0.00473684
+Geller 2007,2007,1,87,1,89,1.02,0.07,16.10,548,86,Discontinuation due to adverse events at 12-18 weeks,Atomoxetine Placebo,RR,1.022989,0.065005,16.098723,0.0049945
+Martenyi 2010,2010,0,72,0,33,0.00,-0.04,0.04,548,87,Serious adverse events at 6 to 10 weeks,Atomoxetine Placebo,RD,0.0,-0.044666,0.044666,0.00466606
+Takahashi 2009,2009,1,183,0,62,0.01,-0.02,0.03,548,87,Serious adverse events at 6 to 10 weeks,Atomoxetine Placebo,RD,0.005464,-0.020009,0.030938,0.00453552
+Wang 2007,2007,18,164,6,166,3.04,1.24,7.46,549,93,Discontinuation due to adverse events at 8 weeks,Atomoxetine Methylphenidate,RR,3.036585,1.236581,7.45673,0.00341903
+Hervas 2014,2014,63,112,76,114,0.84,0.68,1.04,549,95,Clinical global impressions – improvement at 10 to 13 weeks; scores of 1 or 2,Atomoxetine Guanfacine,RR,0.84375,0.68487,1.039488,0.00487001
+Hervas 2014,2014,5,112,9,115,0.57,0.20,1.65,550,96,Discontinuation due to adverse events at 10 to 13 weeks,Atomoxetine Guanfacine,RR,0.570437,0.197276,1.649457,0.00272424
+Scahill 2001,2001,9,17,0,17,14.01,3.12,62.88,550,100,CGI-I score of 1 or 2 at 8 weeks,Guanfacine Placebo,Peto OR,14.013204,3.122962,62.879369,0.00320361
+Biederman 2008,2008,140,259,22,86,2.11,1.45,3.08,552,105,Clinical Global Impressions (improvement) score of 1 or 2 at 5-13 weeks,ER Guanfacine Placebo,RR,2.113022,1.448546,3.082306,0.00302211
+Huss 2014,2014,76,114,49,111,1.51,1.18,1.93,552,105,Clinical Global Impressions (improvement) score of 1 or 2 at 5-13 weeks,ER Guanfacine Placebo,RR,1.510204,1.18057,1.931878,0.00187765
+Kollins 2011,2011,65,121,19,57,1.61,1.08,2.41,552,105,Clinical Global Impressions (improvement) score of 1 or 2 at 5-13 weeks,ER Guanfacine Placebo,RR,1.61157,1.077392,2.410598,0.00260817
+Sallee 2008,2008,139,258,20,66,1.78,1.21,2.61,552,105,Clinical Global Impressions (improvement) score of 1 or 2 at 5-13 weeks,ER Guanfacine Placebo,RR,1.777907,1.212315,2.607369,0.00263129
+Scahill 2015,2015,15,30,3,32,5.33,1.71,16.59,552,105,Clinical Global Impressions (improvement) score of 1 or 2 at 5-13 weeks,ER Guanfacine Placebo,RR,5.333333,1.714052,16.594858,0.00485761
+Biederman 2008,2008,42,259,1,86,3.96,1.89,8.27,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,3.958019,1.893321,8.274301,0.00430149
+Connor 2010,2010,14,138,1,79,3.95,1.33,11.72,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,3.949291,1.331037,11.717854,0.00214585
+Huss 2014,2014,9,115,1,111,5.11,1.44,18.10,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,5.105428,1.440449,18.095327,0.00467287
+Kollins 2011,2011,4,121,1,57,1.76,0.26,11.77,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,1.759567,0.263104,11.767523,0.00310359
+Sallee 2008,2008,19,258,5,66,0.97,0.35,2.72,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,0.969738,0.345949,2.718292,0.00405056
+Scahill 2015,2015,2,30,0,32,8.18,0.50,133.94,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,8.175248,0.498997,133.937994,0.00475152
+Wilens 2015,2015,8,157,2,157,3.44,0.98,12.10,552,107,Discontinuation due to adverse events at 5 to 13 weeks,ER guanfacine Placebo,Peto OR,3.440189,0.977967,12.101528,0.00203276
+Scahill 2015,2015,1,30,0,32,7.90,0.16,398.87,552,108,Serious adverse events at 8 weeks,Guanfacine Placebo,Peto OR,7.898451,0.156406,398.870073,0.00359436
+Jain 2011,2011,20,154,1,35,2.77,0.87,8.89,554,116,Discontinuation due to adverse events at 16 weeks,Clonidine Placebo,Peto OR,2.773812,0.865437,8.890344,0.00456281
+Palumbo 2008,2008,1,31,0,30,7.15,0.14,360.75,554,116,Discontinuation due to adverse events at 16 weeks,Clonidine Placebo,Peto OR,7.154503,0.141889,360.754164,0.00450291
+Jain 2011,2011,0,158,0,78,0.00,-0.02,0.02,554,117,Serious adverse events at 16 weeks,Clonidine Placebo,RD,0.0,-0.019533,0.019533,0.00046674
+Palumbo 2008,2008,1,31,1,29,0.94,0.06,14.27,555,121,Discontinuation due to adverse events at 16 weeks,Clonidine Methylphenidate,RR,0.935484,0.061307,14.274514,0.00451613
+Nair 2009,2009,3,9,2,13,2.17,0.45,10.46,556,123,Treatment response at 4 weeks investigator rated (25% improvement on the Vanderbilt scale),Clonidine Carbamazepine,RR,2.166667,0.448764,10.460843,0.00333333
+Nair 2009,2009,18,21,3,19,5.43,1.89,15.56,556,123,Treatment response at 4 weeks investigator rated (25% improvement on the Vanderbilt scale),Clonidine Carbamazepine,RR,5.428571,1.893987,15.559446,0.00398691
+Nair 2009,2009,15,18,4,17,3.54,1.47,8.55,556,123,Treatment response at 4 weeks investigator rated (25% improvement on the Vanderbilt scale),Clonidine Carbamazepine,RR,3.541667,1.46679,8.551601,0.00320999
+Buitelaar 2001,2001,0,19,1,19,0.14,0.00,6.82,558,131,Serious adverse events at 6 weeks,Risperidone Placebo,Peto OR,0.135335,0.002685,6.820467,0.00466472
+Davari-Ashtiani 2010,2010,14,18,14,16,0.89,0.65,1.21,558,133,Treatment response at 6 weeks (more than 30% reduction in ADHD-RS total scores),Buspirone Methylphenidate,RR,0.888889,0.652824,1.210317,0.00282358
+Davari-Ashtiani 2010,2010,1,18,0,16,6.61,0.13,335.50,559,135,Discontinuation due to adverse events at 6 weeks,Buspirone Methylphenidate,Peto OR,6.612018,0.13031,335.498133,0.00201791
+Davari-Ashtiani 2010,2010,0,18,0,16,0.00,-0.11,0.11,559,136,Serious adverse events at 6 weeks,Buspirone Methylphenidate,RD,0.0,-0.107848,0.107848,0.0021519
+Casat 1987,1987,1,20,0,10,4.48,0.07,286.49,560,139,Discontinuation due to adverse events at 4 to 6 weeks,Bupropion Placebo,Peto OR,4.481689,0.070108,286.492247,0.00224653
+Conners 1996,1996,4,72,0,37,4.75,0.58,38.71,560,139,Discontinuation due to adverse events at 4 to 6 weeks,Bupropion Placebo,Peto OR,4.745244,0.581717,38.708421,0.00475598
+Jafarinia 2012,2012,0,20,0,20,0.00,-0.09,0.09,562,150,Discontinuation due to adverse events at 6 weeks,Bupropion Methylphenidate,RD,0.0,-0.092214,0.092214,0.00221383
+Jafarinia 2012,2012,0,20,0,20,0.00,-0.09,0.09,562,151,Serious adverse events at 6 weeks,Bupropion Methylphenidate,RD,0.0,-0.092214,0.092214,0.00221383
+Biederman 2006,2006,45,147,9,51,1.73,0.91,3.29,563,154,CGI score of 1 or 2 at 9 weeks,Modafinil Placebo,RR,1.734694,0.913878,3.292742,0.00469388
+Biederman 2006,2006,0,197,0,51,0.00,-0.03,0.03,563,155,Serious adverse events at 9 weeks,Modafinil Placebo,RD,0.0,-0.027429,0.027429,0.00257067
+Biederman 2006,2006,9,197,0,51,3.67,0.71,19.00,563,156,Discontinuation due to adverse events at 9 weeks,Modafinil Placebo,Peto OR,3.673047,0.710169,18.997266,0.00304714
+Van der Heijden 2007,2007,0,53,0,52,0.00,-0.04,0.04,564,160,Discontinuation due to adverse events at 4 weeks,Melatonin Placebo,RD,0.0,-0.036468,0.036468,0.00353202
+Palumbo 2008,2008,3,32,1,29,2.72,0.30,24.70,566,166,Discontinuation due to adverse events at 16 weeks,MPH+CLON MPH,RR,2.71875,0.299241,24.701203,0.00125
+Palumbo 2008,2008,3,32,0,30,7.41,0.74,74.11,566,169,Discontinuation due to adverse events at 16 weeks,MPH+CLON Clonidine,Peto OR,7.412576,0.741388,74.112694,0.00269415
+Palumbo 2008,2008,3,32,1,31,2.91,0.32,26.46,567,173,Discontinuation due to adverse events at 16 weeks,MPH+CLON Clonidine,RR,2.90625,0.319259,26.455892,0.00410846
+Kratochvil 2005,2005,3,127,1,46,1.09,0.12,10.19,568,177,Discontinuation due to adverse events at 8 weeks,ATX + FLU ATX + PBO,RR,1.086614,0.115923,10.185494,0.00450562
+Kooij 2004,2004,17,45,3,45,5.67,1.78,18.00,568,178,Treatment response at 3-6 weeks (defined as CGI of 1 or 2 and 30% decrease on AISRS and a decrease of 2 points on CGI-S and 30% reduction on DSM-IV RS),IR MPH Placebo,RR,5.666667,1.784015,17.999354,0.00401466
+Spencer 2005,2005,59,78,6,32,4.03,1.94,8.39,568,178,Treatment response at 3-6 weeks (defined as CGI of 1 or 2 and 30% decrease on AISRS and a decrease of 2 points on CGI-S and 30% reduction on DSM-IV RS),IR MPH Placebo,RR,4.034188,1.939918,8.389363,0.00418803
+Kuperman 2001,2001,4,8,3,11,1.83,0.56,6.01,569,181,CGI-I score of 1 or 2 at 7 weeks,IR MPH Placebo,RR,1.833333,0.558832,6.014531,0.00453086
+Spencer 1995,1995,18,23,1,23,18.00,2.62,123.88,569,181,CGI-I score of 1 or 2 at 7 weeks,IR MPH Placebo,RR,18.0,2.615422,123.880566,0.00457765
+Kooij 2004,2004,0,45,0,45,0.00,-0.04,0.04,569,183,Discontinuation due to adverse events at 3-7 weeks,IR MPH Placebo,RD,0.0,-0.042376,0.042376,0.00237572
+Kuperman 2001,2001,2,8,1,11,0.16,-0.19,0.50,569,183,Discontinuation due to adverse events at 3-7 weeks,IR MPH Placebo,RD,0.159091,-0.185722,0.503903,0.00427844
+Spencer 2005,2005,9,104,3,42,0.02,-0.08,0.11,569,183,Discontinuation due to adverse events at 3-7 weeks,IR MPH Placebo,RD,0.01511,-0.079686,0.109906,0.00489011
+Biederman 2006,2006,44,67,23,74,2.11,1.44,3.09,570,185,Treatment response (defined as CGI-I score of 1 or 2 and 30% reduction on AISRS and 30% reduction on WRAADDS) at 6-8 weeks,Methylphenidate Placebo,RR,2.112914,1.443651,3.09244,0.00365125
+Biederman 2010,2010,67,109,41,114,1.71,1.28,2.28,570,185,Treatment response (defined as CGI-I score of 1 or 2 and 30% reduction on AISRS and 30% reduction on WRAADDS) at 6-8 weeks,Methylphenidate Placebo,RR,1.709107,1.28333,2.276147,0.00385345
+Retz 2012,2012,42,84,14,78,2.79,1.66,4.69,570,185,Treatment response (defined as CGI-I score of 1 or 2 and 30% reduction on AISRS and 30% reduction on WRAADDS) at 6-8 weeks,Methylphenidate Placebo,RR,2.785714,1.655413,4.687775,0.00458692
+Adler 2009,2009,38,103,24,115,1.77,1.14,2.74,572,198,CGI-I score of 1 or 2 at 7-13 weeks,Methylphenidate Placebo,RR,1.767799,1.142624,2.735033,0.0049666
+Reimherr 2007,2007,23,47,9,47,2.56,1.33,4.92,572,198,CGI-I score of 1 or 2 at 7-13 weeks,Methylphenidate Placebo,RR,2.555556,1.326089,4.924905,0.00490499
+Retz 2012,2012,42,84,19,78,2.05,1.31,3.21,572,198,CGI-I score of 1 or 2 at 7-13 weeks,Methylphenidate Placebo,RR,2.052632,1.314433,3.205411,0.00458901
+Adler 2009,2009,16,113,6,115,2.78,1.15,6.68,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,2.776458,1.154707,6.675911,0.00470688
+Biederman 2006,2006,9,72,3,77,3.17,0.98,10.29,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,3.17115,0.97755,10.287139,0.0028608
+Biederman 2010,2010,12,112,3,115,3.70,1.30,10.51,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,3.697478,1.300246,10.514424,0.00442439
+Bron 2014,2014,3,26,0,25,7.72,0.77,77.75,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,7.715793,0.765662,77.754241,0.00433813
+Casas 2013,2013,34,182,1,97,4.97,2.36,10.44,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,4.968133,2.364335,10.439446,0.00433458
+Goodman 2016,2016,8,178,5,179,1.62,0.54,4.90,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,1.621643,0.536571,4.900989,0.0034292
+Medori 2008,2008,13,305,1,96,2.59,0.74,9.04,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,2.594692,0.744874,9.038343,0.00487381
+Retz 2012,2012,3,84,1,78,2.57,0.36,18.63,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,2.572306,0.355212,18.627611,0.00478758
+Takahashi 2014,2014,6,143,1,141,4.24,0.95,18.97,573,202,Discontinuation due to adverse events at 6 to 13 weeks,Methylphenidate Placebo,Peto OR,4.242689,0.948955,18.96866,0.00268914
+Paterson 1999,1999,14,24,0,21,14.31,4.10,50.01,574,206,Treatment response at 6 weeks (CGI-I score of 1 or 2),Dexamphetamine Placebo,Peto OR,14.314748,4.097505,50.008974,0.00474783
+Adler 2008,2008,207,358,18,62,1.99,1.34,2.97,575,211,CGI score of 1 or 2 at 4 weeks,Lisdexamfetamine d. Placebo,RR,1.99162,1.336222,2.968483,0.00377839
+Adler 2008,2008,11,297,1,52,1.93,0.25,14.60,575,213,Discontinuation due to adverse events at 4-10 weeks,Lisdexamfetamine d. Placebo,RR,1.925926,0.254007,14.602736,0.00407407
+Adler 2013,2013,6,79,2,80,3.04,0.63,14.60,575,213,Discontinuation due to adverse events at 4-10 weeks,Lisdexamfetamine d. Placebo,RR,3.037975,0.632151,14.599817,0.0021511
+Biederman 2012,2012,1,35,1,34,0.97,0.06,14.91,575,213,Discontinuation due to adverse events at 4-10 weeks,Lisdexamfetamine d. Placebo,RR,0.971429,0.063272,14.914666,0.00466609
+Durrell 2013,2013,21,220,6,225,3.33,1.53,7.26,579,227,Discontinuation due to adverse events at 8 to 12 weeks,Atomoxetine Placebo,Peto OR,3.334241,1.532189,7.255738,0.00426228
+Goto 2012,2012,10,195,3,196,3.05,1.01,9.21,579,227,Discontinuation due to adverse events at 8 to 12 weeks,Atomoxetine Placebo,Peto OR,3.053828,1.012151,9.213908,0.00390816
+Lee 2014,2014,0,36,1,37,0.14,0.00,7.01,579,227,Discontinuation due to adverse events at 8 to 12 weeks,Atomoxetine Placebo,Peto OR,0.139043,0.002758,7.009896,0.00275795
+Sutherland 2012,2012,11,97,7,47,0.72,0.25,2.07,579,227,Discontinuation due to adverse events at 8 to 12 weeks,Atomoxetine Placebo,Peto OR,0.724244,0.253543,2.068801,0.00424384
+Wilens 2008,2008,7,67,2,73,3.57,0.93,13.73,579,227,Discontinuation due to adverse events at 8 to 12 weeks,Atomoxetine Placebo,Peto OR,3.568876,0.927803,13.727999,0.0021971
+Riahi 2010,2010,2,23,1,17,1.48,0.15,15.00,581,239,Discontinuation due to adverse events at 6 weeks,Reboxetine Placebo,RR,1.478261,0.145688,14.999543,0.00431189
+Amiri 2012,2012,1,22,0,22,7.39,0.15,372.38,582,243,Discontinuation due to adverse events at 6 weeks,Venlafaxine Placebo,Peto OR,7.389056,0.146618,372.38489,0.00488968
+Amiri 2012,2012,0,22,0,22,0.00,-0.08,0.08,582,244,Serious adverse events at 6 weeks,Venlafaxine Placebo,RD,0.0,-0.084284,0.084284,0.00428448
+Kuperman 2001,2001,7,11,3,11,2.33,0.81,6.76,583,247,CGI-I score of 1 or 2 at 7 weeks,Bupropion Placebo,RR,2.333333,0.805653,6.757802,0.0043468
+Kuperman 2001,2001,0,11,1,11,0.14,0.00,6.82,583,248,Discontinuation due to adverse events at 7 weeks,Bupropion Placebo,Peto OR,0.135335,0.002685,6.820467,0.00466472
+Kuperman 2001,2001,7,11,4,8,1.27,0.56,2.90,583,250,CGI-I score of 1 or 2 at 7 weeks,Bupropion Methylphenidate,RR,1.272727,0.558053,2.902652,0.00272727
+Kuperman 2001,2001,0,11,2,8,0.08,0.00,1.45,584,251,Discontinuation due to adverse events at 7 weeks,Bupropion Methylphenidate,Peto OR,0.080887,0.004503,1.453091,0.00450258
+Arnold 2014,2014,69,264,6,74,3.22,1.46,7.13,585,258,Discontinuation due to adverse events at 7 weeks,Modafinil Placebo,RR,3.223485,1.458023,7.126672,0.00348485
+Sutherland 2012,2012,15,97,7,47,1.04,0.45,2.37,586,265,Discontinuation due to adverse events at 8 weeks,Atomoxetine and buspirone Placebo,RR,1.038292,0.454213,2.373444,0.00421308
+Carlson 2007,2007,1,9,1,12,1.33,0.10,18.57,587,266,Discontinued treatment due to adverse events,Methylphenidate Placebo,RR,1.333333,0.095757,18.565491,0.00450886
+Carlson 2007,2007,0,9,0,12,0.00,-0.17,0.17,587,267,Adverse events leading to hospitalisation/death/disability,Methylphenidate Placebo,RD,0.0,-0.170807,0.170807,0.0008071
+Jain 2011,2011,15,19,3,7,1.84,0.76,4.47,587,268,ADHD symptoms (Clinical response: >/= 30% reduction in ADHD-RS-IV total score AND CGI-I 1 or 2),Lisdexamfetamine Placebo,RR,1.842105,0.759235,4.469435,0.00210526
+Jain 2011,2011,0,19,0,7,0.00,-0.18,0.18,587,269,Adverse events leading to hospitalisation/death/disability,Lisdexamfetamine Placebo,RD,0.0,-0.181156,0.181156,0.00115591
+"Dittmann 2014, Dittmann 2013, Nagy 2015",2015,90,95,84,97,1.09,1.00,1.20,588,273,CGI-S improvement of at least one category,Lisdexamfetamine Atomoxetine,RR,1.093985,0.998311,1.198828,0.00398496
+"Dittmann 2014, Dittmann 2013, Nagy 2015",2015,8,128,10,134,0.84,0.34,2.05,588,274,Discontinued treatment due to adverse event,Lisdexamfetamine Atomoxetine,RR,0.8375,0.341327,2.054938,0.00493792
+"Dittmann 2014, Dittmann 2013, Nagy 2015",2015,0,128,0,134,0.00,-0.01,0.01,588,275,Serious TEAE,Lisdexamfetamine Atomoxetine,RD,0.0,-0.014832,0.014832,0.00483151
+"Cutler 2014, Wilens 2012",2012,110,148,88,152,1.28,1.09,1.51,589,277,CGI-I minimally improved or much improved or very much improved,Guanfacine AM Placebo,RR,1.283784,1.088111,1.514644,0.00464378
+"Cutler 2014, Wilens 2012",2012,4,150,1,153,4.08,0.46,36.08,589,278,Early discontinuation of treatment due to adverse events,Guanfacine AM Placebo,RR,4.08,0.461346,36.08222,0.00222029
+"Cutler 2014, Wilens 2012",2012,3,150,1,153,3.06,0.32,29.09,589,279,Adverse events leading to hospitalisation/death/disability (severe TEAEs),Guanfacine AM Placebo,RR,3.06,0.321897,29.088811,0.00189697
+"Cutler 2014, Wilens 2012",2012,105,149,88,152,1.22,1.03,1.44,590,283,CGI-I minimally improved or much improved or very much improved,Guanfacine PM Placebo,RR,1.217206,1.026059,1.443962,0.003962
+"Cutler 2014, Wilens 2012",2012,6,152,1,153,6.04,0.74,49.57,590,284,Early discontinuation of treatment due to adverse events,Guanfacine PM Placebo,RR,6.039474,0.735832,49.570075,0.0041681
+"Cutler 2014, Wilens 2012",2012,10,152,1,153,10.07,1.30,77.67,590,285,Adverse events leading to hospitalisation/death/disability (severe TEAEs),Guanfacine PM Placebo,RR,10.065789,1.304482,77.670776,0.00448185
+Kollins 2011,2011,1,102,3,96,0.31,0.03,2.96,591,292,Discontinued treatment due to TEAE,Clonidine Placebo,RR,0.313725,0.033201,2.964499,0.00449886
+Butterfield 2016,2016,0,13,0,13,0.00,-0.14,0.14,594,309,Adverse events leading to hospitalisation/death/disability,Guanfacine Placebo,RD,0.0,-0.137475,0.137475,0.00252526

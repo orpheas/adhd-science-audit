@@ -21,6 +21,16 @@ Reference years and titles are the most frequently observed combination of year,
 
 For example, Figure 21 on PDF page 533 reports a parent-rated hyperactivity comparison labelled Conners 1980. Means of 0.46 and 0.75, SDs of 0.23 and 0.36, and 19 per group give Hedges' g of −0.940 (95% CI −1.614 to −0.266), matching the plot. See [formulas](../medication/reproduce.py). The parser reads complete single-line two-arm mean/SD/count rows with identifiable years on pages 529–594. It skips binary and pooled estimates. The displayed drug headings come from PDF text, with two methylphenidate typos normalized. Check the original figure for the comparison direction and scale.
 
+### Event counts and pooled results
+
+The [event checks](binary.csv) add 145 rows across 80 figures, comprising 73 risk ratios, 55 Peto odds ratios and 17 risk differences. The [pooled checks](pooled.csv) reconstruct 52 multi-row totals where both arm totals match the extracted inputs. All estimates and both 95% confidence limits agreed within 0.005. These are selected machine-readable comparisons in review C, pages 529–594. They are neither independent trials nor a complete set of review outcomes.
+
+[Calculations](binary.py) use log risk ratios with a half-cell correction for zero events, Peto observed minus expected events divided by hypergeometric variance, and absolute risk differences with corrected variance at boundary counts. Pooling follows the displayed fixed or random model. Fixed risk ratios use Mantel–Haenszel weights. Random models use DerSimonian–Laird variance with the Mantel–Haenszel centre for risk-ratio heterogeneity. Other pools use inverse variance. Risk differences were checked individually only.
+
+[Omitting each row in turn](sensitivity.csv) produced 130 recalculations. In 15 of 37 two-row pools, one or more omissions changed whether the interval included no effect. Ten originally excluded no effect and five originally included it. None of the 15 larger pools changed status. A row can represent multiple publications. Loss of precision, different populations, and changes in estimated heterogeneity can all affect these results. This exploratory check cannot establish bias or identify a faulty trial.
+
+For example, Figure 64 on page 542 pooled two atomoxetine response comparisons with different response criteria. The risk ratio was 3.91 (1.54–9.89). Arnold 2006 alone gave 2.25 (0.87–5.83) and Geller 2007 alone gave 5.82 (3.25–10.43). Both point estimates favor response on atomoxetine. Only the smaller comparison includes 1.
+
 ## Audit coverage and limits
 
 [Coverage by decade](historical_summary.txt) and the [per-paper ledger](older_coverage.csv) distinguish source access from numerical checks. Of 10,555 records, 76 had full texts screened, 1,659 had abstracts screened, 58 had metadata only, three were excluded, and 8,759 remained citation-only. Of 552 pre-2000 records, 504 had abstracts screened and only one yielded a matching calculation. This leaves major gaps in early coverage.
@@ -45,4 +55,4 @@ python -m unittest test_history
 python explorer.py
 ```
 
-To reconstruct the index, run `python history.py` with the original 2020–2025 XML cache, then `python references.py`. Run `python fetch.py` from ../reviews for the review metadata cache. From this directory use `python expand.py` for online retrieval and `python older_audit.py` to rebuild from cached inputs. Review context notes again if the sources change. Run `pdftotext -layout nice.pdf nice.txt` on the linked NICE review and pass the result to `python forest.py nice.txt`. The [medication report](../medication/README.md) supplies the PDF digest. Source availability and notices can change.
+To reconstruct the index, run `python history.py` with the original 2020–2025 XML cache, then `python references.py`. Run `python fetch.py` from ../reviews for the review metadata cache. From this directory use `python expand.py` for online retrieval and `python older_audit.py` to rebuild from cached inputs. Review context notes again if the sources change. Run `pdftotext -layout nice.pdf nice.txt` on the linked NICE review and pass the result to `python forest.py nice.txt`, then run `python binary.py nice.txt`. The [medication report](../medication/README.md) supplies the PDF digest. Source availability and notices can change.

@@ -41,6 +41,13 @@ for p in archive.values():
     tests=p.get('historical_tests',[])
     tests.sort(key=lambda t:not t[2].startswith('review'))
     p['flags']=sum(t[2].startswith('review') for t in tests)
-extra=json.dumps([list(archive.values()),read('forest')],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+pooled={r['figure']:dict(r,omissions=[]) for r in read('pooled')}
+for r in read('sensitivity'):
+    pooled[r['figure']]['omissions'].append(r)
+parts=read('forest')+read('binary')
+for p in pooled.values():
+    p['parts']=[r for r in parts if r['figure']==p['figure']]
+plots=list(pooled.values())+parts
+extra=json.dumps([list(archive.values()),plots],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 Path('explorer.html').write_text(Path('template.html').read_text()
     .replace('/*DATA*/',payload).replace('/*OLDER*/',extra))

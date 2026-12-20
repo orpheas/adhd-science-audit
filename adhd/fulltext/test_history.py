@@ -61,3 +61,34 @@ class HistoryTests(unittest.TestCase):
         from pathlib import Path
         notes=json.loads(Path(__file__).with_name('context.json').read_text())
         self.assertEqual(set(notes),{r['pmid'] for r in read('older_checks') if r['status']=='review'})
+
+    def test_event_and_pooled_calculations(self):
+        from binary import binary, bounds, combined
+        rows=read('binary')
+        self.assertEqual(len(rows),145)
+        def verify(row,values):
+            for key,x in zip(['printed','low','high'],values):
+                self.assertAlmostEqual(float(row[key]),x,delta=.005)
+        for row in rows:
+            counts=[int(row[k]) for k in ('events1','n1','events2','n2')]
+            verify(row,bounds(row['metric'],*binary(row['metric'],*counts)))
+        rows+=read('forest')
+        pools=read('pooled')
+        self.assertEqual(len(pools),52)
+        omissions=read('sensitivity')
+        self.assertEqual(len(omissions),130)
+        for p in pools:
+            parts=[r for r in rows if r['figure']==p['figure']]
+            model=p['model'].split()[-1]
+            verify(p,combined(p['metric'],parts,model))
+            for k in ('n1','n2'):
+                self.assertEqual(sum(int(r[k]) for r in parts),int(p[k]))
+            tests=[r for r in omissions if r['figure']==p['figure']]
+            self.assertEqual(len(tests),len(parts))
+            self.assertEqual(sum(int(r['changed']) for r in tests),int(p['changes']))
+            for i,t in enumerate(tests):
+                self.assertEqual(t['omitted'],parts[i]['study'])
+                subset=parts[:i]+parts[i+1:]
+                result=combined(p['metric'],subset,model if len(subset)>1 else 'Fixed')
+                for k,x in zip(['estimate','low','high'],result):
+                    self.assertAlmostEqual(float(t[k]),x,delta=.000001)
