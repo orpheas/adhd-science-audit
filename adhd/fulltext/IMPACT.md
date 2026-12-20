@@ -8,9 +8,24 @@ The top 100 ranged from 463 to 3,811 citations. We screened 20 full texts and 79
 
 All 13 automated flags came from [one brain-volume paper](https://pubmed.ncbi.nlm.nih.gov/28219628/) at rank 47. The archived tables include possible missing decimal points and reversed interval endpoints. A [published correction](https://pubmed.ncbi.nlm.nih.gov/28506628/) is linked. Whether it covers those specific entries remains unresolved. No flagged p-value in this subset met our rounding-aware threshold rule.
 
-[Individual evidence notes](impact_notes.json) cover the top 150. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
+[Individual evidence notes](impact_notes.json) cover the top 175. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
 
 Ranks 76–100 (463–525 citations) add five full-text screens and 20 abstract reviews. The following manual checks are separate from the automated flags.
+
+## Checks for ranks 151–175
+
+These papers had 365–393 citations. Five full texts and 20 abstracts bring the total to 31 full texts, 143 abstracts and one metadata record. Five papers contributed 83 automated checks. All seven flags came from rank 169. The four potentially material findings below concern interpretation, independently of those numerical flags.
+
+* [Inhibition imaging, rank 154](https://pubmed.ncbi.nlm.nih.gov/15930054/). Matching performance and excluding prior medication exposure address two alternative explanations. Comparing 16 adolescents with ADHD with 21 healthy volunteers leaves open whether the same pattern occurs in other clinical groups.
+* [Structural MRI, rank 161](https://pubmed.ncbi.nlm.nih.gov/22118249/). Differences between treated and untreated samples cannot isolate a medication effect from differences in baseline characteristics. The abstract does not establish that treatment caused the anatomical differences.
+* [Neurofeedback, rank 168](https://pubmed.ncbi.nlm.nih.gov/19715181/). The earlier synthesis included before-and-after designs. A [later randomized-trial review](https://pubmed.ncbi.nlm.nih.gov/27238063/) found a standardized difference of 0.35 (95% CI 0.11–0.59) for total symptoms on the least blinded ratings. Benefits were statistically unclear with probably blinded ratings or active or sham controls. This limits the claim of specificity. Different significance results alone do not prove a difference between analyses.
+* [Environmental exposures, rank 170](https://pmc.ncbi.nlm.nih.gov/articles/PMC1764142/). Table 3 explicitly warns against adding the estimates. The sum of 270,000 and 290,000 exceeds the joint estimate of 480,000 by 80,000. That difference is not a measured count of children with both exposures. The outcome required parent-reported ADHD and stimulant use. The cross-sectional analysis cannot establish preventable case counts.
+
+### Additional numerical checks
+
+[Imaging, rank 169](https://pubmed.ncbi.nlm.nih.gov/27276220/). Applying a two-sided normal tail to the seven printed z statistics gives .0569, .0822, .1479, .2191, .0346, .1048 and .2191. Six exceed .05. A map-specific reference distribution could change this comparison. The scope of the [first](https://pubmed.ncbi.nlm.nih.gov/28793132/) and [second](https://pubmed.ncbi.nlm.nih.gov/29344605/) corrections remains unverified. These are seven entries within one abstract.
+
+[Variant burden, rank 174](https://pmc.ncbi.nlm.nih.gov/articles/PMC2965350/). Table 1 gives 57/366 versus 78/1,047 variants per participant. The second rate is 0.0744986, just below the three-decimal rounding boundary. Intermediate rounding to 0.0745 could explain the printed 0.075. Using the counts directly reproduces the published ratio of 2.09. This small discrepancy leaves the comparison intact.
 
 ## Checks for ranks 126–150
 
