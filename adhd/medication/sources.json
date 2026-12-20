@@ -1,0 +1,276 @@
+{
+  "papers": {
+    "17577466": {
+      "doi": "10.1016/s0149-2918(07)80083-x",
+      "notices": {},
+      "title": "Efficacy and tolerability of lisdexamfetamine dimesylate (NRP-104) in children with attention-deficit/hyperactivity disorder: a phase III, multicenter, randomized, double-blind, forced-dose, parallel-group study."
+    },
+    "18206857": {
+      "doi": "10.1016/j.biopsych.2007.11.008",
+      "notices": {},
+      "title": "A randomized, placebo-controlled trial of three fixed dosages of prolonged-release OROS methylphenidate in adults with attention-deficit/hyperactivity disorder."
+    },
+    "19012818": {
+      "doi": "10.4088/jcp.v69n0903",
+      "notices": {},
+      "title": "Double-blind, placebo-controlled study of the efficacy and safety of lisdexamfetamine dimesylate in adults with attention-deficit/hyperactivity disorder."
+    },
+    "23332456": {
+      "doi": "10.1016/j.euroneuro.2012.11.012",
+      "notices": {},
+      "title": "European, randomized, phase 3 study of lisdexamfetamine dimesylate in children and adolescents with attention-deficit/hyperactivity disorder."
+    },
+    "30097390": {
+      "doi": "10.1016/s2215-0366(18)30269-4",
+      "notices": {
+        "commentCorrection": [
+          {
+            "id": "30097391",
+            "orderIn": 1,
+            "reference": "Lancet Psychiatry. 2018 Sep;5(9):691-692. doi: 10.1016/S2215-0366(18)30295-5.",
+            "source": "MED",
+            "type": "Comment in"
+          },
+          {
+            "id": "30401439",
+            "orderIn": 2,
+            "reference": "Lancet Psychiatry. 2018 Nov;5(11):870-871. doi: 10.1016/S2215-0366(18)30346-8.",
+            "source": "MED",
+            "type": "Comment in"
+          },
+          {
+            "id": "30401442",
+            "orderIn": 3,
+            "reference": "Lancet Psychiatry. 2018 Nov;5(11):871. doi: 10.1016/S2215-0366(18)30349-3.",
+            "source": "MED",
+            "type": "Comment in"
+          }
+        ]
+      },
+      "title": "Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis."
+    }
+  },
+  "trials": {
+    "NCT00246220": {
+      "completion": {
+        "date": "2006-11",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 402,
+        "type": "ACTUAL"
+      },
+      "first_post": {
+        "date": "2005-10-31",
+        "type": "ESTIMATED"
+      },
+      "protocol": "CR002479",
+      "results_pmids": [
+        "18206857"
+      ],
+      "title": "A Study of the Effectiveness and Safety of Prolonged-release Methylphenidate Hydrochloride in Adult Patients With Attention Deficit/Hyperactivity Disorder."
+    },
+    "NCT00248092": {
+      "completion": {
+        "date": "2006-05",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 36
+      },
+      "first_post": {
+        "date": "2005-11-03",
+        "type": "ESTIMATED"
+      },
+      "protocol": "NRP104.A03",
+      "results_pmids": [],
+      "title": "Study to Evaluate the Likeability, Safety, and Abuse Potential of NRP 104 in Adults With Histories of Stimulant Abuse"
+    },
+    "NCT00334880": {
+      "completion": {
+        "date": "2006-11",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 420,
+        "type": "ACTUAL"
+      },
+      "first_post": {
+        "date": "2006-06-08",
+        "type": "ESTIMATED"
+      },
+      "protocol": "NRP104.303",
+      "results_pmids": [
+        "19012818"
+      ],
+      "title": "Study to Assess the Safety and Efficacy of NRP104 in Adults With Attention-Deficit Hyperactivity Disorder (ADHD)"
+    },
+    "NCT00556296": {
+      "completion": {
+        "date": "2005-09",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 297,
+        "type": "ACTUAL"
+      },
+      "first_post": {
+        "date": "2007-11-09",
+        "type": "ESTIMATED"
+      },
+      "protocol": "NRP104.301",
+      "results_pmids": [
+        "17577466",
+        null
+      ],
+      "title": "Phase 3 Randomized Double-Blind Placebo-Controlled Study of NRP104 in Children Aged 6-12 With ADHD"
+    },
+    "NCT00763971": {
+      "arms": {
+        "FG000": "Lisdexamfetamine Dimesylate (LDX)",
+        "FG001": "Methylphenidate Hydrochloride",
+        "FG002": "Placebo"
+      },
+      "completion": {
+        "date": "2011-03-16",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 336,
+        "type": "ACTUAL"
+      },
+      "first_post": {
+        "date": "2008-10-01",
+        "type": "ESTIMATED"
+      },
+      "flow": {
+        "COMPLETED": {
+          "FG000": "80",
+          "FG001": "74",
+          "FG002": "42"
+        },
+        "NOT COMPLETED": {
+          "FG000": "33",
+          "FG001": "38",
+          "FG002": "69"
+        },
+        "STARTED": {
+          "FG000": "113",
+          "FG001": "112",
+          "FG002": "111"
+        }
+      },
+      "primary": {
+        "analyses": [
+          {
+            "ciLowerLimit": "-21.5",
+            "ciNumSides": "TWO_SIDED",
+            "ciPctValue": "95",
+            "ciUpperLimit": "-15.7",
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+            "pValue": "<0.001",
+            "paramType": "difference in LS means",
+            "paramValue": "-18.6",
+            "statisticalMethod": "ANCOVA"
+          },
+          {
+            "ciLowerLimit": "-15.9",
+            "ciNumSides": "TWO_SIDED",
+            "ciPctValue": "95",
+            "ciUpperLimit": "-10.2",
+            "groupIds": [
+              "OG001",
+              "OG002"
+            ],
+            "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+            "pValue": "<0.001",
+            "paramType": "difference in LS means",
+            "paramValue": "-13.0",
+            "statisticalMethod": "ANCOVA"
+          }
+        ],
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "spread": "1.16",
+                    "value": "-24.3"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "spread": "1.14",
+                    "value": "-18.7"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "spread": "1.13",
+                    "value": "-5.7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "denoms": [
+          {
+            "counts": [
+              {
+                "groupId": "OG000",
+                "value": "98"
+              },
+              {
+                "groupId": "OG001",
+                "value": "103"
+              },
+              {
+                "groupId": "OG002",
+                "value": "104"
+              }
+            ],
+            "units": "Participants"
+          }
+        ],
+        "description": "The ADHD-RS-IV consists of 18 items scored on a 4-point scale ranging from 0 (no symptoms) to 3 (severe symptoms) with total score ranging from 0 to 54. A decrease in score indicates an improvement in ADHD symptomology.",
+        "dispersionType": "Standard Error",
+        "groups": [
+          {
+            "description": "Lisdexamfetamine Dimesylate (LDX, Vyvanse\u00ae, SPD489) was administered orally once-daily at approximately 7:00AM for 7 weeks (4-week dose optimization period and a 3-week dose maintenance period) at doses of either 30, 50, or 70 mg.",
+            "id": "OG000",
+            "title": "Lisdexamfetamine Dimesylate (LDX)"
+          },
+          {
+            "description": "Methylphenidate Hydrochloride (Concerta\u00ae, OROS MPH) was administered orally once-daily at approximately 7:00AM for 7 weeks (4-week dose optimization period and a 3-week dose maintenance period) at doses of either 18, 36, or 54 mg.",
+            "id": "OG001",
+            "title": "Methylphenidate Hydrochloride"
+          },
+          {
+            "description": "Placebo was administered orally once-daily at approximately 7:00AM for 7 weeks.",
+            "id": "OG002",
+            "title": "Placebo"
+          }
+        ],
+        "paramType": "LEAST_SQUARES_MEAN",
+        "populationDescription": "Full Analysis set (FAS) defined as all subjects who were randomized and who took at least 1 dose of investigational product.",
+        "reportingStatus": "POSTED",
+        "timeFrame": "Baseline and up to 7 weeks",
+        "title": "Change From Baseline in Attention Deficit Hyperactivity Disorder Rating Scale-fourth Edition (ADHD-RS-IV) Total Score at up to 7 Weeks",
+        "type": "PRIMARY",
+        "unitOfMeasure": "Scores on a scale"
+      },
+      "protocol": "SPD489-325",
+      "results_pmids": [
+        "23332456",
+        "23708466",
+        "23893527"
+      ],
+      "title": "Randomized, Double-blind Safety and Efficacy Study of Lisdexamfetamine Dimesylate (LDX) in Children and Adolescents Aged 6-17"
+    }
+  }
+}
