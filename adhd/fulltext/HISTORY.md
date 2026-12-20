@@ -50,13 +50,27 @@ Five overlap the single-row omission results. Figure 137 adds a distinct case. B
 
 ## Audit coverage and limits
 
-[Coverage by decade](historical_summary.txt) and the [per-paper ledger](older_coverage.csv) distinguish source access from numerical checks. Of 10,555 records, 76 had full texts screened, 1,659 had abstracts screened, 58 had metadata only, three were excluded, and 8,759 remained citation-only. Of 552 pre-2000 records, 504 had abstracts screened and only one yielded a matching calculation. This leaves major gaps in early coverage.
+[Coverage by decade](historical_summary.txt) and the [per-paper ledger](older_coverage.csv) distinguish source access from numerical checks. Europe PMC returned records for all 10,555 indexed PMIDs in 133 batches. We screened 1,221 full texts and 9,034 abstracts. Another 289 records provided metadata only. We excluded seven correction notices, three retracted or withdrawn publications and one retracted and replaced article. Of the 552 pre-2000 records, 504 abstracts yielded only one matching calculation.
 
-The first 1,552 Europe PMC lookups included every pre-2000 record plus the 500 most cited in each of the 2000s and 2010s, breaking ties by PMID as a string. All 113 additional batches encountered service errors. Prior review downloads supplied 244 additional metadata records. Where available, linked notices were checked using Europe PMC metadata. Two errata and [a retracted and republished paper](https://pubmed.ncbi.nlm.nih.gov/25006969/) were excluded. See the [republication notice](https://pubmed.ncbi.nlm.nih.gov/29516086/). A missing link cannot establish that no correction exists.
+The archive returned service errors before all 3,371 records with PMC identifiers could be checked for text. Full text means version-one PMC XML with matching PMID and body paragraphs. Otherwise we used the indexed abstract where available. SHA-256 covers the XML bytes or the UTF-8 abstractText field before cleanup. Access failures and formatting differences make comparisons of flag rates across decades unreliable.
 
-The [check ledger](older_checks.csv) contains 1,515 checks in 125 papers. The screen used PMC version-one XML with a matching PMID and body paragraphs, falling back to abstract text. It tested paragraph statistics, interval bounds and eligible coefficient/odds ratio columns using the [numerical rules](README.md). A result marked compatible can still have other problems. Historical images, underlying data, bias, and methods were not systematically assessed.
+The [check ledger](older_checks.csv) contains 10,397 automated checks in 894 papers. Of these, 500 checks across 173 papers need context. A further 27 matched a possible one-tailed interpretation. A flag can reflect extraction, notation, adjusted probabilities, or rounding. [Selected notes](context.json) cover particular passages only. This is not a systematic evaluation of data quality, bias or treatment efficacy.
 
-[Context notes](context.json) cover source passages for all 51 flags in 14 papers. These are preliminary interpretations of archived text. For example, [PMID 19643116](https://pubmed.ncbi.nlm.nih.gov/19643116/) reports an interaction with F(1,57) = 3.27 and p = 0.04. Computing scipy.stats.f.sf(3.27,1,57) gives 0.075834. The degrees of freedom need verification before interpreting this difference. Conversely, [PMID 30097723](https://pubmed.ncbi.nlm.nih.gov/30097723/) mentions Bonferroni adjustments that could explain an apparent mismatch. Publisher versions and the scope of linked corrections remain unverified.
+### Retractions and citation timing
+
+The [notice ledger](linked.csv) includes 182 relationships across 176 records. For 99 links the metadata supplied no linked PMID. See the bibliographic reference where available. A missing notice cannot establish that a paper has never been corrected.
+
+[Tracing citations](citation_timing.csv) found eight citing-paper and source pairs involving three retracted or withdrawn records. Five predate their notices. Three postdate the notices and involve two citing articles. Dates use the earliest listed journal publication or collection date in PMC and the first publication date of the notice in Europe PMC. They cannot establish when authors selected references. The keyword screen looks for retraction, withdrawal, replacement or republication stems in the reference and linked paragraphs. It can miss indirect references.
+
+- A [June 2023 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10498659/) cites Jang et al. in background discussion and Turygin et al. in limitations. The [January](https://pubmed.ncbi.nlm.nih.gov/36621407/) and [February](https://pubmed.ncbi.nlm.nih.gov/36746680/) notices preceded publication. These passages do not establish that the papers supplied pooled data.
+- A [2021 neuroimaging article](https://pmc.ncbi.nlm.nih.gov/articles/PMC8635373/) cites Cai et al. alongside other network research after a [withdrawal notice](https://pubmed.ncbi.nlm.nih.gov/27876156/). The original DOI matches the cited reference.
+- Twelve further citations concern a [retraction with replacement](https://pubmed.ncbi.nlm.nih.gov/29516086/). We kept these separate because the identifier does not distinguish which version the citing authors read.
+
+### Sensitivity to printed precision
+
+Of 470 flagged p-value checks, [54 across 33 papers](thresholds.csv) fell on opposite sides of 0.05 under conventional unadjusted tests after allowing half a printed unit for the statistic and for p-values reported as equalities. We held degrees of freedom fixed, used two-sided t, z and correlation tests and upper-tail F and chi-square tests, and skipped ambiguous inequalities and scientific notation. This subset excludes possible one-tail matches. There were 31 printed below and 23 printed above. These counts describe the parser output. In particular, r(2) can represent a squared correlation rather than two degrees of freedom.
+
+[One stimulation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4531340/) gives F(1,13) values of 2.32 and 2.18. Ordinary F tails give 0.152 and 0.164, while two-sided t tests with 13 degrees of freedom give 0.037 and 0.048, matching both printed probabilities. The methods mention paired t-tests. A statistic label may explain the discrepancy. In [another study](https://pubmed.ncbi.nlm.nih.gov/26379533/), the authors explicitly report corrected probabilities with uncorrected degrees of freedom, making ordinary recalculation insufficient.
 
 ## Reference comparisons
 
@@ -67,9 +81,10 @@ We traced all 37,973 distinct citing-paper and PMID pairs back to the XML. Of 10
 From this directory, run the following against the saved CSVs with Python 3.12 and SciPy.
 
 ```sh
+python thresholds.py
 python historical_summary.py
 python -m unittest test_history
 python explorer.py
 ```
 
-To reconstruct the index, run `python history.py` with the original 2020–2025 XML cache, then `python references.py`. Run `python fetch.py` from ../reviews for the review metadata cache. From this directory use `python expand.py` for online retrieval and `python older_audit.py` to rebuild from cached inputs. Review context notes again if the sources change. Run `pdftotext -layout nice.pdf nice.txt` on the linked NICE review and pass the result to `python forest.py nice.txt`, then run `python binary.py nice.txt` and `python models.py nice.txt`. The [medication report](../medication/README.md) supplies the PDF digest. Source availability and notices can change.
+To reconstruct the index, run `python history.py` with the original 2020–2025 XML cache, then `python references.py`. Run `python fetch.py` from ../reviews for the review metadata cache. From this directory use `python expand.py` for online retrieval and `python older_audit.py` to rebuild from cached inputs. Use `python linked.py` for notice metadata and `python citation_timing.py` to trace citations. Review context notes again if the sources change. Run `pdftotext -layout nice.pdf nice.txt` on the linked NICE review and pass the result to `python forest.py nice.txt`, then run `python binary.py nice.txt` and `python models.py nice.txt`. The [medication report](../medication/README.md) supplies the PDF digest. Source availability and notices can change.

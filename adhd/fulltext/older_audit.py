@@ -7,6 +7,7 @@ import csv
 import html
 from pathlib import Path
 import odds
+import hashlib
 
 
 def batch(ids):
@@ -38,12 +39,19 @@ def screen(r):
     status='metadata'
     hits=[]
     path=CACHE/pmc/(pmc+'.1.xml')
-    if re.search('retract|concern|erratum for',notices,re.I):
+    types=r.get('pubTypeList',{}).get('pubType',[])
+    excluded=[t for t in types if re.fullmatch('Retracted Publication|Published Erratum|correction|Retraction of Publication|Expression of Concern',t,re.I)]
+    digest=''
+    if excluded or re.search('retract|concern|erratum for',notices,re.I):
+        if not notices:
+            notices=' | '.join(excluded)
         status='excluded'
     elif path.exists():
-        root=ET.parse(path).getroot()
+        xml=path.read_bytes()
+        root=ET.fromstring(xml)
         if root.findtext("./front/article-meta/article-id[@pub-id-type='pmid']")==pmid and root.find('.//body//p') is not None:
             status='full text'
+            digest=hashlib.sha256(xml).hexdigest()
             for i,table in enumerate(root.iter('table-wrap'),1):
                 for row,pair,b,ratio,value,ok in odds.screen(table):
                     hits.append([f'table {i} row {row} pair {pair}','exp(B)',
@@ -52,16 +60,16 @@ def screen(r):
     if status=='metadata' and r.get('abstractText'):
         status='abstract'
         text=html.unescape(re.sub(r'</?[a-zA-Z][^>]*>', ' ',r['abstractText']))
+        digest=hashlib.sha256(r['abstractText'].encode()).hexdigest()
         for metric,value,lo,hi,inside,raw in extract(text):
             hits.append(['abstract',metric,raw,value,lo,hi,'inside' if inside else 'review'])
         for h in scan_text(text):
             flag='compatible' if h['consistent_two_tailed'] else 'possible one-tail' if h['consistent_one_tailed'] else 'review'
             hits.append(['abstract','p:'+h['test_type'],h['raw'],h['computed_p_two_tailed'],'','',flag])
-    return [pmid,pmc,status,notices,len(hits)],hits
+    return [pmid,pmc,status,notices,len(hits),digest],hits
 
 
-def rebuild():
-    index=read('history')
+def metadata():
     records={}
     fallback=Path('../reviews/raw.json')
     if fallback.exists():
@@ -70,15 +78,20 @@ def rebuild():
         for r in json.loads(path.read_text())['resultList']['result']:
             if r.get('source')=='MED':
                 records[r['id']]=r
+    return records
+
+def rebuild():
+    index=read('history')
+    records=metadata()
     with open('older_coverage.csv','w') as f,open('older_checks.csv','w') as g:
         out=csv.writer(f,lineterminator='\n')
         ledger=csv.writer(g,lineterminator='\n')
-        out.writerow(['pmid','pmc','source','notices','count'])
+        out.writerow(['pmid','pmc','source','notices','count','sha256'])
         ledger.writerow('pmid location metric printed estimate_or_recomputed_p low high status'.split())
         for item in index:
             r=records.get(item['pmid'])
             if not r:
-                out.writerow([item['pmid'],'','citation','',0])
+                out.writerow([item['pmid'],'','citation','',0,''])
                 continue
             meta,hits=screen(r)
             out.writerow(meta)

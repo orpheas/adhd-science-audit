@@ -60,7 +60,30 @@ class HistoryTests(unittest.TestCase):
         import json
         from pathlib import Path
         notes=json.loads(Path(__file__).with_name('context.json').read_text())
-        self.assertEqual(set(notes),{r['pmid'] for r in read('older_checks') if r['status']=='review'})
+        eligible={r['pmid'] for r in read('older_checks') if r['status']=='review'}
+        eligible.update(r['pmid'] for r in read('older_coverage') if r['source']=='excluded')
+        self.assertTrue(set(notes)<=eligible)
+        self.assertTrue(all(bool(r['sha256'])==(r['source'] in ('full text','abstract'))
+                            for r in read('older_coverage')))
+
+    def test_thresholds(self):
+        from thresholds import crossing,candidates
+        self.assertIsNone(crossing('p:z','z = 1.96, p = .02'))
+        self.assertIsNone(crossing('p:z','z = 2.8, p = .05'))
+        self.assertIsNone(crossing('p:z','z = 1.0, p > .01'))
+        self.assertTrue(crossing('p:F','F(1,13) = 2.32, p = .037'))
+        self.assertEqual(list(candidates()),[list(r.values()) for r in read('thresholds')])
+        self.assertEqual(len({r['pmid'] for r in read('thresholds')}),33)
+
+    def test_notices(self):
+        notices={(r['pmid'],r['linked_pmid']) for r in read('linked')
+                 if 'retract' in r['relationship'].lower()}
+        excluded={r['pmid'] for r in read('older_coverage') if r['source']=='excluded'}
+        self.assertEqual(len(notices),4)
+        self.assertTrue(all(k in excluded for k,_ in notices))
+        sources={r['pmid']:set(r['sources'].split()) for r in read('history')}
+        self.assertEqual({(k,n,s) for k,n in notices for s in sources[k]},
+                         {(r['pmid'],r['notice'],r['citing_pmc']) for r in read('citation_timing')})
 
     def test_event_and_pooled_calculations(self):
         from binary import binary, bounds, combined
