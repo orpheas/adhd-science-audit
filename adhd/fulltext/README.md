@@ -60,7 +60,7 @@ python -m unittest discover
 python explorer.py
 ```
 
-To repeat downloads or fill gaps, use a separate working copy. A refresh can change coverage and snapshot tests. The local cache is excluded from Git. The [image forensics follow-up](IMAGING.md) includes six CC BY figures for comparison. Full papers and workbook contents remain excluded.
+To repeat downloads or fill gaps, use a separate working copy. A refresh can change coverage and snapshot tests. The local cache is excluded from Git. The [image forensics follow-up](IMAGING.md) includes nine CC BY figures for comparison. Full papers and workbook contents remain excluded.
 
 ```sh
 python fetch.py

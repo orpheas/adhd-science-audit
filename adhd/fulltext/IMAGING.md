@@ -1,8 +1,31 @@
 # ADHD figure audit
 
-**No convincing instance of misleading duplication emerged from 26 visually reviewed matches.** There is one credited reproduction across papers. Avoid counting it as independent evidence. The review covers all six cross-paper matches and 20 selected within-paper matches, prioritizing strong matches, scans and laboratory panels. Another 166 within-paper candidates await review. No raw scans or uncropped laboratory data were authenticated.
+**No convincing instance of misleading duplication emerged from 192 visually screened matches.** There is one credited reproduction across papers. Avoid counting it as independent evidence. The first pass covered six cross-paper and 20 within-paper matches. We screened the other 166 within-paper matches on contact sheets with feature boxes, then inspected selected panels at publication resolution. This is visual triage. No raw scans or uncropped laboratory data were authenticated.
+
+## Material limitation in a SPECT study
+
+[Amen, Henderson and Newberg (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/) report **100% sensitivity and specificity** for their post-hoc regional analysis. The methods describe feature selection, logistic regression and ROC analysis of predicted probabilities. We found no description of held-out patients, cross-validation or external validation for this result. The authors explain that quantitative regional measures were independent of the original clinical diagnoses. That does not establish predictive performance in new patients. Comparing ADHD without comorbidities to healthy controls also leaves diagnostic discrimination in a mixed clinic population unresolved.
+
+[Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T1) compares 1,006 ADHD cases with 129 controls. The abstract describes unmatched controls, while the discussion calls them age-matched. The text reports age p ≤ .001 and a nonsignificant race comparison. The table gives .004 and <.001 respectively.
+
+| Comparison | Printed summary | Table 1 | Ordinary unadjusted reconstruction |
+|---|---|---|---|
+| Age | 37.7 ± 15.5 vs 45.4 ± 16.9 | t = 2.9 | Absolute Welch t from 4.84 to 5.00 |
+| Female | 34% vs 44% | p < .001 | p from .017 to .031 |
+| Race, reported binary category | 31% vs 33% | p < .001 | p from .514 to .792 |
+
+Run `python check_spect.py`. We assume independent groups, complete denominators, SDs and nearest printed rounding. We vary each mean and SD by half the last digit and enumerate compatible integer counts for uncorrected Pearson tests. These checks cannot reproduce adjusted or differently coded analyses. Rounding alone does not reconcile the table under these assumptions. The discrepancy warrants clarification and does not establish that the images were manipulated or the model results fabricated.
+
+## Additional image checks
+
+- **116** · Amen Figures 2 and 1 use similar grids. The axial and sagittal uptake patterns differ, including at the frontal arrows. The images illustrate two cases and cannot validate the classifier.
+- **72** · [Rat histology, Fig. 6A](https://pmc.ncbi.nlm.nih.gov/articles/PMC11680085/#ijms-25-13652-f006). The reflected match spans two hemispheres in one section. Staining and boundaries differ. These halves are presented together as an anatomical reference.
+- **157** · [Rat behavior and histology](https://pmc.ncbi.nlm.nih.gov/articles/PMC7026368/#F3). The boxes cover behavioral diagrams and plots above the tissue images in Figures 2 and 3. Paths differ visibly.
+- **184** · [Mouse spinal cord, Fig. 3F](https://pmc.ncbi.nlm.nih.gov/articles/PMC11539593/#fig3). The match spans the c-Fos and p-CREB grids. We compared 50 × 51 pixel interiors of c-Fos with corresponding CREB and p-CREB fields in each genotype and row, separately in red and blue. Across 16 comparisons allowing ±5 horizontal and ±4 vertical pixels, peak normalized correlation remained below .27. This provides little support for a direct translated copy within those windows. Small crops, transformations and raw channel provenance remain unresolved. Run `python check_microscopy.py` with the cached JPEG and OpenCV.
 
 ## Review log
+
+[All 192 visual classifications with figure links](imaging_review.csv) include the 26 initial assessments detailed below.
 
 Numbers are zero-based data rows in [imaging_hits.csv](imaging_hits.csv). Confidence describes the visual explanation. A match can concern text alone. The colored overlays on brain templates carry the result, so background similarity alone has little evidentiary value.
 
@@ -42,3 +65,5 @@ The explorer adds toggleable outlines over unchanged JPEGs in comparisons/. Sour
 
 - [Criaud et al. © 2020, Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7306625/#f0010), [Lam et al. © 2020, graphical abstract and Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7287276/), [Ju et al. © 2020, Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7600704/#nutrients-12-03027-f002) and [Aster et al. © 2022, Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9046584/#F3) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [Ellison-Wright et al. © 2008, licensee BioMed Central Ltd., Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2453122/#F1) under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+Additional unchanged CC BY 4.0 figures include [Amen, Henderson and Newberg © 2021, Figures 1 and 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/) and [Bogdańska-Chomczyk et al. © 2024, Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC11680085/#ijms-25-13652-f006).
