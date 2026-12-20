@@ -1,5 +1,6 @@
 # Can ADHD imaging models classify new patients?
 
+[Follow-up using public scan data and fold arithmetic](VOXELS.md)
 ## Firouzi et al. (2024) · Potential train/test overlap
 
 **The published split lists raise a material question about the reported 97.23% baseline accuracy.** In the unbalanced ADHD versus typical development task, [Table 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8) reports zero baseline leakage. The authors acknowledge overlap in augmented data and say they removed second scans from the test set in each fold. That step alone leaves first scans in testing whose paired second scans appear in other folds.
