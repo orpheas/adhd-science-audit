@@ -1,5 +1,6 @@
 # What the public fMRI scans show
 
+[Negative control using random labels and the public scan grids](RANDOM_LABELS.md)
 **The first volumes differ across all 520 runs checked. The concern about testing on people represented in training remains.** Those questions are separate. A second scan of the same person can be a valid new acquisition and still compromise a test of generalization to new people.
 
 ## Firouzi et al. · Cross-check against the NYU archive
