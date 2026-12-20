@@ -8,9 +8,21 @@ The top 100 ranged from 463 to 3,811 citations. We screened 20 full texts and 79
 
 All 13 automated flags came from [one brain-volume paper](https://pubmed.ncbi.nlm.nih.gov/28219628/) at rank 47. The archived tables include possible missing decimal points and reversed interval endpoints. A [published correction](https://pubmed.ncbi.nlm.nih.gov/28506628/) is linked. Whether it covers those specific entries remains unresolved. No flagged p-value in this subset met our rounding-aware threshold rule.
 
-[Individual evidence notes](impact_notes.json) cover the top 125. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
+[Individual evidence notes](impact_notes.json) cover the top 150. The first 21 comprise one full text, 19 abstracts and one availability note. Ranks 22–50 add nine full-text screens and 20 abstract reviews. Ranks 51–75 (535–647 citations) add five full-text screens and 20 abstract reviews. Abstract reviews cannot resolve details omitted from the abstract. Indexed corrections whose contents could not be verified remain open.
 
 Ranks 76–100 (463–525 citations) add five full-text screens and 20 abstract reviews. The following manual checks are separate from the automated flags.
+
+## Checks for ranks 126–150
+
+These 25 papers had 393–429 citations. Four full-text screens and 21 abstract reviews bring the running total to 26 full texts, 123 abstracts and one metadata record. Three interpretation issues could materially change how a result is used. None establishes a calculation error.
+
+* [Educational outcomes, rank 133](https://pubmed.ncbi.nlm.nih.gov/17569716/). The authors report higher academic productivity with medication and behavior management. Their review did not establish gains in standardized test scores or ultimate educational attainment. Treat these as separate endpoints when citing this historical review.
+* [EEG theta/beta ratio, rank 140](https://pubmed.ncbi.nlm.nih.gov/23086616/). The authors warn against treating pooled differences as reliable diagnostic evidence. The 6–13 and 6–18 age bands overlap. Variation across studies and a post hoc trend toward smaller differences make a single diagnostic threshold difficult to justify.
+* [Dunedin cohort, rank 144](https://pmc.ncbi.nlm.nih.gov/articles/PMC4591104/). Figure 1 uses two denominators. Of 61 childhood cases, 3 met the adult study definition at age 38 (4.9%). Of 31 adult cases, the same 3 met the childhood definition (9.7%). Thus 28/31 (90.3%) did not meet the childhood definition. Childhood assessments used DSM-III. Adult selection used DSM-5 symptoms with childhood onset and corroboration evaluated separately. Subthreshold childhood symptoms are compatible with these counts. A [separate cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC5814300/) excluded roughly 95% of initial positive screens for late onset after review of impairment, timing and alternative explanations. That percentage cannot be applied to the Dunedin participants.
+
+[Obesity, rank 134](https://pubmed.ncbi.nlm.nih.gov/26315982/). The two printed odds ratios fall inside their intervals. Using the pooled percentages, (28.2 / 16.4 − 1) × 100 = 72.0% higher adult prevalence and (10.3 / 7.4 − 1) × 100 = 39.2% higher child prevalence. The corresponding differences are 11.8 and 2.9 percentage points. Separately pooled odds ratios and prevalence ratios need not match.
+
+The indexed errata for [rank 141](https://pubmed.ncbi.nlm.nih.gov/16894395/) and [rank 149](https://pubmed.ncbi.nlm.nih.gov/19546859/) remain unverified. These records are marked for verification separately.
 
 ## Checks for ranks 101–125
 

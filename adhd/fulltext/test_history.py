@@ -161,7 +161,7 @@ class HistoryTests(unittest.TestCase):
                             '19506906':'candidate-gene', '23360949':'54 trials',
                             '12003449':'46% by parent'}.items():
             self.assertIn(phrase, notes[key])
-        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['rank'])<=125})
+        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['rank'])<=150})
         self.assertEqual(sum(int(r['checks']) for r in rows[:100]),507)
         self.assertEqual(sum(bool(r['notices']) for r in rows[:100]),7)
         self.assertEqual({r['pmid'] for r in rows[:100] if int(r['flags'])},{'28219628'})
