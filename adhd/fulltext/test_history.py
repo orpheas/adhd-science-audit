@@ -157,6 +157,10 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual({r['pmid'] for r in rows},{r['pmid'] for r in read('history')})
         self.assertEqual(rows,sorted(rows,key=lambda r:(-int(r['citations']),r['pmid'])))
         notes=json.loads(Path(__file__).with_name('impact_notes.json').read_text())
+        for key, phrase in {'29363986':'2016 survey', '2387789':'123 hyperactive',
+                            '19506906':'candidate-gene', '23360949':'54 trials',
+                            '12003449':'46% by parent'}.items():
+            self.assertIn(phrase, notes[key])
         self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['rank'])<=125})
         self.assertEqual(sum(int(r['checks']) for r in rows[:100]),507)
         self.assertEqual(sum(bool(r['notices']) for r in rows[:100]),7)
