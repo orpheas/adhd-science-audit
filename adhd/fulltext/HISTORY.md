@@ -31,6 +31,23 @@ The [event checks](binary.csv) add 145 rows across 80 figures, comprising 73 ris
 
 For example, Figure 64 on page 542 pooled two atomoxetine response comparisons with different response criteria. The risk ratio was 3.91 (1.54–9.89). Arnold 2006 alone gave 2.25 (0.87–5.83) and Geller 2007 alone gave 5.82 (3.25–10.43). Both point estimates favor response on atomoxetine. Only the smaller comparison includes 1.
 
+### Sensitivity to model choice
+
+The [model ledger](models.csv) compares 49 reconstructed totals using the same rows under fixed and random effects. Three Peto odds ratios were left out because Peto pooling is a fixed-effect procedure. The original model reproduced the published interval in all 49. Cochran’s Q and I² also matched within the printed precision. Q sums squared deviations from the fixed estimate weighted by inverse variance, using log ratios for RR. I² is 100 times the larger of zero and (Q − degrees of freedom) / Q, with zero used when Q is zero. For RR the alternative also changes the weighting method from Mantel–Haenszel to inverse variance.
+
+In six comparisons the fixed interval excluded no effect and the random interval included it. All six combined two rows. The random model allows effects to vary across studies, but two rows give little information about that variation. Neither model answers which treatment is best. A change in interval coverage alone cannot establish that the published analysis was inappropriate.
+
+| NICE figure | Outcome versus placebo | NICE model | Fixed estimate [95% CI] | Random estimate [95% CI] |
+|---|---|---|---|---|
+| 137 | Bupropion, parent-rated symptoms, SMD | Fixed | −0.63 [−1.01, −0.25] | −0.87 [−1.85, 0.12] |
+| 153 | Modafinil, teacher-rated symptoms, MD | Random | −8.98 [−11.90, −6.06] | −8.17 [−22.74, 6.40] |
+| 181 | Immediate-release methylphenidate, clinical improvement, RR | Fixed | 6.42 [2.31, 17.85] | 5.22 [0.38, 71.41] |
+| 187 | Methylphenidate, self-rated symptoms, SMD | Random | −0.97 [−1.57, −0.36] | −0.94 [−2.06, 0.19] |
+| 196 | Methylphenidate, investigator-rated hyperactivity, SMD | Random | −0.52 [−0.89, −0.14] | −0.41 [−1.06, 0.25] |
+| 217 | Atomoxetine, investigator-rated symptoms, SMD | Random | −1.03 [−1.22, −0.84] | −0.82 [−1.80, 0.16] |
+
+Five overlap the single-row omission results. Figure 137 adds a distinct case. Both rows favored bupropion, but the estimated effects differed substantially (−1.45 and −0.43). This makes the random-effects interval wider even though its point estimate is further from zero.
+
 ## Audit coverage and limits
 
 [Coverage by decade](historical_summary.txt) and the [per-paper ledger](older_coverage.csv) distinguish source access from numerical checks. Of 10,555 records, 76 had full texts screened, 1,659 had abstracts screened, 58 had metadata only, three were excluded, and 8,759 remained citation-only. Of 552 pre-2000 records, 504 had abstracts screened and only one yielded a matching calculation. This leaves major gaps in early coverage.
@@ -55,4 +72,4 @@ python -m unittest test_history
 python explorer.py
 ```
 
-To reconstruct the index, run `python history.py` with the original 2020–2025 XML cache, then `python references.py`. Run `python fetch.py` from ../reviews for the review metadata cache. From this directory use `python expand.py` for online retrieval and `python older_audit.py` to rebuild from cached inputs. Review context notes again if the sources change. Run `pdftotext -layout nice.pdf nice.txt` on the linked NICE review and pass the result to `python forest.py nice.txt`, then run `python binary.py nice.txt`. The [medication report](../medication/README.md) supplies the PDF digest. Source availability and notices can change.
+To reconstruct the index, run `python history.py` with the original 2020–2025 XML cache, then `python references.py`. Run `python fetch.py` from ../reviews for the review metadata cache. From this directory use `python expand.py` for online retrieval and `python older_audit.py` to rebuild from cached inputs. Review context notes again if the sources change. Run `pdftotext -layout nice.pdf nice.txt` on the linked NICE review and pass the result to `python forest.py nice.txt`, then run `python binary.py nice.txt` and `python models.py nice.txt`. The [medication report](../medication/README.md) supplies the PDF digest. Source availability and notices can change.

@@ -73,12 +73,22 @@ function olderRow(main,p){
  const box=add(main,'details');
  if(view==='trials'){
   const title=add(box,'summary',p.study+' · '+p.arms);
-  add(title,'span',p.caption+' · Figure '+p.figure+(+p.changes?' · interval status changed':''));
+  add(title,'span',p.caption+' · Figure '+p.figure+(+p.changes?' · sensitive to row omission':'')+(p.comparison?.changed==='1'?' · sensitive to model':''));
   const a=add(box,'article');
   add(a,'p','Published '+p.metric+' '+p.printed+' ['+p.low+', '+p.high+']');
   add(a,'p','Recalculated '+p.metric+' '+p.calc+' ['+p.calc_low+', '+p.calc_high+']');
   if(p.omissions){
    add(a,'p',p.model+' · group totals '+p.n1+' and '+p.n2);
+   if(p.comparison){
+    const c=p.comparison;
+    add(a,'b','Model comparison · 95% confidence intervals');
+    for(const key of ['fixed','random']){
+     const label=key==='fixed'?'Fixed effect':'Random effects';
+     const values=['estimate','low','high'].map(k=>(+c[key+'_'+k]).toFixed(3));
+     add(a,'p',label+(p.model.toLowerCase().endsWith(key)?' (NICE)':'')+' · '+values[0]+' ['+values[1]+', '+values[2]+'] · '+(+c[key+'_includes_null']?'includes':'excludes')+' no effect');
+    }
+    add(a,'p','Variation between rows · I² = '+c.printed_i2+'%, Q = '+c.printed_q+'. Estimates of variation can be imprecise with few studies.');
+   }else add(a,'p','Peto odds ratios were excluded from the model comparison.');
    add(a,'b','Individual estimates');
    for(const r of p.parts)add(a,'p',r.study+' · '+r.printed+' ['+r.low+', '+r.high+']');
    add(a,'b','Recalculated after omitting each row');
@@ -126,7 +136,7 @@ function draw(){
  const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
  const rows=items.filter(p=>(p.years||p.year).split(' ').some(y=>(!year||y===year)&&(!d||y.startsWith(d)))&&
  (view==='history'?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
- &&(m==='all'||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
+ &&(m==='all'||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
  renderRows(rows)
 }
 function years(){
@@ -142,13 +152,15 @@ function choose(next){
  el('decade').hidden=recent;el('decade').replaceChildren(new Option('All decades',''));
  for(const d of [...new Set(items.map(p=>p.year.slice(0,3)))].sort())el('decade').add(new Option(d+'0s',d));
  years();
- el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="flags">Numerical flags</option><option value="refs">Reference differences</option><option value="none">Screened without matching statistics</option><option value="metadata">Metadata only</option><option value="excluded">Excluded records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option value="pooled">Pooled estimates</option><option value="change">Interval status changed</option><option>RR</option><option>RD</option><option>Peto OR</option><option>MD</option><option>SMD</option>';
- el('note').textContent=recent?currentNote:past?'Ordered by citations in the 2020–2025 sample. Only records with text could be screened for numbers. Amber rows are leads. Context notes cover flagged passages only. Reference differences mark title word overlap below 50% or years more than one apart within this sample. Single citations cannot corroborate a record. Notice searches are incomplete.':'NICE review C. Open pooled estimates to see how omitting one row affects the 95% confidence interval. No effect is 1 for risk ratios (RR) and Peto odds ratios (OR), 0 for risk differences (RD) and mean differences (MD or standardized SMD). Year filters include pools with any matching row. Outcomes can repeat.';
+ el('mode').innerHTML=recent?currentOptions:past?'<option value="all">All records</option><option value="flags">Numerical flags</option><option value="refs">Reference differences</option><option value="none">Screened without matching statistics</option><option value="metadata">Metadata only</option><option value="excluded">Excluded records</option><option value="intervals">With numerical checks</option><option value="full text">Full text screened</option><option value="abstract">Abstract screened</option><option value="citation">Citation only</option><option value="notices">Linked notices</option>':'<option value="all">All estimates</option><option value="pooled">Pooled estimates</option><option value="change">Sensitive to row omission</option><option value="models">Model comparisons</option><option value="switch">Sensitive to model</option><option>RR</option><option>RD</option><option>Peto OR</option><option>MD</option><option>SMD</option>';
+ el('note').textContent=recent?currentNote:past?'Ordered by citations in the 2020–2025 sample. Only records with text could be screened for numbers. Amber rows are leads. Context notes cover flagged passages only. Reference differences mark title word overlap below 50% or years more than one apart within this sample. Single citations cannot corroborate a record. Notice searches are incomplete.':'NICE review C. Fixed effect assumes one shared effect. Random effects allow it to vary across studies. Sensitivity means the 95% interval includes no effect in one analysis and excludes it in another. No effect is 1 for risk ratios (RR) and Peto odds ratios (OR), 0 for risk differences (RD) and mean differences (MD or standardized SMD). Year filters include pools with any matching row. Outcomes can repeat.';
  renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.filter(p=>!p.omissions).length,'trial rows'],[items.filter(p=>p.omissions).length,'pooled estimates'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
  start=0;draw()
 }
 for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>choose(btn.dataset.view);
 for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='decade')years();start=0;draw()};
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
-choose('history')
+if(location.hash==='#models'){
+ choose('trials');el('mode').value='switch';draw()
+}else choose('history')
 </script></html>

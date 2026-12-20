@@ -42,6 +42,8 @@ for p in archive.values():
     tests.sort(key=lambda t:not t[2].startswith('review'))
     p['flags']=sum(t[2].startswith('review') for t in tests)
 pooled={r['figure']:dict(r,omissions=[]) for r in read('pooled')}
+for r in read('models'):
+    pooled[r['figure']]['comparison']=r
 for r in read('sensitivity'):
     pooled[r['figure']]['omissions'].append(r)
 parts=read('forest')+read('binary')

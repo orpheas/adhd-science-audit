@@ -92,3 +92,24 @@ class HistoryTests(unittest.TestCase):
                 result=combined(p['metric'],subset,model if len(subset)>1 else 'Fixed')
                 for k,x in zip(['estimate','low','high'],result):
                     self.assertAlmostEqual(float(t[k]),x,delta=.000001)
+
+    def test_model_comparisons(self):
+        from models import compare
+        parts=read('forest')+read('binary')
+        pools={r['figure']:r for r in read('pooled') if r['metric']!='Peto OR'}
+        records=read('models')
+        self.assertEqual(set(pools),{r['figure'] for r in records})
+        self.assertEqual(len(records),49)
+        for record in records:
+            fig=record['figure']
+            p=pools[fig]
+            result=compare(p,[r for r in parts if r['figure']==fig])
+            for k,v in result.items():
+                self.assertEqual(str(v),record[k])
+            self.assertAlmostEqual(result['q'],float(record['printed_q']),delta=.005)
+            self.assertAlmostEqual(result['i2'],float(record['printed_i2']),delta=.5)
+            model=p['model'].split()[-1].lower()
+            for field,key in [('estimate','printed'),('low','low'),('high','high')]:
+                self.assertAlmostEqual(result[model+'_'+field],float(p[key]),delta=.005)
+        changed={r['figure'] for r in records if r['changed']=='1'}
+        self.assertEqual(changed,{'137','153','181','187','196','217'})
