@@ -76,6 +76,17 @@ def render_images():
     <section class="impact risk"><b>Possible training and test overlap · Firouzi et al.</b>
     <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. After removing inconsistent entries and checking public run availability, 68 of 172 still have a second run in another fold. Additional training exclusions could resolve this.</p></section>
     <p>The 97.23% and 99.05% averages also do not fit a single five-fold evaluation with one decision per listed first scan. Different exclusions or repeated fits could change that calculation. <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VOXELS.md">See the public scan checks and fold arithmetic</a>.</p>
+    <section class="impact context"><b>Study labels · Accuracy fell 15.7 percentage points in our test</b>
+    <p>We classified the same 172 test scans by copying the label of the most similar training image. The published model uses a different method. These results cannot correct its reported accuracy.</p>
+    <p>Repeat participants allowed · <strong>69.8%</strong> (120 correct)<br>
+    <meter min="0" max="100" value="69.767" style="width:100%" aria-label="Study labels with repeats">69.8%</meter></p>
+    <p>Test participants excluded from training · <strong>54.1%</strong> (93 correct)<br>
+    <meter min="0" max="100" value="54.07" style="width:100%" aria-label="Study labels without repeats">54.1%</meter></p>
+    <p>Always choose the most common training class · <strong>62.2%</strong> (107 correct)<br>
+    <meter min="0" max="100" value="62.209" style="width:100%" aria-label="Majority class baseline">62.2%</meter></p>
+    <details><summary>Did the smaller training set explain the drop?</summary>
+    <p>Keeping repeat participants and removing equally many unrelated second scans gave 69.3% on average across 1,000 draws. We matched the number removed in each class. The drop appears specific to excluding test participants in this experiment.</p></details>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/OBSERVED_LABELS.md">See all four tasks and controls</a></section>
     <section class="impact context"><b>Can a scan predict a coin flip?</b>
     <p>We gave each person a random binary label and copied the label from the most similar training scan. In the reconstructed unbalanced split, 57 of 172 test scans had another run from the same person as their closest match.</p>
     <p>Repeat participants allowed · <strong>66.5%</strong><br>
