@@ -1,5 +1,30 @@
 // Editorial judgments keyed by PMID. Each applies to the named result only.
 const rankedHeadlines={
+ 16950228:["context", "The symptom correlation combined adolescents with ADHD and healthy controls."],
+ 24259638:["context", "The medication overview covers evidence through August 2013."],
+ 27663939:["context", "The school completion finding describes an association with ADHD."],
+ 16669717:["context", "Adults reported prior community diagnoses in a survey."],
+ 15642646:["verify", "The scope of a correction to the reinforcement review remains unclear."],
+ 20410711:["risk", "The 9.2% estimate used a symptom threshold without requiring impairment in multiple settings."],
+ 21575934:["context", "Imaging differences in children and adults leave individual trajectories uncertain."],
+ 17577539:["context", "The same self-report questionnaire measured internet use and psychiatric symptoms."],
+ 27274255:["context", "Only five of 26 studies included children with both autism and ADHD."],
+ 16061767:["risk", "A change in ADHD subtype could be mistaken for remission."],
+ 15737942:["context", "Slow and variable processing appeared in all three clinical groups."],
+ 15949995:["context", "The cognitive-energetic model still needs direct measures of its proposed mechanisms."],
+ 26266467:["context", "The review found an association with socioeconomic disadvantage across different measures."],
+ 3989165:["none", "Only the citation was available for this 15-year follow-up."],
+ 14643117:["context", "The cortical maps came from 27 young people with ADHD and 46 controls."],
+ 17556405:["context", "How researchers define ADHD in older participants affects estimates of persistence."],
+ 17718779:["context", "An environmental association alone cannot establish a preventable cause."],
+ 14561061:["context", "Average response time and variability were related to different symptoms."],
+ 15520087:["context", "Coexisting psychiatric conditions were common in the quality-of-life sample."],
+ 15949994:["context", "Hyperactivity alone provides limited evidence that an animal model captures ADHD."],
+ 16116936:["context", "Two ambiguous effect sizes in the indexed abstract are decimal values."],
+ 20410727:["context", "Three distinct task dimensions do not establish three separate patient types."],
+ 25721181:["risk", "Working-memory gains did not establish a clear symptom benefit against active controls."],
+ 19627998:["context", "The proposed dopamine mechanism remains a hypothesis."],
+ 9725940:["none", "Only bibliographic information was available for this Scientific American article."],
  20385342:["context", "Referral patterns can change which girls appear in treatment studies."],
  16262992:["context", "The proposed link between timing and later cognitive control remains theoretical."],
  22474392:["context", "The proposed cognitive subgroups also occur among typically developing children."],
@@ -105,7 +130,6 @@ const judgments={
  29288161:['context','Family factors may contribute to the association with prenatal smoking.','The pooled odds ratio of 1.60 cannot establish causation from observational comparisons.'],
  33069318:['context','Repeated smoking estimates may reflect overlapping evidence.','The odds ratio of 1.60 also appears in PMID 29288161. Avoid counting it as independent replication.'],
  27554190:['context','The CBT estimate was smaller against active controls than waiting lists.','Both estimates favored CBT. Separate trial sets cannot establish that the estimates differ significantly.'],
- 27663939:['context','The school completion finding describes an association with ADHD.','The odds ratio of 3.7 for failing to complete high school cannot estimate the effect of treatment.']
 };
 for(const paper of cited){
  const headline=rankedHeadlines[paper.pmid];
@@ -184,6 +208,8 @@ function findingDetail(a,p){
  add(panel,'p',why||descriptions[level]);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
+ if(p.pmid==='25721181')link(panel,'Read the corrected Table 2','https://pmc.ncbi.nlm.nih.gov/articles/PMC4718926/');
+ if(p.pmid==='16116936')link(panel,'Compare the publisher abstract','https://doi.org/10.1017/S003329170500499X');
  if(p.pmid==='19715181')link(panel,'Compare the randomized-trial review','https://pubmed.ncbi.nlm.nih.gov/27238063/');
  if(p.note&&p.pmid!=='27276220')add(panel,'p',p.note);
  const n=p.tests?.length||p.historical_tests?.length||0;

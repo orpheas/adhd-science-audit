@@ -50,5 +50,16 @@ with sync_playwright() as pw:
     page.fill('#query','')
     page.click('#focus .verify')
     assert '27276220' in page.inner_text('main summary')
+    page.evaluate("location.hash='ranks176'")
+    page.wait_for_function("document.querySelector('#mode').value==='ranks176'")
+    assert page.locator('main summary').count() == 25
+    page.click('#focus .none')
+    assert page.locator('main summary').count() == 2
+    page.click('#focus .risk')
+    assert page.locator('main summary').count() == 3
+    page.fill('#query','25721181')
+    page.locator('main summary').click()
+    assert '−0.23 to 0.55' in page.inner_text('main .impact')
+    assert page.locator('main .impact a[href*="PMC4718926"]').count() == 1
     assert not errors, errors
     browser.close()
