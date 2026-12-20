@@ -1,5 +1,7 @@
 """Build a self-contained, searchable local inspection report."""
 import json
+import re
+import html
 from pathlib import Path
 from report import read
 
@@ -51,5 +53,24 @@ for p in pooled.values():
     p['parts']=[r for r in parts if r['figure']==p['figure']]
 plots=list(pooled.values())+parts
 extra=json.dumps([list(archive.values()),plots],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+# Render the six paired review summaries from the maintained audit report.
+report=Path('../reviews/README.md').read_text().split('## What the reviews found')[1].split('## What the numerical')[0]
+summaries=[]
+for section in report.split('### ')[1:]:
+    title,body=section.strip().split('\n',1)
+    body=html.escape(body.strip()).replace('**','')
+    body=re.sub(r'\[([^\]]+)\]\((https://pubmed.ncbi.nlm.nih.gov/\d+/)\)',r'<a href="\2" target="_blank" rel="noopener">\1</a>',body)
+    summaries.append('<details><summary>'+html.escape(title)+'</summary><p>'+body.replace('\n\n','</p><p>')+'</p></details>')
+assert len(summaries)==6
+with Path('../reviews/papers.csv').open() as stream:
+    reviews={r['pmid']:dict(r,historical_tests=[],flags=0) for r in csv.DictReader(stream)}
+with Path('../reviews/intervals.csv').open() as stream:
+    for row in csv.DictReader(stream):
+        paper=reviews[row['pmid']]
+        flag=row['inside']=='0'
+        paper['flags']+=int(flag)
+        paper['historical_tests'].append(['abstract',row['match'],'review' if flag else 'inside'])
+review_data=json.dumps(list(reviews.values())[::-1],ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 Path('explorer.html').write_text(Path('template.html').read_text()
+    .replace('<!--SUMMARIES-->',''.join(summaries)).replace('/*REVIEWS*/',review_data)
     .replace('/*DATA*/',payload).replace('/*OLDER*/',extra))

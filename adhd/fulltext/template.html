@@ -1,17 +1,25 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ADHD research | Full-text audit</title>
+<title>ADHD research explorer | Paper reviews and evidence checks</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4vw 20px;background:#f6f7f4;color:#142f38;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,48px);letter-spacing:-.04em;margin:8px 0}p{max-width:820px}small,a{color:#08665d}small{font-weight:650;letter-spacing:.04em}
 nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:inherit;border:1px solid #afc4c0;background:white;color:inherit;border-radius:6px;max-width:100%}input{flex:1;min-width:200px}button{cursor:pointer}button:disabled{opacity:.45}details{background:#fff;margin:9px 0;border:1px solid #d5e0dc;padding:14px;border-radius:9px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}summary span{display:block;color:#52686a;font-size:14px;font-weight:400;margin-top:6px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:7px;border-bottom:1px solid #ddd}tr.review{background:#fff2dc}article{overflow:auto}#stats{background:#133d42;color:white;padding:18px;border-radius:9px;margin:18px 0;display:flex;gap:28px;flex-wrap:wrap}strong{font-size:25px;display:block}#count{margin:12px 0;color:#435c5d}
 #views button[aria-pressed=true]{background:#08665d;color:white}#views button{font-weight:600}#stats{gap:16px;justify-content:space-between}article a{display:inline-block;margin:4px 8px 4px 0}article p{margin:8px 0}select[hidden]{display:none}
+
+#topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:8px;align-items:start}
+#topics details{margin:0}#topics details[open]{grid-column:1/-1}
+#topics p{max-width:76ch}#guide{margin:20px 0}#guide h2{margin-bottom:6px}
+#views button{flex:auto}footer{margin-top:32px;border-top:1px solid #afc4c0;padding:16px 0}
 </style>
 <small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
 <h1>ADHD research explorer</h1>
-<nav id="views"><button data-view="history">Earlier papers · 1971–2019</button>
+<nav id="views"><button data-view="reviews">Paper reviews</button><button data-view="history">Earlier papers · 1971–2019</button>
 <button data-view="trials">NICE comparisons · 1980–2017</button>
 <button data-view="current">Full texts · 2020–2025</button></nav>
 <div id="stats"></div>
 <p id="note">Choose a paper to inspect extracted numbers. Amber rows need context. They can reflect rounding, adjusted tests or extraction errors. A paper with zero checks had no matching numbers. Missing files disproportionately affect 2025.</p>
+<section id="guide" hidden><h2>What the reviews found</h2>
+<p>Explore 12 selected reviews in six areas. Each summary draws on published abstracts. Some reviews include the same studies.</p>
+<div id="topics"><!--SUMMARIES--></div><h2>Search the review index</h2></section>
 <nav><input id="query" type="search" placeholder="Search title, ID or funder" aria-label="Search title, ID or funder">
 <select id="decade" aria-label="Decade"></select>
 <select id="year" aria-label="Publication year"><option value="">All years</option></select>
@@ -19,7 +27,10 @@ nav{display:flex;flex-wrap:wrap;gap:8px}input,select,button{padding:10px;font:in
 <option value="ok">Analyzed papers</option><option value="all">Entire sample</option><option value="review">Needs numerical review</option><option value="notice">Linked notices</option><option value="funding">Funding name matches</option><option value="assets">Selected files</option><option value="missing">Missing XML</option></select></nav>
 <div id="count" aria-live="polite"></div><main></main>
 <nav><button id="prev">Previous</button><button id="next">Next</button></nav>
+<footer>Automated checks can miss errors or flag valid results. This research tool does not give medical advice.<br>
+<a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd">Methods and data</a> · <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd/mta">MTA follow-up</a> · <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd/medication">Medication audit</a></footer>
 <script>
+const reviews=/*REVIEWS*/;
 const data=/*DATA*/;
 const el=id=>document.getElementById(id), add=(parent,tag,text='')=>{let n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
 const [earlier,plots]=/*OLDER*/;
@@ -100,7 +111,9 @@ function olderRow(main,p){
   return
  }
  const title=add(box,'summary',p.title);
- add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':(['abstract','full text'].includes(p.source)?'no matching statistics':'no numerical screen'),p.flags?p.flags+' flagged':'',p.note?'context reviewed':'',p.refs?'reference differences':''].filter(Boolean).join(' · '));
+ if(view==='reviews'){
+  add(title,'span',[p.year,'PMID '+p.pmid,p.topics,+p.abstract?p.checks+' interval checks':'No abstract',p.flags?p.flags+' flagged':'',p.notices?'linked notice':''].filter(Boolean).join(' · '));
+ }else add(title,'span',[p.year,p.author,p.journal,'PMID '+p.pmid,p.citing_papers+' citing in sample',p.source,p.notices?'linked notice':'',p.historical_tests?p.historical_tests.length+' checks':(['abstract','full text'].includes(p.source)?'no matching statistics':'no numerical screen'),p.flags?p.flags+' flagged':'',p.note?'context reviewed':'',p.refs?'reference differences':''].filter(Boolean).join(' · '));
  const a=add(box,'article');
  link(a,'Open PubMed record','https://pubmed.ncbi.nlm.nih.gov/'+p.pmid+'/');
  if(p.notices){
@@ -120,7 +133,7 @@ function olderRow(main,p){
    add(a,'p',reason+' · '+year+' · '+title)
   }
  }else if(+p.citing_papers===1)add(a,'p','Only one citing paper in the sample. No independent citation comparison.');
- if(p.historical_tests){
+ if(p.historical_tests?.length){
   const table=add(a,'table'),head=add(table,'tr');
   for(const name of ['Location','Printed','Screen'])add(head,'th',name);
   for(const row of p.historical_tests){
@@ -128,6 +141,7 @@ function olderRow(main,p){
    for(const v of row)add(tr,'td',v)
   }
  }
+ if(view==='reviews')return;
  add(a,'p','Cited in the full-text sample');
  for(const id of p.sources.split(' '))link(a,id,'https://pmc.ncbi.nlm.nih.gov/articles/'+id+'/')
 }
@@ -135,8 +149,8 @@ function draw(){
  if(view==='current')return drawRecent();
  const q=el('query').value.toLowerCase(),year=el('year').value,d=el('decade').value,m=el('mode').value;
  const rows=items.filter(p=>(p.years||p.year).split(' ').some(y=>(!year||y===year)&&(!d||y.startsWith(d)))&&
- (view==='history'?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
- &&(m==='all'||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
+ (view==='reviews'?[p.title,p.pmid,p.topics,p.doi]:view==='history'?[p.title,p.author,p.journal,p.pmid,p.sources]:[p.study,p.caption,p.arms,p.figure,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
+ &&(m==='all'||(m==='pooled'&&p.omissions)||(m==='change'&&+p.changes)||(m==='models'&&p.comparison)||(m==='switch'&&p.comparison?.changed==='1')||(m==='flags'&&p.flags)||(m==='refs'&&p.refs)||(m==='none'&&!p.historical_tests&&['abstract','full text'].includes(p.source))||(m==='intervals'&&p.historical_tests?.length)||(m==='notices'&&p.notices)||p.metric===m||p.source===m));
  renderRows(rows)
 }
 function years(){
@@ -144,8 +158,17 @@ function years(){
  for(const year of [...new Set(items.map(p=>p.year))].sort())if(year.startsWith(d))el('year').add(new Option(year,year))
 }
 function choose(next){
- view=next;items=view==='history'?earlier:view==='trials'?plots:data;
+ view=next;items=view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
  for(const btn of document.querySelectorAll('#views button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
+ el('guide').hidden=view!=='reviews';
+ if(view==='reviews'){
+  el('query').value='';el('query').placeholder='Search title, topic, PMID or DOI';el('query').setAttribute('aria-label',el('query').placeholder);
+  el('decade').hidden=true;el('decade').value='';years();
+  el('mode').replaceChildren(...[['All records','all'],['With interval checks','intervals'],['Numerical flags','flags'],['Linked notices','notices']].map(([label,key])=>new Option(label,key)));
+  el('note').textContent='The index includes review candidates from 2015–2025. Checks test whether a reported estimate falls within its own confidence interval. Amber rows need source verification.';
+  renderStats([[items.length,'review candidates'],[items.filter(p=>+p.abstract).length,'abstracts screened'],[items.reduce((n,p)=>n+(+p.checks),0),'intervals checked'],[items.reduce((n,p)=>n+p.flags,0),'intervals flagged']]);
+  start=0;draw();return
+ }
  const recent=view==='current',past=view==='history';
  el('query').value='';el('query').placeholder=recent?'Search title, ID or funder':past?'Search title, author, journal or ID':'Search study, drug or outcome';
  el('query').setAttribute('aria-label',el('query').placeholder);
@@ -157,10 +180,11 @@ function choose(next){
  renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.filter(p=>!p.omissions).length,'trial rows'],[items.filter(p=>p.omissions).length,'pooled estimates'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
  start=0;draw()
 }
-for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>choose(btn.dataset.view);
+for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>{location.hash=btn.dataset.view;choose(btn.dataset.view)};
 for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='decade')years();start=0;draw()};
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
-if(location.hash==='#models'){
+function route(){if(location.hash==='#models'){
  choose('trials');el('mode').value='switch';draw()
-}else choose('history')
+}else choose(['history','trials','current'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
+window.onhashchange=route;route()
 </script></html>
