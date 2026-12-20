@@ -1,4 +1,31 @@
 // Editorial judgments keyed by PMID. Each applies to the named result only.
+const rankedHeadlines={
+ 22963644:["context", "Inherited and environmental risks can overlap."],
+ 30453134:["context", "The adult guidance draws partly on expert consensus."],
+ 18174822:["context", "The 35% figure is the high end of a range for college-age participants."],
+ 15869352:["context", "Children with ADHD were slower to respond as well as slower to stop."],
+ 11864714:["context", "Executive difficulties also appeared in other clinical groups."],
+ 9545994:["context", "Follow-up rates differed by 12 percentage points."],
+ 15950000:["context", "Stopping a response also requires detecting the cue and remembering the rule."],
+ 17569716:["risk", "Higher classroom productivity did not translate into clear gains in test scores or educational attainment."],
+ 26315982:["match", "The reported relative increases in obesity prevalence reproduce from the published percentages."],
+ 20148275:["context", "Shared family patterns cannot identify specific genes common to ADHD and autism."],
+ 10609822:["context", "The reported 70% increase in dopamine transporter density came from six adult patients."],
+ 18444058:["context", "Evidence for peer interventions came from structured recreational programs."],
+ 9670096:["context", "The stopping task did not distinguish ADHD from conduct disorder."],
+ 10591284:["context", "Anxiety changed the pattern of parent-reported treatment response in the MTA trial."],
+ 23086616:["risk", "The authors warn that pooled EEG differences overstate diagnostic usefulness."],
+ 16894395:["verify", "The reported adjustment covers variants within genes. Study-wide significance needs verification."],
+ 17318414:["context", "A dopamine-related subtype remains a hypothesis."],
+ 10654658:["context", "Behavioral similarities in rats cannot establish the cause of human ADHD."],
+ 25998281:["risk", "90% did not meet the childhood case definition. The age when symptoms began remains uncertain.", "PMC5814300"],
+ 8932963:["context", "The comparison group also sought evaluation at an ADHD clinic."],
+ 11068898:["context", "The reported 58% poor-outcome rate cannot predict how stimulant treatment would change risk."],
+ 9118321:["context", "The DRD4 repeat association cannot establish a causal mutation."],
+ 15056314:["context", "The executive task profiles overlapped across diagnoses."],
+ 19546859:["verify", "The 222 inherited variants came from a selected set. Overall variant burden was not elevated."],
+ 12411225:["context", "The atomoxetine safety observations cover six weeks."],
+};
 const judgments={
  9000892:['context','The proposed inhibition theory does not establish a single cause of ADHD.','The paper makes predictions that require independent testing.'],
  17541055:['context','The 5.29% prevalence estimate applies to children and adolescents.','Differences in diagnostic methods limit comparisons across countries and ages.'],
@@ -55,6 +82,13 @@ const judgments={
  27554190:['context','The CBT estimate was smaller against active controls than waiting lists.','Both estimates favored CBT. Separate trial sets cannot establish that the estimates differ significantly.'],
  27663939:['context','The school completion finding describes an association with ADHD.','The odds ratio of 3.7 for failing to complete high school cannot estimate the effect of treatment.']
 };
+for(const paper of cited){
+ const headline=rankedHeadlines[paper.pmid];
+ if(headline){
+  const [level,line,source]=headline;
+  judgments[paper.pmid]=[level,line,paper.insight,source];
+ }
+}
 const labels={risk:'Potentially material',verify:'Needs verification',context:'Interpretation note',match:'Checks matched',none:'Not assessed'};
 const descriptions={
  risk:'Could change the direction, statistical conclusion, or whether to rely on a specific result. Includes retractions and sensitivity findings. A flagged result alone does not invalidate a paper.',
@@ -123,7 +157,7 @@ function findingDetail(a,p){
  const panel=add(a,'section');panel.className='impact '+level;
  add(panel,'b','What this means');
  add(panel,'p',why||descriptions[level]);
- if(source)link(panel,'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
+ if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
  if(p.note)add(panel,'p',p.note);
  const n=p.tests?.length||p.historical_tests?.length||0;

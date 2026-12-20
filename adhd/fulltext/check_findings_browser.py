@@ -30,5 +30,14 @@ with sync_playwright() as pw:
         summary.click()
         page.wait_for_selector('details[open] .impact.'+level)
         assert page.evaluate('document.body.scrollWidth') == 375
+    page.evaluate("location.hash='ranks126'")
+    page.wait_for_function("document.querySelector('#mode').value==='ranks126'")
+    assert page.locator('main summary').count() == 25
+    page.click('#focus .risk')
+    assert page.locator('main summary').count() == 3
+    page.fill('#query','25998281')
+    page.locator('main summary').click()
+    assert '3 of 61' in page.inner_text('main .impact')
+    assert '3 of 31' in page.inner_text('main .impact')
     assert not errors, errors
     browser.close()
