@@ -71,6 +71,15 @@ def render_images():
     <section class="impact risk"><b>Material limitation · SPECT diagnostic accuracy</b>
     <p>The reported perfect classification has no documented independent patient test. The scan comparison below shows different activity patterns.
     <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md#material-limitation-in-a-spect-study">See the validation review and Table 1 recalculations</a>.</p></section>
+    <h3>Follow-up · 40 regional tests need clarification</h3>
+    <p>Using the published group sizes and assuming the spreads are standard deviations, none of the 40 F statistics in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8653781/#T3">Table 3</a> reproduced within rounding. The left caudate gives 8.41 versus 3.9 printed. All 40 point estimates still meet the nominal .05 threshold. Regional sample sizes and model details could explain differences.</p>
+    <details><summary>Related SPECT papers · Where did the reference images come from?</summary>
+    <p>Seven matches across papers emerged from a separate 49-figure screen. Six involved recurring teaching illustrations. The seventh links two papers outside ADHD. Compare the left columns below. The healthy and normal-BMI images look very similar in both views. The 2020 text describes three men while its caption refers to averaging. The source of the reference images needs clarification.</p>
+    <div class="pair"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4488529/#pone.0129659.g003">2015 · Healthy control, Fig. 3</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7683049/#jad-77-jad200655-g006">2020 · Normal BMI, Fig. 6</a></div>
+    <p>Neither ADHD figure matched across papers. Three studies cite one control recruitment protocol. Participant overlap remains unknown.</p></details>
+    <details><summary>Laboratory panels · 231 blot and 218 microscopy comparisons</summary>
+    <p>The highest blot similarity involved two short actin strips. Similar lane shapes can produce a high score. Uncropped blots and original channels are needed to resolve possible reuse or splicing.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/SPECT.md">Read the follow-up with calculations and source links</a></p>
     <p>Boxes show where similar features clustered. Confidence refers to the explanation for each match.
     Select a figure to open its source. The original images are unchanged.</p>
     <input type="checkbox" id="hideboxes"><label for="hideboxes"> Hide comparison boxes</label><div>"""]

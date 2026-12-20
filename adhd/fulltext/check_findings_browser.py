@@ -65,6 +65,7 @@ with sync_playwright() as pw:
     assert page.locator('main .impact a[href*="PMC4718926"]').count() == 1
     page.click("[data-view=images]")
     page.wait_for_selector("#images .mark")
+    assert "40 regional tests" in page.inner_text("#images")
     for item in page.locator("#images details summary").all():
         if not item.locator("..").evaluate("e=>e.open"):
             item.click()

@@ -77,7 +77,7 @@ const rankedHeadlines={
  12411225:["context", "The atomoxetine safety observations cover six weeks."],
 };
 const judgments={
- 34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. See Image forensics for the scan comparison and recalculations.','PMC8653781/#T1'],
+ 34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. None of 40 Table 3 F statistics reproduced under ordinary one-way ANOVA with the stated group sizes and assumed SDs. All 40 central estimates remain nominally significant. See Image forensics for assumptions.','PMC8653781/#T1'],
  9000892:['context','The proposed inhibition theory does not establish a single cause of ADHD.','The paper makes predictions that require independent testing.'],
  17541055:['context','The 5.29% prevalence estimate applies to children and adolescents.','Differences in diagnostic methods limit comparisons across countries and ages.'],
  16585449:['context','Only 154 of 3,199 survey participants received clinical reappraisals.','The prevalence estimate relies on calibration from this subset.'],
