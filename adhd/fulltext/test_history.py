@@ -137,6 +137,18 @@ class HistoryTests(unittest.TestCase):
         changed={r['figure'] for r in records if r['changed']=='1'}
         self.assertEqual(changed,{'137','153','181','187','196','217'})
 
+    def test_ranked_recalculations(self):
+        from check_ranked import sleep_checks, snap_checks
+        sleep = list(sleep_checks())
+        self.assertEqual(len(sleep), 12)
+        self.assertTrue(all(row[-1] for row in sleep))
+        _, low, high, _ = next(row for row in sleep if '1.96' in row[0])
+        self.assertLess(low, .05)
+        self.assertGreater(high, .05)
+        snap = list(snap_checks())
+        self.assertEqual([round(row[3], 2) for row in snap], [-4.52, -5.62, -3.41])
+        self.assertTrue(all(row[-1] < .01 for row in snap))
+
     def test_citation_ranking(self):
         import json
         from pathlib import Path
@@ -145,7 +157,7 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual({r['pmid'] for r in rows},{r['pmid'] for r in read('history')})
         self.assertEqual(rows,sorted(rows,key=lambda r:(-int(r['citations']),r['pmid'])))
         notes=json.loads(Path(__file__).with_name('impact_notes.json').read_text())
-        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['rank'])<=100})
+        self.assertEqual(set(notes),{r['pmid'] for r in rows if int(r['rank'])<=125})
         self.assertEqual(sum(int(r['checks']) for r in rows[:100]),507)
         self.assertEqual(sum(bool(r['notices']) for r in rows[:100]),7)
         self.assertEqual({r['pmid'] for r in rows[:100] if int(r['flags'])},{'28219628'})
