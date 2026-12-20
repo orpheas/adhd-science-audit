@@ -77,7 +77,7 @@ const rankedHeadlines={
  12411225:["context", "The atomoxetine safety observations cover six weeks."],
 };
 const judgments={
- 39424632:['risk','The 97.23% baseline accuracy may include people represented in training.','Removing second scans only from the test fold leaves 70 of 174 first-scan entries with the same person listed in other folds in Table S3. After excluding ambiguous subjects, 69 of 173 remain. Actual training lists are needed to verify overlap.','PMC11489689/#Tab8'],
+ 39424632:['risk','The 97.23% baseline accuracy may include people represented in training.','Removing second scans only from the test fold leaves 70 of 174 first-scan entries with the same person listed in other folds in Table S3. After checking public run availability and excluding inconsistent records, 68 of 172 remain. Actual training lists are needed to verify overlap.','PMC11489689/#Tab8'],
  33286662:['verify','Site rows add to 797 participants while the paper reports 1,019.','The 68.6% equal-site mean reproduces. Weighting by the disputed site totals gives 66.1%. The KKI sex counts also disagree with the ADHD subtotal.','PMC7517519/#entropy-22-00893-t001'],
  33526765:['context','The adult MRI model scored 0.56 AUC on held-out data, with chance inside the interval.','The age-specific MRI-only models had test AUCs of 0.56 in adults (95% CI 0.49–0.62) and 0.64 in children (0.58–0.69). AUC describes ranking across thresholds.','PMC7851168/'],
  34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. None of 40 Table 3 F statistics reproduced under ordinary one-way ANOVA with the stated group sizes and assumed SDs. All 40 central estimates remain nominally significant. See Image forensics for assumptions.','PMC8653781/#T1'],
@@ -212,6 +212,7 @@ function findingDetail(a,p){
  add(panel,'p',why||descriptions[level]);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
+ if(p.pmid==='39424632')link(panel,'Check scan availability and accuracy arithmetic','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VOXELS.md');
  if(['39424632','33286662','33526765','34899414'].includes(p.pmid))link(panel,'Review the validation checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VALIDATION.md');
  if(p.pmid==='25721181')link(panel,'Read the corrected Table 2','https://pmc.ncbi.nlm.nih.gov/articles/PMC4718926/');
  if(p.pmid==='16116936')link(panel,'Compare the publisher abstract','https://doi.org/10.1017/S003329170500499X');

@@ -68,12 +68,17 @@ def render_images():
     <p>475 figures from 138 papers · 192 of 192 possible matches screened.
     We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
     The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <h3>Public fMRI scans · 520 first volumes checked</h3>
+    <p>All 437 NYU and 83 KKI runs had distinct first volumes. Separate scans of one person can still compromise a test of how well a model classifies new patients.</p>
+    <details><summary>What the voxel comparison can detect</summary>
+    <p>We decoded the first 3D image of each resting run. Among pairs with matching dimensions at the same site, 59 of 180 same-folder pairs exceeded 0.99 correlation on a sample grid. None of 98,407 pairs across folders exceeded it. Later time points and structural scans remain unchecked.</p></details>
     <h3>Can MRI models classify new patients?</h3>
     <section class="impact risk"><b>Possible training and test overlap · Firouzi et al.</b>
-    <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. Additional training exclusions could resolve this.</p></section>
+    <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. After removing inconsistent entries and checking public run availability, 68 of 172 still have a second run in another fold. Additional training exclusions could resolve this.</p></section>
+    <p>The 97.23% and 99.05% averages also do not fit a single five-fold evaluation with one decision per listed first scan. Different exclusions or repeated fits could change that calculation. <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VOXELS.md">See the public scan checks and fold arithmetic</a>.</p>
     <details><summary>Check all four tasks and compare two other MRI studies</summary>
-    <p>Potential overlap after removing ambiguous entries, counting each task separately</p>
-    <ul><li>Balanced groups · 43 of 132</li><li>Unbalanced groups · 69 of 173</li><li>ADHD subtypes · 43 of 103</li><li>Three classes · 69 of 173</li></ul>
+    <p>Potential overlap after excluding inconsistent records and missing public runs, counting each task separately</p>
+    <ul><li>Balanced groups · 42 of 131</li><li>Unbalanced groups · 68 of 172</li><li>ADHD subtypes · 43 of 103</li><li>Three classes · 68 of 172</li></ul>
     <p>These are reconstructions from supplementary lists. Only the actual training records could confirm which scans entered each model.</p>
     <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7517519/#entropy-22-00893-t001">Zhang et al.</a> report 1,019 participants. Site rows total 797. Their 68.6% accuracy reproduces when each site counts equally.</p>
     <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7851168/">Zhang-James et al.</a> report held-out structural MRI AUCs of 0.64 in children and 0.56 in adults. The adult confidence interval includes chance. AUC measures ranking across thresholds.</p></details>
