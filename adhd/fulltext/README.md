@@ -37,7 +37,7 @@ We detected funding markup or a relevant section in 1,212 papers, structured fun
 
 [Inventory](assets.csv) · [File checks](asset_checks.csv)
 
-- The articles contained 4,411 figure blocks. Blocks can reference multiple files. For every eighth sampled record starting at the first, we selected linked JPEG and PNG files. We decoded 218 of 543 selected images from 76 papers. No two had identical dimensions and RGBA pixels. Crops, panel reuse, rotations and other transformations were not tested.
+- The articles contained 4,411 figure blocks. Blocks can reference multiple files. For every eighth sampled record starting at the first, we selected linked JPEG and PNG files. We decoded 218 of 543 selected images from 76 papers. No two had identical dimensions and RGBA pixels. Crops, panel reuse, rotations and other transformations were outside this initial check. See the [expanded screen](IMAGING.md).
 - We selected 106 linked CSV, TSV and XLSX supplements across all included papers and read 43 files from 27 papers. They contained 19,415 nonempty rows and 10,126 formula cells. We found no exact duplicate files. In nine files 68 rows repeated an earlier row of at least three populated fields on the same sheet. Repeated measurements, labels or categories are possible. No participant-level rows are distributed.
 - The 1,812 error-typed cells were all stored as **#NULL!** without formulas in two supplements, [inhibitory control training](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703966/) and [appointment cancellation](https://pmc.ncbi.nlm.nih.gov/articles/PMC8604341/). These may represent missing values. We did not execute formulas, infer the authors' missing-data policy or reconstruct study endpoints.
 - Only 100 papers contributed readable selected assets, 91 of them from 2020–21. This limited subset cannot support a prevalence estimate for figure reuse or dataset problems.
@@ -60,7 +60,7 @@ python -m unittest discover
 python explorer.py
 ```
 
-To repeat downloads or fill gaps, use a separate working copy. A refresh can change coverage and snapshot tests. The local cache is excluded from Git. The metadata and checks are provided without republishing full papers, figure files or workbook contents.
+To repeat downloads or fill gaps, use a separate working copy. A refresh can change coverage and snapshot tests. The local cache is excluded from Git. The [image forensics follow-up](IMAGING.md) includes six CC BY figures for comparison. Full papers and workbook contents remain excluded.
 
 ```sh
 python fetch.py
