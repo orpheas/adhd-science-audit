@@ -6,6 +6,8 @@ from pathlib import Path
 from report import read
 
 credits = {
+    'PMC8653781': ('Amen, Henderson and Newberg © 2021', '4.0'),
+    'PMC11680085': ('Bogdańska-Chomczyk et al. © 2024', '4.0'),
     'PMC7306625': ('Criaud et al. © 2020', '4.0'),
     'PMC2453122': ('Ellison-Wright et al. © 2008, licensee BioMed Central Ltd.', '2.0'),
     'PMC7287276': ('Lam et al. © 2020', '4.0'),
@@ -14,6 +16,12 @@ credits = {
 }
 
 cases = [
+    (116, 'SPECT · Different uptake patterns, unresolved diagnostic accuracy', 'High',
+     'The two grids share a layout. Frontal uptake differs in the sagittal slices. These are individual examples. The authors report 100% sensitivity and specificity for a post-hoc regional analysis of 1,006 ADHD cases and 129 healthy controls. No independent test sample is described. Table 1 also conflicts with the text on age and race. The paper does not establish perfect accuracy in new patients.',
+     ['Fig. 2 · ADHD', 'Fig. 1 · Healthy control']),
+    (72, 'Rat brain · Two hemispheres in a single section', 'High',
+     'The mirror match falls on opposite sides of the same anatomical reference. The edges and staining differ. The authors use this section to show where they measured the striatum. Both boxes refer to panel A.',
+     ['Fig. 6A · Left of image', 'Fig. 6A · Right of image']),
     (15, 'Brain maps · Similar anatomy, different findings', 'Moderate',
      'The grayscale anatomy aligns after a horizontal flip at z = 10. Ellison-Wright explicitly describes a template. The red regions differ. Criaud reports left-sided activation (Table 4, peak x = −29 at z = 10), consistent with the L label. Ellison-Wright reports right-sided gray matter reduction. A shared display template is plausible. The images alone cannot establish its origin.',
      ['Fig. 2 · Middle slice, fMRI', 'Fig. 1 · Gray matter meta-analysis']),
@@ -55,11 +63,14 @@ def render_images():
     assert (len(rows), len(set(r['pmc'] for r in rows)), len(hits)) == (475,138,192)
     assert [i for i,h in enumerate(hits) if rows[int(h['left'])]['pmc'] != rows[int(h['right'])]['pmc']] == [4,15,58,156,174,188]
     out = ["""<h2>Image forensics</h2>
-    <p><strong>No convincing evidence of misleading duplication in 26 reviewed matches.</strong>
+    <p><strong>No convincing evidence of misleading duplication in 192 visually screened matches.</strong>
     One map appears in two papers with explicit credit. Counting it twice would overstate the evidence.</p>
-    <p>475 figures from 138 papers · 192 possible matches · 166 awaiting review.
-    We visually checked all 6 matches between papers and 20 within papers. No two complete images had identical pixels.
+    <p>475 figures from 138 papers · 192 of 192 possible matches screened.
+    We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
     The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <section class="impact risk"><b>Material limitation · SPECT diagnostic accuracy</b>
+    <p>The reported perfect classification has no documented independent patient test. The scan comparison below shows different activity patterns.
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md#material-limitation-in-a-spect-study">See the validation review and Table 1 recalculations</a>.</p></section>
     <p>Boxes show where similar features clustered. Confidence refers to the explanation for each match.
     Select a figure to open its source. The original images are unchanged.</p>
     <input type="checkbox" id="hideboxes"><label for="hideboxes"> Hide comparison boxes</label><div>"""]
@@ -67,8 +78,8 @@ def render_images():
         hit = hits[i]
         pair = ''.join(panel(rows[int(hit[side])],hit['box'+str(j+1)],labels[j])
                        for j,side in enumerate(('left','right')))
-        opened = ' open' if i == 15 else ''
+        opened = ' open' if i == 116 else ''
         out.append(f'<details{opened}><summary>{title}<small>{confidence} confidence · Match #{i}</small></summary><p>{note}</p><div class="pair">{pair}</div></details>')
     out.append("""</div><p>The other four matches between papers involved similar brain backgrounds or chart labels.
-    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md">See all 26 assessments, limitations and methods</a>.</p>""")
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING.md">See methods and detailed checks</a>.</p>""")
     return ''.join(out)

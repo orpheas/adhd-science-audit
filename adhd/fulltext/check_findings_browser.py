@@ -19,6 +19,7 @@ with sync_playwright() as pw:
         ('cited','19625983','match','rounding'),
         ('cited','12003449','risk','46%'),
         ('history','26321911','verify','paired t'),
+        ('current','PMC8653781','risk','100% SPECT'),
         ('current','PMC7769943','risk','opposite'),
         ('current','PMC7093768','risk','withdrawal'),
         ('trials','','risk','interval')
@@ -67,11 +68,11 @@ with sync_playwright() as pw:
     for item in page.locator("#images details summary").all():
         if not item.locator("..").evaluate("e=>e.open"):
             item.click()
-    page.wait_for_function("Array.from(document.querySelectorAll('#images img')).filter(i=>i.naturalWidth).length===8")
+    page.wait_for_function("Array.from(document.querySelectorAll('#images img')).filter(i=>i.naturalWidth).length===12")
     for width in (375,1280):
         page.set_viewport_size({"width":width,"height":750})
         assert page.evaluate("document.body.scrollWidth") <= width
-        assert page.locator("#images .mark:visible").count() == 8
+        assert page.locator("#images .mark:visible").count() == 12
     page.check("#hideboxes")
     assert not page.locator("#images .mark:visible").count()
     page.click("[data-view=reviews]")
