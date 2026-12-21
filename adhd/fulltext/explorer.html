@@ -42,11 +42,14 @@ main summary:hover{color:#08665d}
 <button data-view="trials">NICE comparisons · 1980–2017</button>
 <button data-view="current">Full texts · 2020–2025</button><button data-view="images">Image forensics</button></nav>
 <section id="images" hidden><h2>Image forensics</h2>
-    <p><strong>No convincing evidence of misleading duplication in 192 visually screened matches.</strong>
+    <p><strong>No convincing evidence of misleading duplication in 245 visually screened matches.</strong>
     One map appears in two papers with explicit credit. Counting it twice would overstate the evidence.</p>
-    <p>475 figures from 138 papers · 192 of 192 possible matches screened.
-    We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
-    The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <p>569 figures from 162 papers · 8 matches between papers and 237 within papers.
+    These include charts and diagrams. Published figures cannot authenticate raw scans or rule out manipulation.</p>
+    <details><summary>94 additional figures · What matched across papers?</summary>
+    <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
+    <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
     <h3>Five reward imaging studies · Dopamine PET and fMRI</h3><p>Only one of three regions in a PET study showed a significant change over time. The other two differed between groups at follow-up.</p>
     <details><summary>Wang · Only one of three regions showed a significant change over time.</summary><p>The abstract lists all three beside a 24% increase. Only ventral striatum changed significantly within ADHD. Caudate and putamen differed between groups at follow-up. The percentage uncertainty needs clarification. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3655054/#pone-0063023-t003">Read the paper</a></p></details>
     <details><summary>Furukawa · The right ventral interaction gives p = .086 despite a bilateral claim.</summary><p>The table marks it as a trend. Left ventral and left dorsal interactions pass .05. This concerns the difference between reward anticipation and delivery. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3935853/#pone-0089129-t002">Read the paper</a></p></details>
@@ -352,7 +355,7 @@ const judgments={
  21073458:["match", "The medication, diagnosis and motivation interaction reproduces.", "F(1,17) = 8.904 gives p = .0083. The study retained 18 matched pairs and included known responders in an unblinded design.", "PMC4754961/"],
  19755575:["context", "Symptoms improved, while the Stroop change remained uncertain.", "In 16 known responders, mean interference fell from 143.7 to 129.0 with reported p = .27. Three demographic statistics labeled t appear to use F tests.", "PMC3289412/#T2"],
  21664605:["verify", "Positive correlations below .40 conflict with the stated p < .05.", "With 12 boys a two-sided Pearson test requires a magnitude above .576. Verify the inequality for the placebo group. This leaves the separate medication contrast open.", "PMC3139835/"],
- 19281801:["verify", "Identical reaction time means conflict with a reported t of .73.", "Omission tests also disagree with the SD labels. The matching-task result crosses .05 under a literal reading. Check whether the table uses standard errors.", "PMC4721585/#T2"],
+ 19281801:["verify", "Identical reaction time means conflict with a reported t of .73.", "Omission tests also disagree with the SD labels. The matching-task result crosses .05 under a literal reading. Check whether the table uses standard errors. Four separate correlations agree with the plotted points within .01.", "PMC4721585/#T2"],
  19917597:["verify", "The overall amygdala test gives p = .0048 versus >.01 printed.", "The four-group result is stronger than printed. The ADHD versus control follow-up was reported at .05 and is sensitive to multiple comparisons.", "PMC3075433/"],
  18724253:["context", "The prefrontal follow-up used a five-voxel threshold.", "The usual whole-brain procedure required 72 voxels. Four whole-brain correlation significance labels agree with nominal calculations. The exploratory follow-up used a more permissive threshold.", "PMC3932630/#T2"],
  39418298:['risk','97.8% accuracy is for 180 matrices. Performance on new people remains unverified.','The LSTM figure gives 176/180. The paper describes 120 participants and 600 sliding-window matrices. We could not verify participant separation. The CNN panel gives 169/180 (93.9%) versus 92.0% in Table 4.','PMC11486369/#pone.0305630.g002'],

@@ -63,11 +63,14 @@ def render_images():
     assert (len(rows), len(set(r['pmc'] for r in rows)), len(hits)) == (475,138,192)
     assert [i for i,h in enumerate(hits) if rows[int(h['left'])]['pmc'] != rows[int(h['right'])]['pmc']] == [4,15,58,156,174,188]
     out = ["""<h2>Image forensics</h2>
-    <p><strong>No convincing evidence of misleading duplication in 192 visually screened matches.</strong>
+    <p><strong>No convincing evidence of misleading duplication in 245 visually screened matches.</strong>
     One map appears in two papers with explicit credit. Counting it twice would overstate the evidence.</p>
-    <p>475 figures from 138 papers · 192 of 192 possible matches screened.
-    We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
-    The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <p>569 figures from 162 papers · 8 matches between papers and 237 within papers.
+    These include charts and diagrams. Published figures cannot authenticate raw scans or rule out manipulation.</p>
+    <details><summary>94 additional figures · What matched across papers?</summary>
+    <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
+    <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
     <h3>Five reward imaging studies · Dopamine PET and fMRI</h3><p>Only one of three regions in a PET study showed a significant change over time. The other two differed between groups at follow-up.</p>
     <details><summary>Wang · Only one of three regions showed a significant change over time.</summary><p>The abstract lists all three beside a 24% increase. Only ventral striatum changed significantly within ADHD. Caudate and putamen differed between groups at follow-up. The percentage uncertainty needs clarification. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3655054/#pone-0063023-t003">Read the paper</a></p></details>
     <details><summary>Furukawa · The right ventral interaction gives p = .086 despite a bilateral claim.</summary><p>The table marks it as a trend. Left ventral and left dorsal interactions pass .05. This concerns the difference between reward anticipation and delivery. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3935853/#pone-0089129-t002">Read the paper</a></p></details>
