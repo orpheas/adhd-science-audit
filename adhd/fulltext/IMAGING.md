@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Independent samples and shared controls in six imaging reviews](IMAGING_COUNTS.md)
+
 [Second visual screen of 94 additional figures and two scatterplot reconstructions](FOLLOWUP_FIGURES.md)
 
 [Five dopamine PET and reward fMRI reviews](REWARD.md)
