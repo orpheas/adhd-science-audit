@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Four diffusion MRI studies, motion and multiple comparisons](DIFFUSION.md)
+
 [Six structural MRI studies and long-term scan availability](STRUCTURAL.md)
 
 [Seven ADHD-200 studies and the limits of diagnostic accuracy](ADHD200.md)
