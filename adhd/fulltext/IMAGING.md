@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Six structural MRI studies and long-term scan availability](STRUCTURAL.md)
+
 [Seven ADHD-200 studies and the limits of diagnostic accuracy](ADHD200.md)
 
 [Follow-up on model validation, participant counts and SPECT sample sizes](VALIDATION.md)
