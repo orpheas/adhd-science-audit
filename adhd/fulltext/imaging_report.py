@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Right caudate · Does the overlap depend on individual papers?</h3>
+    <p><strong>Removing either Yang or Tamboer eliminated local overlap in our reanalysis.</strong> The other 34 single-paper omissions retained nearby overlap. McGrath and Stoodley described the original ADHD and dyslexia finding as exploratory.</p>
+    <details><summary>Compare the 40 map fits · 14 nearby voxels fell to zero</summary>
+    <p>We counted locations within 10 mm of the reported peak that met the uncorrected p &lt; .005 cutoff in both maps.</p>
+    <ul><li>All studies · 14 voxels</li><li>Without Yang’s ADHD paper · 0</li><li>Without Tamboer’s dyslexia paper · 0</li><li>Without both comparisons sharing controls · 14</li><li>Brain-volume-adjusted subset · 14</li></ul>
+    <p>This measures sensitivity to individual publications. We did not reproduce the authors’ corrected conjunction test. <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CAUDATE.md">Read the methods and download the results</a></p></details>
     <details><summary>Journal supplements · 51 coordinate blocks and 98 imaging rows checked</summary>
     <p>Two sample counts in Samea’s supplement conflict with primary reports. Ercan’s 301 participants include 100 controls. Yang reports 57 controls where the supplement lists 22. We could not verify which numbers entered the software.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING_INPUTS.md">See the source comparisons and right caudate calculations</a></p></details>
