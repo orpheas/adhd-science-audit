@@ -114,6 +114,7 @@ with sync_playwright() as pw:
     page.wait_for_selector("#images .mark")
     assert "Removing either Yang or Tamboer" in page.inner_text("#images")
     assert page.locator('#images a[href*="CAUDATE.md"]').count()==1
+    assert page.locator('#images a[href*="CAUDATE_EXTENT.md"]').count()==1
     assert "51 coordinate blocks" in page.inner_text("#images")
     assert page.locator('#images a[href*="IMAGING_INPUTS.md"]').count()==1
     assert "569 figures from 162 papers" in page.inner_text("#images")

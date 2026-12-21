@@ -72,7 +72,11 @@ def render_images():
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
     <h3>Right caudate · Does the overlap depend on individual papers?</h3>
-    <p><strong>Removing either Yang or Tamboer eliminated local overlap in our reanalysis.</strong> The other 34 single-paper omissions retained nearby overlap. McGrath and Stoodley described the original ADHD and dyslexia finding as exploratory.</p>
+    <p><strong>Removing either Yang or Tamboer eliminated local overlap in our reanalysis.</strong> The planned cutoff left one isolated voxel. Only the relaxed cutoff produced a qualifying cluster of 14 voxels, retained in the other 34 omissions. McGrath and Stoodley described the original ADHD and dyslexia finding as exploratory.</p>
+    <details><summary>How closely did the maps match 23 published peaks?</summary>
+    <p>At p &lt; .001, 22 of 23 peaks were within 2 mm of a voxel that passed in the corresponding map. Requiring a connected region of at least seven voxels left 17 of 23. Five regions were smaller and one peak lay outside our brain mask.</p>
+    <p>We interpreted the paper’s minimum size of 50 as mm³ based on its tables. Our overlap counts use uncorrected maps. They cannot establish corrected significance or authenticate scans.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CAUDATE_EXTENT.md">See the cluster checks and all peak comparisons</a></details>
     <details><summary>Compare the 40 map fits · 14 nearby voxels fell to zero</summary>
     <p>We counted locations within 10 mm of the reported peak that met the uncorrected p &lt; .005 cutoff in both maps.</p>
     <ul><li>All studies · 14 voxels</li><li>Without Yang’s ADHD paper · 0</li><li>Without Tamboer’s dyslexia paper · 0</li><li>Without both comparisons sharing controls · 14</li><li>Brain-volume-adjusted subset · 14</li></ul>
