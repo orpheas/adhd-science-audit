@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Five resting-state fMRI studies and motion checks](RESTING.md)
+
 [Four diffusion MRI studies, motion and multiple comparisons](DIFFUSION.md)
 
 [Six structural MRI studies and long-term scan availability](STRUCTURAL.md)
