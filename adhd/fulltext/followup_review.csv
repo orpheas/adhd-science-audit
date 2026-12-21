@@ -1,0 +1,54 @@
+index,visual_explanation
+0,Shared cortical surface with different blue and orange overlays
+1,Same viewing angles with different connectivity and regional homogeneity patterns
+2,ROC axes and legends repeat across panels with different curves
+3,Same slice series with different activations
+4,Fold comparisons use same slice with differing overlays
+5,Repeated signal in resampling illustration
+6,Bilateral arrangement of corresponding surface views
+7,Common plot grid and legend with different performance curves
+8,Across papers slice 10 anatomy aligns after reflection but overlays differ
+9,Shared feature categories with differing magnitudes
+10,Parallel medication conditions with different overlays
+11,Common anatomical background across inhibition contrasts
+12,Reward panels use common anatomy with differing signal
+13,Shared legends for different scatterplots
+14,Same slice positions for inhibition failure and success
+15,Similar variability plot axes with different points
+16,Common white matter skeleton and differing highlighted regions
+17,Repeated task sequence in diagram
+18,Across papers slice 10 anatomy aligns after reflection but overlays differ
+19,Repeated PET condition labels
+20,Common trial components under different cues
+21,Grid of site distributions
+22,Similar feature selection plot axes with different curves
+23,Brain network geometry with different edges
+24,Paired seed views for opposite sides
+25,Paired hypothetical distribution diagrams
+26,Adjacent slices in a scan montage
+27,Sex-stratified scatterplots with different points
+28,Repeated bars and category labels in comparison chart
+29,Group labels and brackets in bar charts with different values
+30,Shared scale for two symptom scatterplots with different points
+31,Repeated training and testing pipeline elements
+32,Multiple tract views with common anatomical background
+33,Repeated boxes and axes in group comparison grid
+34,Same anatomy and skeleton at different locations
+35,ADHD subset plotted separately alongside full sample
+36,Same probability legend across figures
+37,Repeated condition panels in pairwise contrast grid
+38,Repeated connection direction labels
+39,Similar bar chart layout and brackets with different heights
+40,Multiple tract views using shared anatomical background
+41,Repeated symptom axis label
+42,Same observations displayed with different classifiers
+43,Shared performance scale
+44,Bar categories with distinct error bars
+45,Shared diagnostic group labels and legend
+46,Matched slice views with differing treatment contrasts
+47,Same slice background with differing colored regions
+48,Parallel flowchart structure
+49,Repeated feature count axes with different curves
+50,Same network categories in radar plots with different profiles
+51,Shared groups in neighboring dot plots
+52,Repeated stimulus timing diagram components

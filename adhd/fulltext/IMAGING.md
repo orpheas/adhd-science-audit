@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Second visual screen of 94 additional figures and two scatterplot reconstructions](FOLLOWUP_FIGURES.md)
+
 [Five dopamine PET and reward fMRI reviews](REWARD.md)
 
 [Seven task fMRI reviews on medication, attention and emotion](TASK_FMRI.md)
