@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Five dopamine PET and reward fMRI reviews](REWARD.md)
+
 [Seven task fMRI reviews on medication, attention and emotion](TASK_FMRI.md)
 
 [Five resting-state fMRI studies and motion checks](RESTING.md)
