@@ -68,6 +68,16 @@ def render_images():
     <p>475 figures from 138 papers · 192 of 192 possible matches screened.
     We checked 6 matches between papers and 186 within papers using contact sheets and selected full-size figures. No two complete images had identical pixels.
     The screen includes charts and diagrams. It cannot authenticate raw scans or rule out manipulation.</p>
+    <h3>Four fMRI studies · What the accuracy figures mean</h3>
+    <details><summary>Alves · 97.8% on matrices, unclear performance on new people</summary>
+    <p>The main result is 176 correct out of 180 matrices. The authors created multiple windows per person. We could not verify separation by participant. The CNN figure gives 93.9% versus 92.0% in the table.</p></details>
+    <details><summary>Wang · Three demographic p-values need clarification</summary>
+    <p>All three match tests using percentages as counts out of 100. The paper reports groups of 373 and 402. All three comparisons remain significant when recalculated.</p></details>
+    <details><summary>Sun · Which group does 82.1% sensitivity describe?</summary>
+    <p>The figures fit 23 of 28 controls and 35 of 40 ADHD cases classified correctly. That makes 82.1% the rate for controls.</p></details>
+    <details><summary>Rezaei · Accuracy falls four points in the authors’ follow-up</summary>
+    <p>Training-only feature selection gave 74.2% accuracy. Prefer this estimate over the headline 78.2% when discussing internal validation.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING_METRICS.md">Read the four reviews and source calculations</a></p>
     <h3>Public fMRI scans · 520 first volumes checked</h3>
     <p>All 437 NYU and 83 KKI runs had distinct first volumes. Separate scans of one person can still compromise a test of how well a model classifies new patients.</p>
     <details><summary>What the voxel comparison can detect</summary>
@@ -76,6 +86,8 @@ def render_images():
     <section class="impact risk"><b>Possible training and test overlap · Firouzi et al.</b>
     <p>The authors report <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11489689/#Tab8">97.23% baseline accuracy</a> for ADHD versus typical development. Removing second scans only from testing leaves 70 of 174 first scans linked to a person listed in another fold. After removing inconsistent entries and checking public run availability, 68 of 172 still have a second run in another fold. Additional training exclusions could resolve this.</p></section>
     <p>The 97.23% and 99.05% averages also do not fit a single five-fold evaluation with one decision per listed first scan. Different exclusions or repeated fits could change that calculation. <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/VOXELS.md">See the public scan checks and fold arithmetic</a>.</p>
+    <details><summary>Could recognizing repeats alone explain 97.23%?</summary>
+    <p>Even perfect recognition of all possible repeats would require about 95.4% accuracy on the remaining entries to reach 97.23%. This hypothetical calculation uses the original fold lists and equally weighted fold scores. It cannot establish accuracy on new patients.</p></details>
     <section class="impact context"><b>Study labels · Accuracy fell 15.7 percentage points in our test</b>
     <p>We classified the same 172 test scans by copying the label of the most similar training image. The published model uses a different method. These results cannot correct its reported accuracy.</p>
     <p>Repeat participants allowed · <strong>69.8%</strong> (120 correct)<br>
