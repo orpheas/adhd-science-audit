@@ -8,7 +8,7 @@ We checked six reviews with 45–794 citations in the repository snapshot. Four 
 
 **The 763 controls in the abstract include at least 24 repeat entries.** The 24 ADHD comparison rows from 22 papers sum to 898 cases and 763 controls. Reference 84 lists 33 untreated and 20 treated ADHD participants, each compared with 24 controls. The [primary report by Villemonteix et al.](https://pubmed.ncbi.nlm.nih.gov/25934396/) describes one group of 24 controls and 77 people in total. The two rows therefore represent 101 entries from 77 people.
 
-Removing just that repeat leaves **at most 739 distinct controls and 1,637 people** across these ADHD rows. Other overlap remains possible. The authors screened for overlapping samples and used an option limiting the contribution of any one experiment. The available table does not show how the two contrasts were grouped in the software. An analysis of the input coordinate files would be needed to assess weighting.
+Removing just that repeat leaves **at most 739 distinct controls and 1,637 people** across these ADHD rows. Other overlap remains possible. The authors screened for overlapping samples and used an option limiting the contribution of any one experiment. The [supplement check](IMAGING_INPUTS.md) found two separate coordinate blocks. Both were excluded from a sensitivity analysis that retained the right caudate peak.
 
 The right caudate overlap between ADHD and dyslexia emerged only with the authors’ more lenient post hoc input threshold (.005 versus .001). They described it as hypothesis-generating. The conjunction itself had a separate false discovery rate correction.
 
@@ -39,7 +39,7 @@ The authors explicitly describe combining maps from overlapping samples and repo
 
 ## [Samea et al. · 96 studies, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7966818/#T1)
 
-**One directional count conflicts with the methods.** The 92 task fMRI, six resting fMRI and 32 structural experiments sum to 130. The paper describes 1,914 unique participants. Archived Table 1 row 6 lists only one experiment for ADHD greater than control across functional MRI, despite 38 for task fMRI alone in row 9 and a stated minimum of 17. If the two directions partition the 98 functional experiments, subtracting 57 would give 41. This is a possible explanation, not a verified correction. Check the original analysis files and typesetting.
+**One directional count conflicts with the methods.** The 92 task fMRI, six resting fMRI and 32 structural experiments sum to 130. The paper describes 1,914 unique participants. Archived Table 1 row 6 lists only one experiment for ADHD greater than control across functional MRI, despite 38 for task fMRI alone in row 9 and a stated minimum of 17. If the two directions partition the 98 functional experiments, subtracting 57 would give 41. This is a possible explanation, not a verified correction. The [journal supplement check](IMAGING_INPUTS.md) found 43 functional rows in this direction and two sample-size discrepancies. The exact experiment count remains unresolved.
 
 The overall result remains nonsignificant under both reported methods (.170 and .129). For inhibitory control in the control-greater direction, .040 and .052 fall on opposite sides of .05. This limits confidence in the narrower finding.
 

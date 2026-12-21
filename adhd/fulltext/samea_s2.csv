@@ -1,0 +1,99 @@
+row,ref,paper,modality,adhd,controls,directions
+4,11,Alonso et al.11 2014,rest,23,23,CON>ADHD ADHD>CON
+5,12,An et al.12 2013,rest,19,23,CON>ADHD ADHD>CON
+6,13,Cao et al.13 2006,rest,29,27,CON>ADHD ADHD>CON
+7,14,Martino et al.14 2013,rest,45,50,CON>ADHD ADHD>CON
+8,15,Tian et al.15 2008,rest,12,12,ADHD>CON
+9,16,Zang et al.16 2006,rest,13,12,CON>ADHD ADHD>CON
+11,17,Baraet et al.17 2011,task,20,38,CON>ADHD
+12,18,Bédard et al.18 2014,task,24,21,ADHD>CON
+13,19,Bollmann et al.19 2017,task,12,14,CON>ADHD
+14,20,Booth et al.20 2005,task,12,12,CON>ADHD
+15,21,Cao et al.21 2008,task,12,13,CON>ADHD
+16,22,Cerullo et al.22 2009,task,10,13,CON>ADHD ADHD>CON
+17,23,Chou et al.23 2015,task,25,20,CON>ADHD
+18,24,Christakou et al.24 2013,task,20,20,CON>ADHD ADHD>CON
+19,25,Durston et al.25 2006,task,41,41,CON>ADHD
+20,26,Durston et al.26 2007,task,12,12,CON>ADHD
+21,27,Ercan et al.27 2016,task,301,100,ADHD>CON
+22,28,Fan et al.28 2014,task,25,23,CON>ADHD ADHD>CON
+23,29,Finger et al.29 2008,task,14,14,ADHD>CON
+24,30,Hart et al.30 2014,task,20,20,CON>ADHD
+25,31,Hart et al.31 2014,task,30,30,CON>ADHD ADHD>CON
+26,32,Hauser et al.32 2014,task,20,20,CON>ADHD ADHD>CON
+27,33,Hwang et al.33 2015,task,26,35,CON>ADHD ADHD>CON
+28,34,Iannaccone et al.34 2015,task,18,18,CON>ADHD ADHD>CON
+29,35,Janssen et al.35 2015,task,21,17,CON>ADHD ADHD>CON
+30,36,Kohls et al.36 2014,task,16,17,CON>ADHD ADHD>CON
+31,37,Konrad et al.37 2006,task,16,16,CON>ADHD ADHD>CON
+32,38,Krauel et al.38 2007,task,12,12,CON>ADHD ADHD>CON
+33,39,Li et al.39 2014,task,33,27,ADHD>CON
+34,40,Ma et al.40 2012,task,15,15,ADHD>CON
+35,41,Ma et al.41 2015,task,25,33,ADHD>CON
+36,42,Massat et al.42 2012,task,19,14,CON>ADHD
+37,43,Massat et al.43 2016,task,18,19,ADHD>CON
+38,44,Metin et al.44 2017,task,19,16,CON>ADHD ADHD>CON
+39,45,Mostofsky et al.45 2006,task,11,11,CON>ADHD
+40,46,Norman et al.46 2017,task,20,20,CON>ADHD ADHD>CON
+41,47,Norman et al.47 2017,task,26,20,CON>ADHD
+42,48,Norman et al.482018,task,16,20,CON>ADHD
+43,49,O’Conaill et al.49 2015,task,19,21,CON>ADHD ADHD>CON
+44,50,Orinstein et al.50 2014,task,18,20,ADHD>CON
+45,51,Passarotti et al.51 2010,task,14,19,CON>ADHD ADHD>CON
+46,52,Passarotti et al.52 2010,task,15,14,CON>ADHD ADHD>CON
+47,53,Passarotti et al.53 2010,task,11,15,CON>ADHD ADHD>CON
+48,54,Poissant et al.54 2016,task,23,21,CON>ADHD
+49,55,Posner et al.55 2011,task,15,15,ADHD>CON
+50,56,Posner et al.56 2011,task,15,15,CON>ADHD
+51,57,Rubia et al.57 2005,task,16,22,CON>ADHD
+52,58,Rubia et al.58 2008,task,20,20,CON>ADHD
+53,59,Rubia et al.59 2009,task,18,16,CON>ADHD ADHD>CON
+54,60,Rubia et al.60 2009,task,20,20,CON>ADHD
+55,61,Rubia et al.61 2009,task,10,10,CON>ADHD
+56,62,Rubia et al.62 2010,task,14,20,CON>ADHD
+57,63,Rubia et al.63 2010,task,18/12,20/20,CON>ADHD
+58,64,Rubia et al.64 2011,task,18,20,CON>ADHD
+59,65,Schwarz et al.65 2015,task,11,11,ADHD>CON
+60,66,Sheridan et al.66 2007,task,10,10,CON>ADHD
+61,67,Silk et al.67 2008,task,12,12,CON>ADHD
+62,68,Siniatchkin et al.68 2012,task,17,14,CON>ADHD
+63,69,Smith et al.692006,task,19,27,CON>ADHD
+64,70,Smith et al.70 2008,task,21,17,CON>ADHD
+65,71,Spinelli et al.71 2011,task,13,17,ADHD>CON
+66,72,Spinelli et al.72 2011,task,13,17,ADHD>CON
+67,73,Stevens et al.732017,task,22,63,CON>ADHD ADHD>CON
+68,74,Tamm et al.74 2004,task,10,12,CON>ADHD ADHD>CON
+69,75,Tamm et al.75 2006,task,14,12,CON>ADHD
+70,76,Tamm et al.76 2012,task,12,10,CON>ADHD
+71,77,Tegelbeckers et al.77 2015,task,19,19,ADHD>CON
+72,78,Vance et al.78 2007,task,12,12,CON>ADHD
+73,79,van Ewijka et al.792015,task,109,103,ADHD>CON
+74,80,van Rooij et al.802015,task,185,111,CON>ADHD
+75,81,Vetter et al.812018,task,25,25,ADHD>CON
+76,82,Vloet et al.82 2010,task,14,14,CON>ADHD
+77,83,von Rhein et al.832015,task,150,108,ADHD>CON
+78,84,Wang et al.84 2013,task,28,31,CON>ADHD ADHD>CON
+80,85,Bonath et al.85 2016,VBM,18,18,CON>ADHD
+81,86,Bralten et al.862016,VBM,307,196,CON>ADHD
+82,87,Breiber et al.87 2007,VBM,15,15,CON>ADHD ADHD>CON
+83,88,Carmona et al.88 2005,VBM,25,25,CON>ADHD
+84,89,He et al.89 2015,VBM,37,35,CON>ADHD
+85,90,Hoekzema et al.90 2012,VBM,43,41,CON>ADHD
+86,34,Iannaccone et al.34 2015,VBM,18,18,CON>ADHD ADHD>CON
+87,91,Kappel et al.91 2015,VBM,14,10,CON>ADHD ADHD>CON
+88,92,Kaya et al.922016,VBM,19,18,ADHD>CON
+89,93,Kobel et al.93 2010,VBM,14,12,CON>ADHD
+90,94,Kumar et al.94 2017,VBM,18,18,CON>ADHD
+91,95,Lim et al.95 2013,VBM,29,29,CON>ADHD
+92,96,Lim et al.96 2015,VBM,44,33,CON>ADHD
+93,43,Massat et al.43 2016,VBM,18,19,CON>ADHD
+94,97,McAlonan et al.97 2007,VBM,28,31,CON>ADHD
+95,98,Overmeyer et al.98 2001,VBM,18,16,CON>ADHD
+96,99,Qiu et al.99 2011,VBM,15,15,CON>ADHD
+97,100,Ramesh et al.1002013,VBM,15,15,CON>ADHD ADHD>CON
+98,101,Sasayama et al.101 2010,VBM,18,17,CON>ADHD
+99,102,Shimada et al.102 2017,VBM,17,15,CON>ADHD
+100,103,Stevens et al.103 2012,VBM,24,24,CON>ADHD
+101,104,Villemonteix et al.104 2015,VBM,33,24,CON>ADHD
+102,105,Wang et al.105 2007,VBM,20,12,CON>ADHD ADHD>CON
+103,106,Yang et al.106 2008,VBM,57,22,CON>ADHD

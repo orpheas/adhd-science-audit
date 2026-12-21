@@ -1,0 +1,52 @@
+file,block,excel_row,source,cases,controls,subjects,volume_subset,foci,nearest,distance_mm
+4,Brieber2007,8,Brieber et al. 2007,15,15,15,yes,6,-13.0 -27.0 40.0,56.868
+4,Van Wingen 2013,25,Van Wingen et al. 2013,14,15,14,yes,2,-2.0 -15.0 5.0,31.528
+4,Kaya et al 2018,15,Kaya et al. 2018,19,18,18,no,7,-17.0 12.0 58.0,56.859
+4,Iannaccone et al. 2015,11,Iannaccone et al. 2015,20,20,18,yes,2,21.0 -42.0 54.0,73.301
+4,Kappel et al. 2015 children,14,Kappel et al. 2015 (children),14,10,10,no,4,-12.0 41.0 -18.0,43.463
+5,Silani et al 2005,42,Silani et al. 2005,32,32,32,no,1,-60.0 -60.0 5.0,101.907
+5,Kronbichler et al,40,Kronbichler et al. 2008,13,15,13,yes,8,12.0 51.0 5.0,37.175
+5,Vickenbosch et al 2005,46,Vinckenbosch et al. 2005,13,10,10,yes,1,16.0 -18.0 67.0,67.387
+5,Tamboer et al 2015,45,Tamboer et al. 2015,37,57,37,yes,3,50.0 -7.0 -12.0,49.406
+5,Yang et al 2016,48,Yang et al. 2016,9,14,9,yes,3,42.0 9.0 -40.0,57.905
+6,"Brambati, 2004: Normals > Familial Dyslexic Patients, Gray Matter",31,Brambati et al. 2004,10,11,10,yes,9,40.27 -18.87 16.77,45.537
+6,"Brown, 2001: Normals - Dyslexics, Gray Matter",32,Brown et al. 2001,16,14,14,no,8,-12.0 26.0 -8.0,29.732
+6,"Eckert, 2005: Normals > Dyslexia Patients, Gray Matter Volume",33,Eckert et al. 2005,13,13,13,yes,5,-23.0 11.0 -2.0,34.612
+6,Hoeft et al 2007,38,Hoeft et al. 2007,19,19,19,yes,6,-21.36 4.62 18.85,34.484
+6,Kronbichler ,40,Kronbichler et al. 2008,13,15,13,yes,11,48.0 -40.0 27.0,68.71
+6,"Silani, 2005: Controls > Dyslexia Patients, Gray Matter Density",42,Silani et al. 2005,32,32,32,no,1,-56.0 -51.0 2.0,92.828
+6,"Steinbrink, 2008: Normals > Dyslexia, Gray Matter Density",44,Steinbrink et al. 2008,8,8,8,yes,2,61.0 -38.0 10.0,72.863
+6,Siok MNI C>Dys gray matter,43,Siok et al. 2008,16,16,16,yes,3,-33.0 18.0 10.0,43.232
+6,Vickenbosch 2005,46,Vinckenbosch et al. 2005,13,10,10,yes,1,-61.0 -10.0 -38.0,87.937
+6,Jednorog et al 2014,39,Jednorog et al. 2015,130,106,106,yes,1,-5.0 -20.0 5.0,37.283
+6,Evans et al 2013 male adults,34,Evans et al. 2013 (male adults),14,14,14,yes,2,38.38 -29.6 36.53,59.332
+6,Evans et al 2013: female adults,35,Evans et al. 2013 (female adults),13,13,13,yes,2,8.08 -30.99 65.84,73.302
+6,Evans et al 2013: male children,36,Evans et al. 2013 (male children),15,15,15,yes,1,-44.44 -48.91 30.07,86.072
+6,Evans et al 2013: female children,37,Evans et al. 2013 (female children),17,17,17,yes,3,36.36 -18.54 42.55,54.29
+6,Tamboer et al 2015,45,Tamboer et al. 2015,37,57,37,yes,8,10.0 14.0 8.0,0.0
+6,Xia et al. 2016,47,Xia et al. 2016,24,24,24,no,3,-27.0 18.0 43.0,51.088
+6,Liu et al 2013,41,Liu et al. 2013,18,18,18,yes,8,6.0 53.0 -22.0,49.366
+6,Yang et al 2016,48,Yang et al. 2016,9,14,9,yes,7,25.0 12.0 60.0,54.157
+7,Ahrendts 2010 VBM GM,5,Ahrendts et al. 2010,31,31,31,yes,2,10.0 -91.0 27.0,106.705
+7,Brieber2007 GM,8,Brieber et al. 2007,15,15,15,yes,9,17.0 7.0 14.0,11.576
+7,Carmona et al 2005 GM,9,Carmona et al. 2005,25,25,25,yes,17,19.0 27.0 -17.0,29.58
+7,Kobel et al 2010 GM,16,Kobel et al. 2010,14,12,12,yes,1,55.0 -3.13 -10.82,51.697
+7,Lim et al 2013,18,Lim et al. 2013,29,29,29,no,6,48.0 15.0 19.0,39.573
+7,McAlonan et al 2007 GM,19,McAlonan et al. 2007,28,31,28,yes,8,22.53 -7.6 3.0,25.467
+7,Overmeyer et al 2001 ,22,Overmeyer et al. 2001,18,16,16,yes,9,26.69 13.04 -4.35,20.785
+7,Sasayama et al 2010 - controlling for ODD and CD GM,24,Sasayama et al. 2010,18,17,17,yes,12,10.0 34.0 -26.0,39.446
+7,Van Wingen et al 2013,25,Van Wingen et al. 2013,14,15,14,yes,2,26.0 2.0 7.0,20.025
+7,Yang et al 2007 GM,28,Yang et al. 2007,57,57,57,yes,6,10.0 12.0 7.0,2.236
+7,Bonath et al 2016,6,Bonath et al. 2016,18,18,18,yes,12,-5.0 38.0 11.0,28.46
+7,Bralten et al 2015,7,Bralten et al. 2015,307,196,196,no,5,2.0 22.0 -2.0,15.1
+7,He et al 2015,10,He et al. 2015,37,35,35,yes,4,-3.0 42.0 3.0,31.273
+7,Roman-Urrestarazu et al 2015,23,Roman-Urrestarazu et al. 2015,49,34,21,no,2,16.0 -32.0 42.0,57.515
+7,Villemonteix et al 2015 TD v never medicated ADHD,26,Villemonteix et al. 2015 (med naïve group),33,24,24,no,2,36.0 3.0 -12.0,34.598
+7,Villemonteix et al 2015 TD v medicated ADHD,27,Villemonteix et al. 2015 (med group),20,24,20,no,2,53.0 3.0 27.0,48.28
+7,Kumar et al 2017 TD v unmedicated ADHD,17,Kumar et al. 2017,18,18,18,yes,4,-30.0 19.0 43.0,53.385
+7,Almeida Montes et al. 2010,20,Montes et al. 2010,20,20,20,no,2,18.0 6.0 22.0,18.0
+7,Moreno-Alcazar et al. 2016,21,Moreno-Alcazar et al. 2016,44,44,44,no,3,6.0 18.0 -14.0,22.716
+7,Iannaccone et al. 2015,11,Iannaccone et al. 2015,20,20,18,yes,3,14.0 50.0 17.0,37.323
+7,Johnston et al. 2014,12,Johnston et al. 2014,34,34,34,no,12,25.5 7.5 6.0,16.926
+7,Kappel et al 2015 adults,13,Kappel et al. 2015 (adults),16,20,16,no,4,23.0 -33.0 6.0,48.806
+7,Kappel et al 2015 children,14,Kappel et al. 2015 (children),14,10,10,no,1,48.0 -23.0 9.0,53.047

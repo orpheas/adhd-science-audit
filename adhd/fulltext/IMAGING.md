@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Follow-up on analysis inputs, shared controls and journal supplements](IMAGING_INPUTS.md)
+
 [Independent samples and shared controls in six imaging reviews](IMAGING_COUNTS.md)
 
 [Second visual screen of 94 additional figures and two scatterplot reconstructions](FOLLOWUP_FIGURES.md)
