@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Cluster sizes and comparison with all 23 published reduced gray matter peaks](CAUDATE_EXTENT.md)
+
 [Right caudate overlap after 36 individual publication omissions](CAUDATE.md)
 
 [Follow-up on analysis inputs, shared controls and journal supplements](IMAGING_INPUTS.md)
