@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Right caudate overlap after 36 individual publication omissions](CAUDATE.md)
+
 [Follow-up on analysis inputs, shared controls and journal supplements](IMAGING_INPUTS.md)
 
 [Independent samples and shared controls in six imaging reviews](IMAGING_COUNTS.md)

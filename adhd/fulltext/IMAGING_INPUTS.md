@@ -21,7 +21,7 @@ We measured Euclidean distance in millimeters from each block’s closest focus 
 | ADHD (7) | Yang | 2.24 mm | Brieber, 11.58 mm |
 | Dyslexia (6) | Tamboer | 0 mm | Brown, 29.73 mm |
 
-The two Villemonteix blocks were at least 34.6 mm away at displayed precision. Both Yang and Tamboer remained eligible for the brain-volume sensitivity analysis. Dropping each separately would test a different question about dependence on the closest studies. Distance alone cannot determine statistical influence. We did not refit the spatial models.
+The two Villemonteix blocks were at least 34.6 mm away at displayed precision. Both Yang and Tamboer remained eligible for the brain-volume sensitivity analysis. [The follow-up analysis](CAUDATE.md) found that local overlap disappeared when either was dropped separately. Distance alone cannot determine statistical influence. The follow-up used independent NiMARE fits without reproducing the original corrected conjunction test.
 
 ### Sample sizes for spatial smoothing
 
