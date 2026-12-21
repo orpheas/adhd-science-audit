@@ -48,4 +48,4 @@ These discrepancies concern published sample descriptions. We cannot infer which
 
 ## Reproduction
 
-Run `python imaging_inputs.py` and `python -m unittest test_imaging_inputs` with the frozen CSVs. To regenerate, place the [McGrath supplements](https://pmc.ncbi.nlm.nih.gov/articles/PMC6873566/#supplementary-materials1) and Samea DOCX at the paths in [the source hashes](imaging_inputs.sha256). Verify with `sha256sum -c imaging_inputs.sha256`, then use `python imaging_inputs.py --extract` with openpyxl and python-docx. We linked coordinate blocks by author and subgroup in file order. Spreadsheet row numbers are one-based.
+Run `python imaging_inputs.py` and `python -m unittest test_imaging_inputs` with the frozen CSVs. To regenerate, place the [McGrath supplements](https://pmc.ncbi.nlm.nih.gov/articles/PMC6873566/) and Samea DOCX at the paths in [the source hashes](imaging_inputs.sha256). Verify with `sha256sum -c imaging_inputs.sha256`, then use `python imaging_inputs.py --extract` with openpyxl and python-docx. We linked coordinate blocks by author and subgroup in file order. Spreadsheet row numbers are one-based.

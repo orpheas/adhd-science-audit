@@ -112,6 +112,8 @@ with sync_playwright() as pw:
     assert page.locator('main .impact a[href*="PMC4718926"]').count() == 1
     page.click("[data-view=images]")
     page.wait_for_selector("#images .mark")
+    assert "51 coordinate blocks" in page.inner_text("#images")
+    assert page.locator('#images a[href*="IMAGING_INPUTS.md"]').count()==1
     assert "569 figures from 162 papers" in page.inner_text("#images")
     assert "245 visually screened" in page.inner_text("#images")
     assert page.locator('#images a[href*="FOLLOWUP_FIGURES.md"]').count()==1
