@@ -1,5 +1,6 @@
 # Can ADHD imaging models classify new patients?
 
+[Four additional classification reviews and a repeat-scan sensitivity check](IMAGING_METRICS.md)
 [Follow-up using public scan data and fold arithmetic](VOXELS.md)
 ## Firouzi et al. (2024) · Potential train/test overlap
 
