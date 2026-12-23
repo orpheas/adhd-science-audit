@@ -73,6 +73,11 @@ def render_images():
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
     <h3>Right caudate · Does the overlap depend on individual papers?</h3>
     <p><strong>Removing either Yang or Tamboer eliminated local overlap in our reanalysis.</strong> The planned cutoff left one isolated voxel. Only the relaxed cutoff produced a qualifying cluster of 14 voxels, retained in the other 34 omissions. McGrath and Stoodley described the original ADHD and dyslexia finding as exploratory.</p>
+    <p><strong>Even removing one coordinate was enough.</strong> The dyslexia coordinate at the shared location came from a group difference that failed correction for multiple comparisons.</p>
+    <details><summary>What did the original studies show?</summary>
+    <p>Keeping all studies but dropping either the Tamboer coordinate or the closest Yang coordinate reduced nearby overlap from 14 voxels to zero. The review allowed different statistical thresholds across studies.</p>
+    <p>All 11 Tamboer coordinates matched Table 2. The significant correlation cited by the review concerned behavior within the dyslexia group. It cannot establish a difference between groups.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CAUDATE_FOCUS.md">Check the source table and single-coordinate tests</a></details>
     <details><summary>How closely did the maps match 23 published peaks?</summary>
     <p>At p &lt; .001, 22 of 23 peaks were within 2 mm of a voxel that passed in the corresponding map. Requiring a connected region of at least seven voxels left 17 of 23. Five regions were smaller and one peak lay outside our brain mask.</p>
     <p>We interpreted the paper’s minimum size of 50 as mm³ based on its tables. Our overlap counts use uncorrected maps. They cannot establish corrected significance or authenticate scans.</p>
