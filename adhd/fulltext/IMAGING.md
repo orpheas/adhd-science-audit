@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[MRI figure and reported peak locations](ROMAN_FIGURE.md) · [Reuse in later reviews](ROMAN_REVIEWS.md)
+
 [Published caudate coordinates compared with three atlases](ROMAN_ATLAS.md)
 
 [All 23 reduced gray matter locations after individual study omissions](PEAK_OMISSIONS.md)
