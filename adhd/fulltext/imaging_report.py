@@ -71,6 +71,15 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Two published caudate coordinates need verification</h3>
+    <p><strong>Three atlases place both points outside the caudate.</strong> Roman-Urrestarazu and colleagues described two MRI findings as caudate changes. The nearest atlas caudate was at least 14 mm from the left point and 20 mm from the right.</p>
+    <details><summary>Why this matters for the later ADHD review</summary>
+    <p>The review copied the coordinates accurately. It labeled a nearby result as right cingulate. Removing this paper left the nearest qualifying cluster 30 mm from that result. Original maps would help resolve the discrepancy.</p>
+    <p>This concerns a different location from the ADHD–dyslexia overlap. All three atlases place that overlap in the right caudate.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ROMAN_ATLAS.md">Compare the atlas labels and sample sizes</a></details>
+    <h3>How stable were the 23 reported locations?</h3>
+    <p>Our initial maps matched 11 of 12 dyslexia locations and 6 of 11 ADHD locations. Removing Tamboer lost six dyslexia matches and added one. No single ADHD paper removal lost more than two matches.</p>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/PEAK_OMISSIONS.md">See which papers affected each location</a></p>
     <h3>Right caudate · Does the overlap depend on individual papers?</h3>
     <p><strong>Removing either Yang or Tamboer eliminated local overlap in our reanalysis.</strong> The planned cutoff left one isolated voxel. Only the relaxed cutoff produced a qualifying cluster of 14 voxels, retained in the other 34 omissions. McGrath and Stoodley described the original ADHD and dyslexia finding as exploratory.</p>
     <p><strong>Even removing one coordinate was enough.</strong> The dyslexia coordinate at the shared location came from a group difference that failed correction for multiple comparisons.</p>
