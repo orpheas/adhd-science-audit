@@ -1,5 +1,7 @@
 # Does the right caudate overlap depend on individual studies?
 
+[Single-coordinate tests and source table verification](CAUDATE_FOCUS.md)
+
 [Follow-up with cluster filtering and the stricter cutoff](CAUDATE_EXTENT.md)
 
 **Yes, in this independent sensitivity analysis.** We rebuilt the two reduced gray matter maps from [McGrath and Stoodley’s published coordinates](https://pmc.ncbi.nlm.nih.gov/articles/PMC6873566/). Removing either the Yang ADHD paper or the Tamboer dyslexia paper left no location within 10 mm of the reported peak that cleared the authors’ lenient input cutoff in both maps. The other 34 single-paper omissions retained local overlap.
