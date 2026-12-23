@@ -1,5 +1,9 @@
 # ADHD figure audit
 
+[Published caudate coordinates compared with three atlases](ROMAN_ATLAS.md)
+
+[All 23 reduced gray matter locations after individual study omissions](PEAK_OMISSIONS.md)
+
 [Cluster sizes and comparison with all 23 published reduced gray matter peaks](CAUDATE_EXTENT.md)
 
 [Right caudate overlap after 36 individual publication omissions](CAUDATE.md)

@@ -1,0 +1,13 @@
+atlas,x,y,z,label,caudate_percent,nearest_caudate_mm
+aal,-18,-40,22,unassigned,,14.14
+aal,16,-32,42,Cingulate_Mid_R,,21.91
+aal,16,-32,44,Cingulate_Mid_R,,23.66
+aal,10,14,8,Caudate_R,,0.0
+neuromorphometrics,-18,-40,22,Left_Cerebral_White_Matter,,19.01
+neuromorphometrics,16,-32,42,Right_MPrG_precentral_gyrus_medial_segment,,23.84
+neuromorphometrics,16,-32,44,Right_MPrG_precentral_gyrus_medial_segment,,25.38
+neuromorphometrics,10,14,8,Right_Caudate,,0.87
+harvard_oxford,-18,-40,22,Left_Lateral_Ventrical,0.0,15.07
+harvard_oxford,16,-32,42,Right_Precentral_Gyrus,0.0,20.35
+harvard_oxford,16,-32,44,Right_Precentral_Gyrus,0.0,22.05
+harvard_oxford,10,14,8,Right_Caudate,94.0,0.0
