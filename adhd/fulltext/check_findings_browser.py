@@ -53,6 +53,8 @@ with sync_playwright() as pw:
         ('history','19917597','verify','The overall amyg'),
         ('history','18724253','context','The prefrontal f'),
         ('history','31752659','risk','Local overlap disappeared'),
+        ('history','22613230','verify','The reported 54%'),
+        ('current','PMC9599506','context','The analysis could not test'),
         ('history','26307356','verify','Three atlases place'),
         ('history','18590567','context','Four primary pap'),
         ('history','24314347','context','The 212 entries '),
@@ -117,7 +119,7 @@ with sync_playwright() as pw:
     assert page.locator('#images a[href*="CAUDATE.md"]').count()==1
     assert page.locator('#images a[href*="CAUDATE_EXTENT.md"]').count()==1
     assert page.locator('#images a[href*="CAUDATE_FOCUS.md"]').count()==1
-    for report in ("ROMAN_ATLAS", "PEAK_OMISSIONS"):
+    for report in ("ROMAN_ATLAS", "PEAK_OMISSIONS", "ROMAN_FIGURE", "ROMAN_REVIEWS"):
         assert page.locator(f'#images a[href*="{report}.md"]').count()==1
     assert "51 coordinate blocks" in page.inner_text("#images")
     assert page.locator('#images a[href*="IMAGING_INPUTS.md"]').count()==1

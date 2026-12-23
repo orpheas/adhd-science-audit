@@ -73,8 +73,16 @@ def render_images():
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
     <h3>Two published caudate coordinates need verification</h3>
     <p><strong>Three atlases place both points outside the caudate.</strong> Roman-Urrestarazu and colleagues described two MRI findings as caudate changes. The nearest atlas caudate was at least 14 mm from the left point and 20 mm from the right.</p>
+    <p><strong>The figure also raises a question.</strong> The reported peaks appear about 14–16 mm and 24–26 mm from the nearest blue areas in the corresponding slices of Figure 1.</p>
+    <details><summary>How reliable are the distances?</summary>
+    <p>We aligned the grayscale anatomy to reference slices and repeated the measurements with two versions of the figure, two template resolutions and three color thresholds. These estimates depend on the caption and alignment. The original maps would help distinguish a reporting error from a display issue.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ROMAN_FIGURE.md">Check the figure measurements</a></details>
+    <details><summary>Which reviews reused the coordinates?</summary>
+    <p>McGrath and Stoodley and a second team led by Liloia included both points in their published inputs. Liloia’s analysis found no significant dyslexia effect, preventing a comparison of the two conditions.</p>
+    <p>Two more reviews list 65% male participants in the ADHD group and 57% in controls. The original structural study gives 76% and 50%. Across both reviews, four of 222 numeric percentages could not be obtained by rounding whole-person counts.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ROMAN_REVIEWS.md">Check the later reviews and group counts</a></details>
     <details><summary>Why this matters for the later ADHD review</summary>
-    <p>The review copied the coordinates accurately. It labeled a nearby result as right cingulate. Removing this paper left the nearest qualifying cluster 30 mm from that result. Original maps would help resolve the discrepancy.</p>
+    <p>McGrath and Stoodley’s review copied the coordinates accurately. It labeled a nearby result as right cingulate. Removing this paper left the nearest qualifying cluster 30 mm from that result. Original maps would help resolve the discrepancy.</p>
     <p>This concerns a different location from the ADHD–dyslexia overlap. All three atlases place that overlap in the right caudate.</p>
     <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ROMAN_ATLAS.md">Compare the atlas labels and sample sizes</a></details>
     <h3>How stable were the 23 reported locations?</h3>
