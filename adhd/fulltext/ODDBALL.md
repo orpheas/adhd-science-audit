@@ -1,5 +1,7 @@
 # Did the oddball trials show better attention?
 
+[Four trials · Could one child account for the frontal result?](FRONTAL.md)
+
 [Atomoxetine · Why did the parietal signal change more?](ATOMOXETINE.md)
 
 **The methylphenidate study reports two significant behavioral differences against placebo. Both depend on which cutoff applies.** Its response percentages also fail a basic arithmetic check. The separate frontal imaging result holds up in both oddball studies.

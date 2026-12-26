@@ -1,5 +1,7 @@
 # Why did the parietal signal change more on atomoxetine?
 
+[Four trials · Could one child account for the frontal result?](FRONTAL.md)
+
 **The signal started lower on the atomoxetine day and ended almost level with placebo.** In Nagashima et al.’s oddball experiment, the right angular gyrus result (p = .028) answers whether the signal changed more on one day. It does not show that the children had meaningfully higher activation after taking the drug than after placebo.
 
 Fifteen children with ADHD attended both sessions in this randomized crossover study. The researchers measured changes in oxygenated hemoglobin during a task before dosing and again 1.5 hours later. All values below are task responses in mM·mm. The precise values come from the tables, with pre-dose means inferred by arithmetic.
