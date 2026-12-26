@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>One extra coordinate changed the ADHD map</h3>
+    <p><strong>A 44-voxel cluster appeared when we added one location from the later review.</strong> Removing the study with a nearby point erased that cluster. The shared right caudate result stayed the same.</p>
+    <details><summary>Compare 246 earlier and 249 later coordinates</summary>
+    <p>Of 246 earlier locations, 203 had identical numbers and 40 matched after conversion between coordinate systems. Three differed and the later list added three. Eighteen identical triples need a check on which coordinate system was used.</p>
+    <p>The extra Sasayama point was 2 mm from a Moreno-Alcázar point. The new cluster met our uncorrected p &lt; .001 and size rules. We kept the analysis method fixed. The original studies may have used different adjustments.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CROSS_INPUTS.md">See the coordinate differences and seven map comparisons</a></details>
     <h3>Two published caudate coordinates need verification</h3>
     <p><strong>Three atlases place both points outside the caudate.</strong> Roman-Urrestarazu and colleagues described two MRI findings as caudate changes. The nearest atlas caudate was at least 14 mm from the left point and 20 mm from the right.</p>
     <p><strong>The figure also raises a question.</strong> The reported peaks appear about 14–16 mm and 24–26 mm from the nearest blue areas in the corresponding slices of Figure 1.</p>
