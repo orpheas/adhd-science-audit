@@ -71,6 +71,11 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Who served as controls in the medication review?</h3>
+    <p><strong>The review counted 32 healthy controls as children with ADHD.</strong> Poliakova classified two groups of 16 as medication-naïve children with ADHD. Both original reports describe healthy controls. Reclassifying those groups changes the ADHD count from 468 to 436 across 645 study entries.</p>
+    <details><summary>What does that change?</summary>
+    <p>Neither group provides a separate comparison with medication-naïve children who have ADHD. The original drug and placebo comparisons within the same children remain intact. Three citation labels also lead to the wrong study unless matched by medication, task and group size.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/MEDICATION_REVIEW.md">Check the 23 study rows and original comparator descriptions</a></p>
     <h3>Did methylphenidate change the response to angry faces?</h3>
     <p><strong>Kobayashi’s direct comparison with placebo narrowly misses the study’s cutoff.</strong> The left occipital response after medication differs from baseline (adjusted p = .04837). Comparing the change on medication with the change on placebo gives .05076. Both raw probabilities round to .004.</p>
     <details><summary>How much does rounding matter?</summary>
