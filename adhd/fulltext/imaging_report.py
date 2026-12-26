@@ -71,6 +71,11 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Did methylphenidate change the response to angry faces?</h3>
+    <p><strong>Kobayashi’s direct comparison with placebo narrowly misses the study’s cutoff.</strong> The left occipital response after medication differs from baseline (adjusted p = .04837). Comparing the change on medication with the change on placebo gives .05076. Both raw probabilities round to .004.</p>
+    <details><summary>How much does rounding matter?</summary>
+    <p>The direct comparison stays above .05 across the full rounding range (.05019–.05135). Five of 17 results marked significant miss the stated cutoff throughout their rounding ranges. This finding concerns brain activity during a task. It does not measure symptom relief.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FNIRS_THRESHOLDS.md">Check the 17 results and two related connectivity studies</a></p>
     <h3>Did genotype predict a different response to treatment?</h3>
     <p><strong>Li’s two groups showed similar changes in brain oxygenation.</strong> After four weeks of methylphenidate, only the larger group reached statistical significance. The separate tests leave the difference between groups unresolved.</p>
     <details><summary>What changed after checking the graphs and statistics in two other studies?</summary>
