@@ -1,0 +1,24 @@
+study,adhd_arm,comparison_n,review_label,medication,task,reference_pmid,matched_pmid,verified_comparator
+Araki et al. (2015),12,14,TD,ATX,CPT - visual stimuli,,,
+Dolu et al. (2018),18,18,TD,MPH,Oddball,,,
+Grazioli et al. (2021),24,25,TD,MPH,e-CPT,,,
+Ikeda et al. (2021),12,0,None,GXR,Go/No-Go,,,
+Ishii-Takahashi et al. (2015),30,20,TD,MPH,Stop Signal,,,
+Jang et al. (2021),23,12,TD,MPH,N-Back,,,
+Kawai et al. (2020),10,10,TD,MPH,Stroop,,,
+Kobayashi et al. (2020),19,0,None,MPH,Facial Emotion Recognition Task,,,
+Li et al. (2021),38,0,None,MPH,Go/No-Go,,,
+Matsuura et al. (2014),11,0,None,MPH,CANTAB Executive Function Tasks,,,
+Monden et al. (2012a),12,0,None,MPH,Go/No-Go,22088661,,
+Monden et al. (2012b),16,16,MN,MPH,Go/No-Go,24179746,24179746,healthy controls
+Nakanishi et al. (2017),30,0,None,MPH (n = 16) ATX (n = 14),Stroop,,,
+Nagashima et al. (2014a),16,16,MN,ATX,Go/No-Go,26157979,25379431,healthy controls
+Nagashima et al. (2014b),22,22,TD,MPH,Oddball,25379431,26157971,healthy controls
+Nagashima et al. (2014c),15,15,TD,ATX,Oddball,26157971,26157979,healthy controls
+Öner et al. (2011),16,0,None,MPH,Stroop,,,
+Ota et al. (2014),10,0,None,ATX,Stroop,,,
+Sanefuji et al. (2014),7,19,TD,MPH,Short Term Memory,,,
+Schecklmann et al. (2011),27,22,TD,MPH,Olfactory,,,
+Tokuda et al. (2018),32,0,None,MPH,Go/No-Go,,,
+Weber et al. (2007),10,0,None,MPH,Trail Making,,,
+Wigal et al. (2012),26,0,None,LDX,None,,,

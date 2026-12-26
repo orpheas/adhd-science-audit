@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Medication review · Who served as controls across 23 studies?](MEDICATION_REVIEW.md)
+
 [Optical imaging · Medication versus placebo, correlations and timing](FNIRS_THRESHOLDS.md)
 
 [Task imaging · Treatment response, graph discrepancies and spectroscopy](TASK_IMAGING.md)
