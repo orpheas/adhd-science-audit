@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[PET and SPECT · Genetic associations and four reconstructed plots](MOLECULAR_IMAGING.md)
+
 [Three MRI studies · Test independence and incremental value](MRI_VALIDATION.md)
 
 [Four EEG studies · Test statistics and accuracy on new patients](EEG_VALIDATION.md)
