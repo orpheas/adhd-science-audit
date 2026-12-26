@@ -1,0 +1,5 @@
+pmc,drug,task,n_per_group,control_mean,control_sd,drug_mean,drug_sd,difference,low90,high90,minimum_margin,margin_in_control_sds
+3757725,methylphenidate,go/no-go,16,0.075,0.074,0.077,0.06,-0.002,-0.04242,0.03842,0.04242,0.573
+4215398,atomoxetine,go/no-go,16,0.095,0.083,0.074,0.063,0.021,-0.02321,0.06521,0.06521,0.786
+4478959,methylphenidate,oddball,22,0.059,0.06,0.047,0.053,0.012,-0.01671,0.04071,0.04071,0.678
+4478726,atomoxetine,oddball,15,0.065,0.056,0.074,0.08,-0.009,-0.05189,0.03389,0.05189,0.927

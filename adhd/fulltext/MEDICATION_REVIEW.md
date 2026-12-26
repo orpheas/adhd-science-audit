@@ -1,5 +1,7 @@
 # Who served as controls in the ADHD medication imaging review?
 
+[Oddball trials · Do the behavioral findings hold up?](ODDBALL.md)
+
 [Three go/no-go trials · Did task performance change alongside the brain signal?](CROSSOVER.md)
 
 **Both groups described as medication-naïve ADHD controls in Poliakova et al. (2023) were described as healthy controls in the original reports.** This changes what the comparison groups can tell us about exposure to medication.

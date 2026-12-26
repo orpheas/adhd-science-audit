@@ -1,5 +1,7 @@
 # Did children perform better when the brain signal changed?
 
+[Oddball trials · Do the behavioral findings hold up?](ODDBALL.md)
+
 **Two trials found a frontal oxygenation change relative to placebo. Neither demonstrated a corresponding improvement on the task.** Across three small crossover trials, none of nine comparisons of response speed or accuracy reached even an unadjusted .05 threshold. The intervals allow both benefit and harm. These brief laboratory measures cannot settle whether treatment improves everyday ADHD symptoms.
 
 We followed the two [misclassified control groups](MEDICATION_REVIEW.md) back to their original trials and added a guanfacine XR study using the same go/no-go task. Each child with ADHD received medication and placebo on separate occasions. Comparing pre-to-post changes within children removes the healthy controls from that calculation. The samples and analyses differ, so these results cannot rank the drugs.
