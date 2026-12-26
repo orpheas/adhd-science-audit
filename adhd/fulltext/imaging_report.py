@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Was the frontal measurement chosen before enrollment?</h3>
+    <p><strong>WHO lists all four positive methylphenidate and atomoxetine studies as retrospectively registered.</strong> Their primary outcomes name frontal activation. None names right channel 10. UMIN lists public disclosure 36 to 91 days after the stated start dates.</p>
+    <details><summary>What does this change?</summary>
+    <p>The frontal differences hold up statistically with the channel fixed. The records cannot establish that researchers chose the exact channel before seeing data. In the methylphenidate oddball study, the researchers considered treated children’s signals when selecting it. The atomoxetine go/no-go registry also specifies a four-day washout, while the paper says two days.</p>
+    <p>A separate, prospectively registered guanfacine study names channel 10 and found no significant effect there. It tested a different medication and analyzed only 11 children for that outcome.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CHANNEL_REGISTRY.md">Compare the five registry records with the papers</a></p>
     <h3>Could one child account for the frontal result?</h3>
     <p><strong>All four frontal comparisons would still pass the .05 threshold after removing any one child.</strong> In two studies each of methylphenidate and atomoxetine, the frontal signal was higher after medication than after placebo. The plots and tables agree on the direction in all four studies.</p>
     <details><summary>How does the parietal finding compare?</summary>
