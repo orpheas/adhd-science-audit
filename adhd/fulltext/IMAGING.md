@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Three MRI studies · Test independence and incremental value](MRI_VALIDATION.md)
+
 [Four EEG studies · Test statistics and accuracy on new patients](EEG_VALIDATION.md)
 
 [Six classifier studies · ADHD cases detected, label errors and uncertainty](DIAGNOSTIC_CHECKS.md)
