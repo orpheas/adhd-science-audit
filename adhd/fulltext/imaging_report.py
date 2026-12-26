@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>How well does EEG classification work for a new person?</h3>
+    <p><strong>In Barua’s study, errors rose from 185 to 921 on the same 4,173 signals.</strong> Accuracy fell from 95.57% to 77.93% when each person was held out. All 14 channels and 12 voting results showed the same direction.</p>
+    <p><strong>Two statistical comparisons need verification.</strong> Dubreuil-Vall’s networks scored 88%, 86% and 78%. Ordinary tests on the described two-person folds cannot yield the reported test statistics. The ranking stands, but the evidence for superiority is unclear.</p>
+    <details><summary>What do the two child studies show?</summary>
+    <p>Attallah’s 99.1% counts 8,158 segments from 121 children. It leaves accuracy for a new child open. Sanchis explicitly separated children across sets. The 14-channel model led on accuracy and the 11-channel model on recall. The different methods prevent a direct comparison between papers.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/EEG_VALIDATION.md">Check the test limits and seven EEG confusion matrices</a></p>
     <h3>How many ADHD cases did the models miss?</h3>
     <p><strong>Two MRI models missed more than half of the ADHD cases.</strong> Their overall accuracy includes correct decisions about controls. Both used ADHD-200 data, so the results overlap.</p>
     <ul><li>Dey · 69.6% overall accuracy, 38 of 78 ADHD cases detected</li><li>Sen · 67.3% overall accuracy, 35 of 77 ADHD cases detected</li></ul>
