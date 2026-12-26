@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Six classifier studies · ADHD cases detected, label errors and uncertainty](DIAGNOSTIC_CHECKS.md)
+
 [Peak statistics and published input counts](SDM_INPUTS.md) · [Coordinate space and source thresholds](SPACE_CHECK.md)
 
 [How changing the coordinate list affected the ADHD map](CROSS_INPUTS.md)
