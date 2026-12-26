@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Did children perform better when the brain signal changed?</h3>
+    <p><strong>Two drugs changed a frontal signal relative to placebo. None of nine task comparisons reached statistical significance.</strong> Three small trials measured accuracy when children had to respond or hold back, plus reaction time. These tasks cannot establish whether everyday symptoms improved.</p>
+    <details><summary>Which imaging results held up?</summary>
+    <p>Methylphenidate (p = .002) and atomoxetine (p = .018) changed oxygenated hemoglobin at right channel 10. Guanfacine XR showed no clear effect there (p = .923). Its highlighted channel 18 result failed correction for multiple tests.</p>
+    <p>Five of 12 atomoxetine comparisons with healthy controls could not be reproduced from the summaries under an independent test. Those comparisons are separate from the within-child placebo result.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CROSSOVER.md">See the three trials, confidence intervals and table discrepancies</a></p>
     <h3>Who served as controls in the medication review?</h3>
     <p><strong>The review counted 32 healthy controls as children with ADHD.</strong> Poliakova classified two groups of 16 as medication-naïve children with ADHD. Both original reports describe healthy controls. Reclassifying those groups changes the ADHD count from 468 to 436 across 645 study entries.</p>
     <details><summary>What does that change?</summary>

@@ -75,6 +75,8 @@ with sync_playwright() as pw:
         ('current', 'PMC9600696', 'context', 'EEG accuracy fell '),
         ('current', 'PMC10968027', 'risk', 'The 99.1% accuracy'),
         ('current', 'PMC10877365', 'context', 'The 11-channel EEG'),
+        ('history','24179746','context','Methylphenidate changed'),
+        ('history','25379431','verify','Five comparisons'),
         ('history','23696841','verify','ADHD sensitivity was'),
         ('history','23162440','risk','missed 40 of 78'),
         ('history','29664902','risk','missed 42 of 77'),
@@ -146,7 +148,7 @@ with sync_playwright() as pw:
     assert page.locator('#images a[href*="CAUDATE.md"]').count()==1
     assert page.locator('#images a[href*="CAUDATE_EXTENT.md"]').count()==1
     assert page.locator('#images a[href*="CAUDATE_FOCUS.md"]').count()==1
-    for report in ("MEDICATION_REVIEW", "FNIRS_THRESHOLDS", "TASK_IMAGING", "OPTICAL_CHECKS", "MOLECULAR_IMAGING", "MRI_VALIDATION", "EEG_VALIDATION", "DIAGNOSTIC_CHECKS", "SDM_INPUTS", "SPACE_CHECK", "CROSS_INPUTS", "ROMAN_ATLAS", "PEAK_OMISSIONS", "ROMAN_FIGURE", "ROMAN_REVIEWS"):
+    for report in ("CROSSOVER", "MEDICATION_REVIEW", "FNIRS_THRESHOLDS", "TASK_IMAGING", "OPTICAL_CHECKS", "MOLECULAR_IMAGING", "MRI_VALIDATION", "EEG_VALIDATION", "DIAGNOSTIC_CHECKS", "SDM_INPUTS", "SPACE_CHECK", "CROSS_INPUTS", "ROMAN_ATLAS", "PEAK_OMISSIONS", "ROMAN_FIGURE", "ROMAN_REVIEWS"):
         assert page.locator(f'#images a[href*="{report}.md"]').count()==1
     assert "51 coordinate blocks" in page.inner_text("#images")
     assert page.locator('#images a[href*="IMAGING_INPUTS.md"]').count()==1
