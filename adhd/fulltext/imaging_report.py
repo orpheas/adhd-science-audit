@@ -71,6 +71,11 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Which children showed the brain activity differences?</h3>
+    <p><strong>Liao’s Results paragraph names the wrong subgroup according to Figure 3 and the supplement.</strong> The seven highlighted channels compare children with ADHD and learning disabilities with children who have ADHD alone. The paragraph names oppositional defiant disorder. That comparison has no significant channels.</p>
+    <details><summary>How did the other optical imaging findings hold up?</summary>
+    <p>In Kaymak’s study, three retinal sectors survived correction across 14 comparisons. Neither whole-eye average survived that check, although both passed when considered as a pair. Cui reported corrected activation findings and exploratory connectivity results.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/OPTICAL_CHECKS.md">Review the six panels, channel tests and retinal comparisons</a></p>
     <h3>Do the PET and SPECT results hold up?</h3>
     <p><strong>Two genetic comparisons in Kautzky’s PET study point in the opposite direction from the discussion.</strong> The printed counts and allele coding imply fewer copies of one variant and more of the other in ADHD. One PET interaction misses the study’s corrected threshold (p = .0051 versus .001). Another depends on which of two conflicting statistics is correct.</p>
     <p>In Aster’s SPECT study, all four correlations matched the plots within .01. The right caudate symptom result held up after removing each point in turn. The striatal symptom result depended more on one observation.</p>
