@@ -71,6 +71,15 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Do the review’s numbers measure peak effects?</h3>
+    <p><strong>Six values in Liloia’s review closely match conversions of probabilities for whole brain regions.</strong> Those probabilities alone cannot tell us the size of the effect at a single point. The impact on the review’s conclusions is unknown.</p>
+    <details><summary>Check 19 values and 42 experiment counts</summary>
+    <p>All six Lim values are within .006 of our conversions. Another 13 entries from Tamboer and Roman-Urrestarazu have the same magnitude, 1.66, consistent with converting a .05 cutoff. We cannot confirm how the authors calculated each value.</p>
+    <p>The article counts 149 ADHD locations. The methods table and download contain 152. For dyslexia, the article and download give 97 while the table totals 98.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/SDM_INPUTS.md">See the source tables and calculations</a></details>
+    <details><summary>What changed when we checked coordinate systems?</summary>
+    <p>Lim’s table labels six coordinates as Talairach. The earlier review lists the same numbers in an MNI file. Converting those six changed the number of qualifying ADHD clusters from six to seven. Keeping only Lim’s two corrected locations gave eight. The shared caudate result held steady.</p>
+    <a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/SPACE_CHECK.md">Compare the coordinate and threshold checks</a></details>
     <h3>One extra coordinate changed the ADHD map</h3>
     <p><strong>A 44-voxel cluster appeared when we added one location from the later review.</strong> Removing the study with a nearby point erased that cluster. The shared right caudate result stayed the same.</p>
     <details><summary>Compare 246 earlier and 249 later coordinates</summary>
