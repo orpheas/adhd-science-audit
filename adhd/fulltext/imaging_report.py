@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Could one child account for the frontal result?</h3>
+    <p><strong>All four frontal comparisons would still pass the .05 threshold after removing any one child.</strong> In two studies each of methylphenidate and atomoxetine, the frontal signal was higher after medication than after placebo. The plots and tables agree on the direction in all four studies.</p>
+    <details><summary>How does the parietal finding compare?</summary>
+    <p>The frontal differences after dosing ranged from .049 to .090 mM·mm. The atomoxetine parietal difference was .002. Only the parietal result could cross the .05 threshold after removing one child. We cannot tell whether any actual child would change it.</p>
+    <p>These bounds assume the reported paired tests and keep the selected channels fixed. They concern brain oxygenation during a task. They cannot establish symptom relief or authenticate the recordings.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FRONTAL.md">Compare 16 plotted traces and check the statistical bounds</a></p>
     <h3>Why was the change larger on atomoxetine?</h3>
     <p><strong>The parietal signal started lower on the medication day and ended almost level with placebo.</strong> In 15 children, right channel 22 averaged .050 after atomoxetine and .048 after placebo. The difference in changes was .048, of which .046 came from the gap before dosing.</p>
     <details><summary>What do the figures and appendix show?</summary>
