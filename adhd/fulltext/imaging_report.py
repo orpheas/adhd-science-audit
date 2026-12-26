@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Why was the change larger on atomoxetine?</h3>
+    <p><strong>The parietal signal started lower on the medication day and ended almost level with placebo.</strong> In 15 children, right channel 22 averaged .050 after atomoxetine and .048 after placebo. The difference in changes was .048, of which .046 came from the gap before dosing.</p>
+    <details><summary>What do the figures and appendix show?</summary>
+    <p>The red traces in Figure 3 support this pattern. The reported p = .028 tests the difference in changes. The two post-dose means alone could not give a significant paired result with the published variability. A separate frontal signal showed a larger post-dose gap.</p>
+    <p>The appendix describes two mean and SD pairs as healthy controls. Both match treated children in Table 4. The actual control values support the two regions selected in the main analysis.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ATOMOXETINE.md">Check the waveforms and the pre-dose arithmetic</a></p>
     <h3>Do the oddball trials show better attention?</h3>
     <p><strong>Two reported behavioral effects depend on which cutoff the authors intended.</strong> In the methylphenidate trial, response-time variability (p = .037) and wrong-button errors (p = .042) pass the table’s .05 cutoff. Both miss the .025 cutoff in the methods. The atomoxetine trial found no significant difference on any of three task measures.</p>
     <details><summary>Why do the response counts need checking?</summary>
