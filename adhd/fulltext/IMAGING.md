@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Task imaging · Treatment response, graph discrepancies and spectroscopy](TASK_IMAGING.md)
+
 [Optical imaging · Subgroup labels, brain channels and retinal measurements](OPTICAL_CHECKS.md)
 
 [PET and SPECT · Genetic associations and four reconstructed plots](MOLECULAR_IMAGING.md)
