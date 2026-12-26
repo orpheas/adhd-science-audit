@@ -71,6 +71,14 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>How many ADHD cases did the models miss?</h3>
+    <p><strong>Two MRI models missed more than half of the ADHD cases.</strong> Their overall accuracy includes correct decisions about controls. Both used ADHD-200 data, so the results overlap.</p>
+    <ul><li>Dey · 69.6% overall accuracy, 38 of 78 ADHD cases detected</li><li>Sen · 67.3% overall accuracy, 35 of 77 ADHD cases detected</li></ul>
+    <details><summary>Four more studies · What held up?</summary>
+    <p>Lim’s Results support 75.9% ADHD sensitivity against healthy controls. The discussion gives 81.5%, which matches the positive predictive value. Tan’s 19 accuracy rows passed the rounding check.</p>
+    <p>Wiebe’s selected model identified 14 of 18 ADHD participants. The 95% Wilson interval for sensitivity spans 55–91%. Luo’s wearable outperformed the rating scale on sensitivity and specificity under every pairing compatible with the table, despite label and count discrepancies.</p>
+    </details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/DIAGNOSTIC_CHECKS.md">See the six studies and reconstructed counts</a></p>
     <h3>Do the review’s numbers measure peak effects?</h3>
     <p><strong>Six values in Liloia’s review closely match conversions of probabilities for whole brain regions.</strong> Those probabilities alone cannot tell us the size of the effect at a single point. The impact on the review’s conclusions is unknown.</p>
     <details><summary>Check 19 values and 42 experiment counts</summary>
