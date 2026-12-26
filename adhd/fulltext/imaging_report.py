@@ -71,6 +71,12 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Do the oddball trials show better attention?</h3>
+    <p><strong>Two reported behavioral effects depend on which cutoff the authors intended.</strong> In the methylphenidate trial, response-time variability (p = .037) and wrong-button errors (p = .042) pass the table’s .05 cutoff. Both miss the .025 cutoff in the methods. The atomoxetine trial found no significant difference on any of three task measures.</p>
+    <details><summary>Why do the response counts need checking?</summary>
+    <p>Correct, incorrect and missed responses should account for all trials. In one control condition they total 102.9%. Six of eight published sums exceed what rounding could explain under the paper’s definitions.</p>
+    <p>Both drugs changed a frontal oxygenation signal relative to placebo. Across four trials, the estimates were too imprecise to establish a return to within half a control standard deviation of the healthy group mean. That margin is an illustration, not a clinical cutoff.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ODDBALL.md">Check the rate totals, statistical cutoffs and four-trial comparison</a></p>
     <h3>Did children perform better when the brain signal changed?</h3>
     <p><strong>Two drugs changed a frontal signal relative to placebo. None of nine task comparisons reached statistical significance.</strong> Three small trials measured accuracy when children had to respond or hold back, plus reaction time. These tasks cannot establish whether everyday symptoms improved.</p>
     <details><summary>Which imaging results held up?</summary>
