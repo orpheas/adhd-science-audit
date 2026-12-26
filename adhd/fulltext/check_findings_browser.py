@@ -55,6 +55,9 @@ with sync_playwright() as pw:
         ('history','31752659','risk','Local overlap disappeared'),
         ('history','25338631','verify','The education test'),
         ('history','22613230','verify','The reported 54%'),
+        ('current', 'PMC8766417', 'risk', 'Both genotype grou'),
+        ('current', 'PMC10017865', 'verify', 'The supplementary '),
+        ('current', 'PMC7568198', 'context', 'The reported tests'),
         ('current', 'PMC11443291', 'verify', 'The Results assign'),
         ('current', 'PMC8721295', 'context', 'Three retinal sect'),
         ('current', 'PMC11651133', 'context', 'The authors correc'),
@@ -138,7 +141,7 @@ with sync_playwright() as pw:
     assert page.locator('#images a[href*="CAUDATE.md"]').count()==1
     assert page.locator('#images a[href*="CAUDATE_EXTENT.md"]').count()==1
     assert page.locator('#images a[href*="CAUDATE_FOCUS.md"]').count()==1
-    for report in ("OPTICAL_CHECKS", "MOLECULAR_IMAGING", "MRI_VALIDATION", "EEG_VALIDATION", "DIAGNOSTIC_CHECKS", "SDM_INPUTS", "SPACE_CHECK", "CROSS_INPUTS", "ROMAN_ATLAS", "PEAK_OMISSIONS", "ROMAN_FIGURE", "ROMAN_REVIEWS"):
+    for report in ("TASK_IMAGING", "OPTICAL_CHECKS", "MOLECULAR_IMAGING", "MRI_VALIDATION", "EEG_VALIDATION", "DIAGNOSTIC_CHECKS", "SDM_INPUTS", "SPACE_CHECK", "CROSS_INPUTS", "ROMAN_ATLAS", "PEAK_OMISSIONS", "ROMAN_FIGURE", "ROMAN_REVIEWS"):
         assert page.locator(f'#images a[href*="{report}.md"]').count()==1
     assert "51 coordinate blocks" in page.inner_text("#images")
     assert page.locator('#images a[href*="IMAGING_INPUTS.md"]').count()==1

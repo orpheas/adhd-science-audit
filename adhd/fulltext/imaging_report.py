@@ -71,6 +71,11 @@ def render_images():
     <p>Of 53 new candidates, two matched the anatomy of a brain slice labeled 10 across papers. The colored results differed in location and shape. The other 51 matches were within papers.</p>
     <p>We also read 25 points from each of two Fassbender scatterplots. All four published correlations we checked were within .01 of our estimates. The separate behavioral table discrepancies remain unresolved.</p>
     <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FOLLOWUP_FIGURES.md">Review the matches and scatterplot calculations</a></p></details>
+    <h3>Did genotype predict a different response to treatment?</h3>
+    <p><strong>Li’s two groups showed similar changes in brain oxygenation.</strong> After four weeks of methylphenidate, only the larger group reached statistical significance. The separate tests leave the difference between groups unresolved.</p>
+    <details><summary>What changed after checking the graphs and statistics in two other studies?</summary>
+    <p>Zhu’s graph suggests decimal errors in three channels. Using the graph instead of the printed summaries makes all six reported channel differences plausible. Hai’s spectroscopy study found no significant group differences with either one-sided or two-sided tests.</p></details>
+    <p><a href="https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TASK_IMAGING.md">Review the treatment contrasts, graph measurements and spectroscopy tests</a></p>
     <h3>Which children showed the brain activity differences?</h3>
     <p><strong>Liao’s Results paragraph names the wrong subgroup according to Figure 3 and the supplement.</strong> The seven highlighted channels compare children with ADHD and learning disabilities with children who have ADHD alone. The paragraph names oppositional defiant disorder. That comparison has no significant channels.</p>
     <details><summary>How did the other optical imaging findings hold up?</summary>
