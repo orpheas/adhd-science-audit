@@ -1,5 +1,7 @@
 # Could one child account for the frontal result?
 
+[Trial registration · When did researchers choose the frontal measurement?](CHANNEL_REGISTRY.md)
+
 **All four right frontal comparisons would remain significant at the nominal .05 level after removing any one child**, assuming the published paired statistics are accurate and the same channel and analysis are retained. The starting differences also leave a substantial gap after dosing in all four reports. The parietal result in the atomoxetine oddball study is more sensitive to both checks.
 
 These crossover studies measured oxygenated hemoglobin while children performed a task. They compared each child’s change on medication with their change on placebo. This audit addresses the stability of that specific measurement. It cannot establish clinical benefit, rule out selective reporting, verify raw recordings or show that the four samples are independent.

@@ -1,5 +1,7 @@
 # Who served as controls in the ADHD medication imaging review?
 
+[Trial registration · When did researchers choose the frontal measurement?](CHANNEL_REGISTRY.md)
+
 [Oddball trials · Do the behavioral findings hold up?](ODDBALL.md)
 
 [Three go/no-go trials · Did task performance change alongside the brain signal?](CROSSOVER.md)

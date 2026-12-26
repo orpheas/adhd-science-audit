@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Trial registration · When did researchers choose the frontal measurement?](CHANNEL_REGISTRY.md)
+
 [Four trials · Could one child account for the frontal result?](FRONTAL.md)
 
 [Atomoxetine · Why did the parietal signal change more?](ATOMOXETINE.md)
