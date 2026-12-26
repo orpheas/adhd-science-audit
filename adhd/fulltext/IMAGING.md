@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Atomoxetine · Why did the parietal signal change more?](ATOMOXETINE.md)
+
 [Oddball trials · Do the behavioral findings hold up?](ODDBALL.md)
 
 [Three go/no-go trials · Did task performance change alongside the brain signal?](CROSSOVER.md)
