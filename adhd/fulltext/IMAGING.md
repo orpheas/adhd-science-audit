@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Optical imaging · Medication versus placebo, correlations and timing](FNIRS_THRESHOLDS.md)
+
 [Task imaging · Treatment response, graph discrepancies and spectroscopy](TASK_IMAGING.md)
 
 [Optical imaging · Subgroup labels, brain channels and retinal measurements](OPTICAL_CHECKS.md)
