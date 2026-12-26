@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[How changing the coordinate list affected the ADHD map](CROSS_INPUTS.md)
+
 [MRI figure and reported peak locations](ROMAN_FIGURE.md) · [Reuse in later reviews](ROMAN_REVIEWS.md)
 
 [Published caudate coordinates compared with three atlases](ROMAN_ATLAS.md)
