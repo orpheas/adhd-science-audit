@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Peak statistics and published input counts](SDM_INPUTS.md) · [Coordinate space and source thresholds](SPACE_CHECK.md)
+
 [How changing the coordinate list affected the ADHD map](CROSS_INPUTS.md)
 
 [MRI figure and reported peak locations](ROMAN_FIGURE.md) · [Reuse in later reviews](ROMAN_REVIEWS.md)

@@ -1,0 +1,23 @@
+file,scenario,p,shared,clusters_ge7,largest_local,at_peak
+6,original,0.001,1,0,1,0
+6,original,0.005,15,1,14,14
+6,Brown,0.001,1,0,1,0
+6,Brown,0.005,15,1,14,14
+6,Silani,0.001,1,0,1,0
+6,Silani,0.005,15,1,14,14
+6,Vinckenbosch,0.001,1,0,1,0
+6,Vinckenbosch,0.005,15,1,14,14
+6,all three,0.001,1,0,1,0
+6,all three,0.005,15,1,14,14
+7,original,0.001,1,0,1,0
+7,original,0.005,15,1,14,14
+7,Lim,0.001,1,0,1,0
+7,Lim,0.005,15,1,14,14
+7,two only,0.001,1,0,1,0
+7,two only,0.005,16,1,14,14
+7,Lim two only,0.001,1,0,1,0
+7,Lim two only,0.005,16,1,14,14
+both,Lim,0.001,1,0,1,0
+both,Lim,0.005,15,1,14,14
+both,Lim two only,0.001,1,0,1,0
+both,Lim two only,0.005,15,1,14,14
