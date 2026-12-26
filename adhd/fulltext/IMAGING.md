@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Four EEG studies · Test statistics and accuracy on new patients](EEG_VALIDATION.md)
+
 [Six classifier studies · ADHD cases detected, label errors and uncertainty](DIAGNOSTIC_CHECKS.md)
 
 [Peak statistics and published input counts](SDM_INPUTS.md) · [Coordinate space and source thresholds](SPACE_CHECK.md)
