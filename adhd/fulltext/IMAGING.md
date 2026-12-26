@@ -1,5 +1,7 @@
 # ADHD figure audit
 
+[Optical imaging · Subgroup labels, brain channels and retinal measurements](OPTICAL_CHECKS.md)
+
 [PET and SPECT · Genetic associations and four reconstructed plots](MOLECULAR_IMAGING.md)
 
 [Three MRI studies · Test independence and incremental value](MRI_VALIDATION.md)

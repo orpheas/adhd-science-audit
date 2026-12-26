@@ -1,0 +1,211 @@
+eye,task,sector,r,p,bh
+Right,Attention deficit,A,0.314,0.055,0.56318182
+Right,Attention deficit,T,0.174,0.295,0.7
+Right,Attention deficit,TS,0.255,0.122,0.63
+Right,Attention deficit,NS,0.260,0.115,0.63
+Right,Attention deficit,N,0.123,0.462,0.77
+Right,Attention deficit,NI,0.237,0.151,0.63926471
+Right,Attention deficit,TI,0.204,0.22,0.65070423
+Right,Hyperactivity/impulsivity,A,0.238,0.149,0.63926471
+Right,Hyperactivity/impulsivity,T,0.193,0.247,0.7
+Right,Hyperactivity/impulsivity,TS,0.232,0.161,0.63926471
+Right,Hyperactivity/impulsivity,NS,0.165,0.324,0.7035
+Right,Hyperactivity/impulsivity,N,0.024,0.886,0.97413613
+Right,Hyperactivity/impulsivity,NI,0.151,0.367,0.70706422
+Right,Hyperactivity/impulsivity,TI,0.110,0.51,0.81267123
+Right,Total,A,0.279,0.089,0.61090909
+Right,Total,T,0.201,0.227,0.6530137
+Right,Total,TS,0.256,0.121,0.63
+Right,Total,NS,0.206,0.214,0.642
+Right,Total,N,0.057,0.734,0.89860465
+Right,Total,NI,0.189,0.256,0.7
+Right,Total,TI,0.148,0.376,0.71324324
+Right,Stroop Test 1,A,0.286,0.081,0.6075
+Right,Stroop Test 1,T,-0.201,0.225,0.6530137
+Right,Stroop Test 1,TS,0.099,0.553,0.81267123
+Right,Stroop Test 1,NS,0.367,0.023,0.546
+Right,Stroop Test 1,N,0.284,0.084,0.60827586
+Right,Stroop Test 1,NI,0.463,0.003,0.35
+Right,Stroop Test 1,TI,-0.087,0.603,0.83860927
+Right,Stroop Test 2,A,0.186,0.263,0.7
+Right,Stroop Test 2,T,-0.261,0.113,0.63
+Right,Stroop Test 2,TS,0.038,0.82,0.94615385
+Right,Stroop Test 2,NS,0.339,0.037,0.546
+Right,Stroop Test 2,N,0.174,0.298,0.7
+Right,Stroop Test 2,NI,0.444,0.005,0.35
+Right,Stroop Test 2,TI,-0.153,0.359,0.70583333
+Right,Stroop Test 3,A,0.232,0.161,0.63926471
+Right,Stroop Test 3,T,-0.148,0.377,0.71324324
+Right,Stroop Test 3,TS,-0.009,0.959,1.0
+Right,Stroop Test 3,NS,0.248,0.133,0.63926471
+Right,Stroop Test 3,N,0.130,0.437,0.75737705
+Right,Stroop Test 3,NI,0.391,0.015,0.546
+Right,Stroop Test 3,TI,-0.071,0.673,0.87073171
+Right,Stroop Test 4,A,0.155,0.353,0.70583333
+Right,Stroop Test 4,T,-0.229,0.167,0.63926471
+Right,Stroop Test 4,TS,-0.036,0.832,0.94956522
+Right,Stroop Test 4,NS,0.217,0.191,0.63926471
+Right,Stroop Test 4,N,0.215,0.195,0.63926471
+Right,Stroop Test 4,NI,0.344,0.034,0.546
+Right,Stroop Test 4,TI,-0.099,0.555,0.81267123
+Right,Stroop Test 5,A,0.138,0.409,0.735
+Right,Stroop Test 5,T,-0.141,0.398,0.72678261
+Right,Stroop Test 5,TS,0.004,0.981,1.0
+Right,Stroop Test 5,NS,0.268,0.103,0.63
+Right,Stroop Test 5,N,0.161,0.335,0.7035
+Right,Stroop Test 5,NI,0.309,0.059,0.56318182
+Right,Stroop Test 5,TI,-0.137,0.413,0.735
+Right,Straight number sequence,A,-0.097,0.563,0.81267123
+Right,Straight number sequence,T,0.100,0.55,0.81267123
+Right,Straight number sequence,TS,-0.082,0.625,0.8466879
+Right,Straight number sequence,NS,-0.224,0.177,0.63926471
+Right,Straight number sequence,N,-0.182,0.275,0.7
+Right,Straight number sequence,NI,-0.107,0.521,0.81267123
+Right,Straight number sequence,TI,0.000,1.0,1.0
+Right,Inverted number sequence,A,-0.016,0.924,0.99107143
+Right,Inverted number sequence,T,0.131,0.434,0.75737705
+Right,Inverted number sequence,TS,0.129,0.44,0.75737705
+Right,Inverted number sequence,NS,-0.130,0.438,0.75737705
+Right,Inverted number sequence,N,-0.239,0.148,0.63926471
+Right,Inverted number sequence,NI,-0.184,0.268,0.7
+Right,Inverted number sequence,TI,0.052,0.759,0.90050847
+Right,Part A,A,0.190,0.252,0.7
+Right,Part A,T,-0.321,0.05,0.56318182
+Right,Part A,TS,0.143,0.391,0.72678261
+Right,Part A,NS,0.327,0.045,0.56318182
+Right,Part A,N,0.259,0.116,0.63
+Right,Part A,NI,0.367,0.023,0.546
+Right,Part A,TI,-0.211,0.204,0.63926471
+Right,Part B,A,0.016,0.925,0.99107143
+Right,Part B,T,-0.314,0.055,0.56318182
+Right,Part B,TS,-0.091,0.587,0.83290541
+Right,Part B,NS,0.337,0.039,0.546
+Right,Part B,N,0.174,0.298,0.7
+Right,Part B,NI,0.241,0.145,0.63926471
+Right,Part B,TI,-0.210,0.206,0.63926471
+Right,Verbal Fluency K,A,0.017,0.917,0.99107143
+Right,Verbal Fluency K,T,-0.071,0.674,0.87073171
+Right,Verbal Fluency K,TS,0.171,0.306,0.7
+Right,Verbal Fluency K,NS,0.042,0.801,0.92933702
+Right,Verbal Fluency K,N,0.055,0.743,0.90050847
+Right,Verbal Fluency K,NI,-0.221,0.183,0.63926471
+Right,Verbal Fluency K,TI,-0.159,0.342,0.70411765
+Right,Verbal Fluency A,A,0.088,0.598,0.83860927
+Right,Verbal Fluency A,T,0.006,0.97,1.0
+Right,Verbal Fluency A,TS,0.236,0.153,0.63926471
+Right,Verbal Fluency A,NS,0.083,0.62,0.8466879
+Right,Verbal Fluency A,N,0.033,0.842,0.95005348
+Right,Verbal Fluency A,NI,-0.077,0.645,0.85727848
+Right,Verbal Fluency A,TI,-0.169,0.31,0.7
+Right,Verbal Fluency S,A,-0.069,0.68,0.87073171
+Right,Verbal Fluency S,T,0.276,0.094,0.61090909
+Right,Verbal Fluency S,TS,0.162,0.33,0.7035
+Right,Verbal Fluency S,NS,-0.110,0.512,0.81267123
+Right,Verbal Fluency S,N,-0.161,0.333,0.7035
+Right,Verbal Fluency S,NI,-0.300,0.068,0.5712
+Right,Verbal Fluency S,TI,0.018,0.913,0.99107143
+Left,Attention deficit,A,0.274,0.096,0.61090909
+Left,Attention deficit,T,0.097,0.563,0.81267123
+Left,Attention deficit,TS,0.244,0.14,0.63926471
+Left,Attention deficit,NS,0.156,0.349,0.70583333
+Left,Attention deficit,N,0.278,0.091,0.61090909
+Left,Attention deficit,NI,0.309,0.059,0.56318182
+Left,Attention deficit,TI,0.177,0.288,0.7
+Left,Hyperactivity/impulsivity,A,0.227,0.171,0.63926471
+Left,Hyperactivity/impulsivity,T,0.093,0.581,0.83
+Left,Hyperactivity/impulsivity,TS,0.126,0.45,0.75936
+Left,Hyperactivity/impulsivity,NS,0.117,0.486,0.79734375
+Left,Hyperactivity/impulsivity,N,0.161,0.334,0.7035
+Left,Hyperactivity/impulsivity,NI,0.181,0.276,0.7
+Left,Hyperactivity/impulsivity,TI,0.142,0.397,0.72678261
+Left,Total,A,0.258,0.118,0.63
+Left,Total,T,0.101,0.548,0.81267123
+Left,Total,TS,0.173,0.3,0.7
+Left,Total,NS,0.137,0.41,0.735
+Left,Total,N,0.210,0.207,0.63926471
+Left,Total,NI,0.235,0.156,0.63926471
+Left,Total,TI,0.163,0.328,0.7035
+Left,Stroop Test 1,A,0.287,0.08,0.6075
+Left,Stroop Test 1,T,0.300,0.067,0.5712
+Left,Stroop Test 1,TS,0.448,0.005,0.35
+Left,Stroop Test 1,NS,0.087,0.603,0.83860927
+Left,Stroop Test 1,N,-0.082,0.626,0.8466879
+Left,Stroop Test 1,NI,0.010,0.955,1.0
+Left,Stroop Test 1,TI,0.325,0.047,0.56318182
+Left,Stroop Test 2,A,0.171,0.306,0.7
+Left,Stroop Test 2,T,0.052,0.757,0.90050847
+Left,Stroop Test 2,TS,0.357,0.028,0.546
+Left,Stroop Test 2,NS,0.026,0.875,0.96710526
+Left,Stroop Test 2,N,-0.028,0.868,0.96444444
+Left,Stroop Test 2,NI,-0.003,0.984,1.0
+Left,Stroop Test 2,TI,0.299,0.068,0.5712
+Left,Stroop Test 3,A,0.211,0.203,0.63926471
+Left,Stroop Test 3,T,0.062,0.712,0.89784431
+Left,Stroop Test 3,TS,0.355,0.029,0.546
+Left,Stroop Test 3,NS,0.080,0.631,0.8466879
+Left,Stroop Test 3,N,0.036,0.83,0.94956522
+Left,Stroop Test 3,NI,-0.008,0.961,1.0
+Left,Stroop Test 3,TI,0.219,0.188,0.63926471
+Left,Stroop Test 4,A,0.142,0.395,0.72678261
+Left,Stroop Test 4,T,0.213,0.198,0.63926471
+Left,Stroop Test 4,TS,0.349,0.032,0.546
+Left,Stroop Test 4,NS,0.019,0.911,0.99107143
+Left,Stroop Test 4,N,-0.109,0.516,0.81267123
+Left,Stroop Test 4,NI,-0.062,0.713,0.89784431
+Left,Stroop Test 4,TI,0.249,0.132,0.63926471
+Left,Stroop Test 5,A,0.173,0.299,0.7
+Left,Stroop Test 5,T,0.126,0.449,0.75936
+Left,Stroop Test 5,TS,0.345,0.034,0.546
+Left,Stroop Test 5,NS,0.003,0.984,1.0
+Left,Stroop Test 5,N,-0.098,0.558,0.81267123
+Left,Stroop Test 5,NI,-0.060,0.722,0.89860465
+Left,Stroop Test 5,TI,0.214,0.196,0.63926471
+Left,Straight number sequence,A,-0.154,0.357,0.70583333
+Left,Straight number sequence,T,-0.074,0.659,0.87037736
+Left,Straight number sequence,TS,-0.219,0.187,0.63926471
+Left,Straight number sequence,NS,-0.059,0.727,0.89860465
+Left,Straight number sequence,N,0.113,0.5,0.81267123
+Left,Straight number sequence,NI,0.006,0.974,1.0
+Left,Straight number sequence,TI,-0.001,0.998,1.0
+Left,Inverted number sequence,A,-0.058,0.731,0.89860465
+Left,Inverted number sequence,T,-0.097,0.564,0.81267123
+Left,Inverted number sequence,TS,-0.291,0.076,0.6075
+Left,Inverted number sequence,NS,0.052,0.756,0.90050847
+Left,Inverted number sequence,N,0.126,0.452,0.75936
+Left,Inverted number sequence,NI,0.013,0.937,0.99883249
+Left,Inverted number sequence,TI,0.048,0.775,0.90416667
+Left,Part A,A,0.225,0.175,0.63926471
+Left,Part A,T,0.208,0.211,0.642
+Left,Part A,TS,0.408,0.011,0.546
+Left,Part A,NS,0.117,0.484,0.79734375
+Left,Part A,N,-0.082,0.626,0.8466879
+Left,Part A,NI,0.003,0.985,1.0
+Left,Part A,TI,0.169,0.31,0.7
+Left,Part B,A,0.096,0.565,0.81267123
+Left,Part B,T,0.057,0.736,0.89860465
+Left,Part B,TS,0.353,0.03,0.546
+Left,Part B,NS,-0.106,0.527,0.81267123
+Left,Part B,N,-0.165,0.322,0.7035
+Left,Part B,NI,-0.099,0.554,0.81267123
+Left,Part B,TI,0.212,0.202,0.63926471
+Left,Verbal Fluency K,A,0.101,0.546,0.81267123
+Left,Verbal Fluency K,T,0.109,0.513,0.81267123
+Left,Verbal Fluency K,TS,-0.048,0.775,0.90416667
+Left,Verbal Fluency K,NS,0.080,0.633,0.8466879
+Left,Verbal Fluency K,N,0.001,0.994,1.0
+Left,Verbal Fluency K,NI,-0.171,0.305,0.7
+Left,Verbal Fluency K,TI,-0.031,0.854,0.95393617
+Left,Verbal Fluency A,A,0.152,0.363,0.70583333
+Left,Verbal Fluency A,T,0.173,0.299,0.7
+Left,Verbal Fluency A,TS,-0.034,0.839,0.95005348
+Left,Verbal Fluency A,NS,0.159,0.339,0.70411765
+Left,Verbal Fluency A,N,0.061,0.714,0.89784431
+Left,Verbal Fluency A,NI,-0.186,0.264,0.7
+Left,Verbal Fluency A,TI,0.069,0.679,0.87073171
+Left,Verbal Fluency S,A,-0.048,0.773,0.90416667
+Left,Verbal Fluency S,T,-0.033,0.846,0.95005348
+Left,Verbal Fluency S,TS,-0.255,0.123,0.63
+Left,Verbal Fluency S,NS,0.072,0.666,0.87073171
+Left,Verbal Fluency S,N,0.152,0.362,0.70583333
+Left,Verbal Fluency S,NI,-0.052,0.756,0.90050847
+Left,Verbal Fluency S,TI,-0.003,0.988,1.0
