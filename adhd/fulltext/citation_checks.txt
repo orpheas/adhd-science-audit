@@ -1,0 +1,100 @@
+1|Fits|The later paper presents inhibition as a proposed organizing mechanism. That matches the theoretical status of Barkley’s model.
+2|Fits|The cited 5.3% is 5.29% rounded. A regional comparison still depends on matching case definitions.
+3|Scope|The US adult figure is 4.4% for ages 18–44. The 11% child figure comes from the companion citation.
+4|Scope|The authors required both WURS and ASRS positivity. The ASRS validation alone supplies no accuracy estimate for this two-test rule.
+5|Open|The four executive domains match. The exact pooled 0.54 and its interval require the original table because the abstract reports domain effects.
+6|Fits|This account correctly describes increased left sensorimotor ALFF in the indexed abstract. Another citing paper reverses it.
+7|Scope|The citing team explicitly reports 85.7% overlap. Treat the new analysis as dependent evidence. Verifying the percentage requires cohort rosters.
+8|Open|The 10% placebo-responder claim needs titration data. The four randomized strategies in the abstract did not include a long-term placebo arm.
+9|Fits|The broad claim of inherited susceptibility matches the family, twin and adoption evidence. It identifies no particular variant.
+10|Mismatch|The citation gives 19% meeting criteria and 62% symptomatic at 25. The source abstract gives about 15% and 65% including partial remission. The distinction survives.
+11|Scope|A roughly twofold sex difference depends on age and informant. The accompanying 9.4% US figure is attributed separately.
+12|Mismatch|The citing paper gives 7.1%. Thomas reports 7.2% with a 6.7–7.8% interval. The 0.1 point difference has little practical effect.
+13|Scope|Delayed maturation here means later peak cortical thickness across sampled points. It does not measure a general developmental age for each child.
+14|Mismatch|The later paper calls 5.47% the teacher-based prevalence. Table 2 gives 5.47 as the adjusted difference from best-estimate assessment. The unadjusted 8.24 is also a difference.
+15|Open|The passage groups three sources for working memory and attention. Without the original text we cannot isolate what Castellanos and Tannock supported.
+16|Scope|Persistence is supported. The following 1.4–3.0% figure should not be attributed to this abstract, which gives 8–12% for children.
+17|Mismatch|The later statement says all 4–5-year-olds. Action statement 1 requires academic or behavioral problems plus relevant symptoms and covers ages 4–18. Universal screening does not follow.
+18|Open|The 70–80% estimate for both age groups needs age-specific twin evidence. Rank 31’s overall 74% alone cannot verify both.
+19|Scope|The volume difference is plausible. The grouped claim about developmental delay needs separate support because trajectories were broadly parallel except in the caudate.
+20|Scope|The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate.
+21|Open|A 60–85% adolescent symptom persistence range requires the longitudinal studies behind the practice guidance. Symptom persistence and diagnosis differ.
+22|Scope|An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts.
+23|Scope|Ward evaluated a cutoff on selected WURS items. AUC summarizes all cutoffs and cannot verify that one cutoff transfers to a new clinic.
+24|Scope|Working memory and parent-rated behavior improved. The broad behavioral wording leaves out the informant and the training completion requirement.
+25|Fits|The direction of symptom change matches the four-year follow-up of 128 boys. Extension to girls requires separate evidence.
+26|Scope|Conduct problems are covered by the review. The grouped citation supplies no single probability specific to adolescents.
+27|Fits|The reported binding constants support the affinity order. Serotonin and dopamine values were about 15 and 290 times the norepinephrine value.
+28|Fits|The quoted 2–7% international range and average near 5% match the review’s child and adolescent estimates.
+29|Fits|The guideline explicitly describes limited access to mental health clinicians. It does not quantify the local supply of parent training.
+30|Scope|The quoted 34–70% comes from adult clinic samples. The review explicitly calls for population studies.
+31|Fits|The twin estimate is 74%. Applying this number to variation captured by common measured variants would change the quantity.
+32|Scope|The 3.4% mean falls inside the cited 3–5% range. Individual countries spanned 1.2–7.3%.
+33|Fits|Moderate verbal impairment matches the reported verbal effects. The larger spatial estimates should remain separate.
+34|Open|The exact 65% and 2.5% are not both established in this abstract. Persistence among diagnosed children cannot by itself determine population prevalence in adults.
+35|Open|The task-specific Results list frontal and anterior insular clusters. Confirm the three-network interpretation and eight-experiment count against the task subset before reuse.
+36|Scope|The US child figure concerns a parent report of ever having received a diagnosis. Current diagnosis was less frequent.
+37|Open|The 5–66% range needs its original definitions and follow-up ages. At rank 10, varying the definition alone changes persistence substantially.
+38|Scope|The citation combines a conceptual review with later imaging studies. Specific network findings cannot all be assigned to the review.
+39|Scope|The later study used parent SNAP-IV ratings for eligibility. The MTA endpoint combined informants and measured treatment success. These rules are not interchangeable.
+40|Open|Educational disadvantage is supported. The exact bachelor’s degree proportions of 12% and 49% need a source table and denominators.
+41|Fits|The 62% medication figure matches children with current ADHD. The same study estimates 5.1% of all US children aged 2–17.
+42|Scope|The adolescent follow-up supports elevated conduct problems. The reported substance use measures should be distinguished from diagnosed substance disorders.
+43|Scope|The candidate-gene review supports inherited vulnerability. The following twin and family numbers have separate references. Concordance and heritability measure different things.
+44|Open|The direction of attenuation with probably blinded ratings matches. The exact neurofeedback effect and p-value require the treatment-specific analysis.
+45|Scope|Parent reports identified more persistent ADHD. Using the same parent for both screening and diagnosis can inflate apparent agreement.
+46|Mismatch|The later paper puts the 62% decline at ages 17–21. The MTA describes ages 13–18 across the two follow-ups. The 62% concerns those initially above the medication threshold.
+47|Scope|The blood pressure paper proposes an analogy. The cross-sectional brain volume comparison cannot explain why a blood pressure association disappeared.
+48|Scope|The first contrast showed weaker anticorrelation. The within-network result used a seed chosen in the same participants. These are dependent results.
+49|Open|The abstract summarizes sex differences across 18 studies. The broad 3:1 to 9:1 prevalence ratio needs a sampling frame and referral context.
+50|Scope|One scan per child in this comparison of boys can show volume differences. A timing delay requires longitudinal evidence from other sources.
+51|Scope|Rubia used fMRI for stopping and timing. The additional PET and electrophysiology findings in the grouped sentence need separate citations.
+52|Fits|The later authors describe altered motivation as a possibility. This is a plausible application of a developmental theory.
+53|Fits|The cited positive association matches the 480-base-pair allele result. The later authors acknowledge disagreement across studies.
+54|Scope|The dual-pathway account separates motivational and executive routes. The added claim about their interaction in daily life needs a direct test.
+55|Scope|The review pools substance-specific odds ratios. An odds ratio above 1.5 need not imply a risk ratio above 1.5, especially for common outcomes.
+56|Open|The exact 10–30% nonresponse range requires a definition of response and the number of stimulant trials allowed per child.
+57|Fits|The review explicitly describes low to moderate agreement. Parent and teacher symptom correlations were .43 and .42. These are not diagnostic agreement percentages.
+58|Scope|The imaging synthesis supports group differences in volume. It cannot date the onset of a developmental difference from group means.
+59|Scope|The citing account assigns an influence to parenting. The review explicitly leaves the direction and mechanisms of family associations uncertain.
+60|Open|The exact sex-specific rates require the underlying prevalence studies. The diagnostic guideline’s age and referral criteria matter for generalization.
+61|Fits|The proposed subgroup with executive deficits is consistent with the paper’s account of causal heterogeneity.
+62|Scope|The early training study reported improvements. The conclusion that evidence is mixed depends on the other studies cited alongside it.
+63|Fits|The review explicitly extends the frontostriatal account to several large-scale systems. The citation preserves that scope.
+64|Scope|The twin cohort reports .75–.91. The lower end of the joint 60–90% range requires other sources.
+65|Fits|The follow-up supports earlier first intercourse. Lifetime conduct severity was also predictive, limiting attribution to ADHD alone.
+66|Fits|The attention analysis implicated dorsolateral prefrontal regions. Inhibition involved a different network, so task choice matters.
+67|Scope|The consensus covers European underrecognition. A comparison of recorded diagnoses with estimated lifetime prevalence mixes ascertainment methods.
+68|Scope|The guideline concerns collaborative treatment planning in pediatric ADHD. The general principle covering all medicine requires broader evidence.
+69|Scope|The cohort supports continuing difficulties into adulthood. Later psychiatric outcomes cannot replace a count of persistent ADHD symptoms. The worldwide childhood estimate in the same sentence has its own citation.
+70|Scope|The review addresses several forms of impulsivity in animal models. Human omission errors cannot be attributed to inattention alone from this citation.
+71|Fits|Both reliability ranges match the abstract. The .90 AUC refers to a four-category scoring approach in a health plan sample.
+72|Fits|The elaborated model explicitly proposes delay aversion alongside a cognitive pathway. The citation presents this as a model.
+73|Scope|The original task was a counting Stroop in eight participants per group. The passage’s pupil and oddball claims depend on the other sources.
+74|Open|The passage labels the cognitive advantage as speculation. The indexed treatment subgroup results cannot verify a difference in cognitive performance.
+75|Open|A joint 50% estimate for depression or anxiety needs a definition of the combined outcome and a denominator. The citation combines clinical cases and high traits.
+76|Fits|The 2.8% overall and 1.4% versus 3.6% income-group averages match Table 2. Individual surveys extended beyond that range.
+77|Scope|The frontal inhibition association supports one premise. It cannot establish the proposed mediation through an EEG ratio.
+78|Open|The paper notes motion-related exclusions. I could not verify a 30–50% failure denominator or a direct fNIRS comparison from this study.
+79|Fits|The emphasis on motivation alongside executive functions matches the proposed dual pathway account.
+80|Scope|The cited trajectories were mostly parallel. Convergence was specific to right parietal thickness and better outcomes. A general maturation delay needs separate evidence.
+81|Scope|The abstract describes boys and girls. The adult-sounding comparison of men and women requires evidence that the differences persist.
+82|Scope|The review discusses catecholamine mechanisms. A task-related activation difference alone cannot measure noradrenaline dysfunction specifically.
+83|Mismatch|The later paper says half of studies found no benefit. Figure 6 counts antisocial behavior outcomes. Multiple outcomes can come from one study.
+84|Scope|The field trial tested diagnostic criteria in 380 referred youths. It cannot establish how much subsequent research each criterion received.
+85|Open|Group EEG differences and correlations with symptom severity are distinct. A strong individual-level association needs a reported coefficient.
+86|Scope|The review discusses prevalence up to one child in twenty. The 7% upper limit in this joint citation requires another source.
+87|Fits|The summary preserves the distributed frontostriatal and frontoparietal pattern. The source also cautions about possible study bias.
+88|Scope|The review discusses connectivity across systems. The specific cerebellar assertion is a secondary synthesis and should be traced to the underlying scans.
+89|Scope|The cohort measured mortality. The broader quality-of-life statement and the nearby heritability number require different sources.
+90|Scope|The PET study measured dopamine receptor and transporter availability. The accompanying claim about lower norepinephrine requires independent evidence.
+91|Scope|The review covers prenatal lifestyle exposures. The pesticide and lead claims in the grouped sentence need separate evidence and family confounding remains possible.
+92|Open|The citing power calculation uses g = .71. The abstract reports .76 for youths and .46 for adults against typical controls. Verify which pooled contrast justified .71.
+93|Scope|The cited US survey found 8.7% in ages 8–15. The grouped 5–7% international estimate cannot be read as this survey’s result.
+94|Open|The 1992 paper predates the 1994 DSM-IV publication. Verify the diagnostic scheme and any retrospective recoding before attributing the stated 16% versus 3% to DSM-IV.
+95|Fits|Dopamine and norepinephrine reuptake inhibition matches the pharmacology review. Country-specific prescribing advice appears under other citations.
+96|Scope|The review repeats 15–65%. The endpoints represent different definitions of persistence at rank 10. They are not an uncertainty interval.
+97|Scope|The review covers stimulant mechanisms and impulsivity. The following rodent task description has a separate reference and is not a human diagnostic test.
+98|Open|The source abstract supports broad memory difficulties. Verbal versus visual short-term memory requires task-level estimates and a direct contrast.
+99|Scope|The inhibition review is one of several sources. A group-level deficit does not establish that every diagnosed individual has all three deficits.
+100|Open|The exact sleep and appetite effects need adverse-event data by drug. The indexed overall treatment response percentage cannot verify their frequencies.
