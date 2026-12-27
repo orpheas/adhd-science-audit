@@ -43,3 +43,32 @@ The authors rate both clinician comparisons as low quality. Figure S4 (pp. 637�
 The expanded paper's prevalence paragraph ends by assigning 2.8% adult and 2.2% childhood to the lowest income group. Those are overall values. The table and preceding text give 1.4% and 0.6% in that group. The ordering remains the same.
 
 For each of 20 surveys and the overall row, multiplying the childhood threshold and subthreshold rates by their respective conditional adult rates and adding the products can reproduce adult prevalence within rounding. Overall, 2.2% × 57.0% contributes 1.254 points and 3.7% × 41.1% contributes 1.521 points. About 55% of estimated adult cases thus come from the group recalling subthreshold childhood ADHD. This is a retrospective, imputed distribution. It cannot establish adult onset or a prospective persistence rate among children with a confirmed diagnosis.
+
+## Ranks 8 and 46 · Did medication use fall by 62%?
+
+[Molina et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/) report a 62% decrease in their abstract. The Results and Discussion clarify the denominator. Among 406 children with complete medication data, 257 met the threshold of medication on more than half of days in the prior year at 14 months, 132 at eight years, and 99 at both assessments.
+
+| At 14 months | Above threshold at eight years | At or below threshold at eight years |
+|---|---:|---:|
+| Above threshold | 99 | 158 |
+| At or below threshold | 33 | 116 |
+
+* **61.5%** of those initially above threshold fell below it or reached the cutoff (158/257). This is the closest match to the abstract.
+* The number above threshold fell by **48.6%** relative to the starting count (125/257). The difference arises because 33 children crossed in the other direction.
+* Among all 406, prevalence fell from 63.3% to 32.5%, a **30.8 percentage point** drop. This threshold cannot establish complete cessation or uninterrupted treatment.
+
+The difference matters in later reviews. [Reference 72 in this paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC9966311/#B72-medicina-59-00338) cites the MTA for a 62% reduction among ages 17–21. The MTA enrolled children aged 7.0–9.9 and describes ages 13–18 across its six- and eight-year visits. It cannot supply that age-specific statistic. [Another review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8093505/#B56) uses cohort-wide wording that obscures the starting denominator.
+
+### Do the eight-year diagnosis rows agree?
+
+[Integer reconstruction](mta_eight.py) finds one solution for each grouping if the descriptive percentages are unweighted, rounded to one decimal, use one denominator per group, and the subtype counts partition all diagnoses. We require each grouping to be compatible with Table 3 and at most 436 respondents.
+
+| Grouping | Reconstructed ADHD diagnoses / assessed |
+|---|---|
+| Table 1, combined care, medication management, behavioral therapy, community care | 34/116, 33/101, 37/112, 27/105 |
+| Table 2, trajectory classes 1–3 | 43/153, 58/219, 30/62 |
+| Both routes to Table 3 | 131/434 (30.2%), comprising 38 combined, 11 hyperactive and 82 inattentive |
+
+The symptom row in Table 1 lists 119, 101, 112 and 104. Those denominators cannot simply be reused for diagnoses. These inferred counts reconcile the percentages without confirming participant identities. They do not reconstruct the adjusted longitudinal models.
+
+Of 579 randomized children, 436 participated at eight years. For the inferred 434 assessed for diagnosis, assigning all 145 remaining children either no diagnosis or a diagnosis yields extreme whole-cohort bounds of 22.6% to 47.7%. These are missing-data scenarios. The original randomized phase lasted 14 months. Similar subsequent outcomes by original assignment cannot establish the effect of continuous medication.
