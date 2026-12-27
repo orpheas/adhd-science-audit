@@ -4,6 +4,8 @@ The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 paper
 
 ## Findings that change how the papers should be used
 
+* [Rank 20](#rank-20) reports a negative interaction between age and sample sex composition. Three approximate fits give the opposite sign. [Rank 22](#rank-22) shows how the medication comparison changes between direct trials and network estimates. See the [source tables and calculations](COMPARISONS.md).
+* [Rank 46](#rank-46) reports a 62% decrease in medication use. That figure describes those initially over the threshold. The net relative decline was 48.6%.
 * [Rank 48](#rank-48) reports negative symptom correlations. Under the published inattention scoring and signed connectivity estimates, the pooled sign must be positive. See the [additional statistical and figure checks](HUNDRED_SENSITIVITY.md).
 * [Rank 78](#rank-78) reports different behavioral responses to medication in two groups. The direct behavioral interactions were nonsignificant. A separate imaging interaction holds up.
 * [Rank 47](#rank-47) has four age-specific intervals that disagree with the nominal significance of the corresponding p-values in PMC. The archived table has clear formatting problems. Do not silently substitute reconstructed signs.

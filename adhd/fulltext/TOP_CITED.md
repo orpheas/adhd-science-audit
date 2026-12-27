@@ -45,6 +45,8 @@ The 4.4% estimate applies to ages 18–44. The authors selected 154 of 3,199 res
 
 Simple weighting gives **4.2163%**. The survey shares round to 99.9%. The authors combined clinical interviews with ten imputed datasets and reported 4.4% with a standard error of 0.6 percentage points. The simple calculation does not duplicate that procedure. The 0.18-point difference is insufficient evidence of an error.
 
+[Rank 32](COMPARISONS.md) estimates 5.2% for the same US survey using fewer predictors. Its Table 2 explicitly attributes the difference to the model. The gap cannot establish an increase over time.
+
 The largest stratum matters most to sensitivity. A hypothetical 0.5% rate there adds 0.429 points, holding the others fixed. That is an illustration, not a revised estimate. The methods also state that the DSM-IV diagnostic hierarchy rule was not applied, limiting separation from other explanations for symptoms. The direction of overall bias is uncertain.
 
 ## Rank 4
@@ -112,7 +114,7 @@ At 14 months, structured medication management and combined treatment improved c
 
 **The direct comparison matters.** Combined treatment had significant advantages over other groups on several additional outcomes where medication management did not. The authors report no significant direct differences between combined treatment and medication management. Comparing two significance labels cannot establish superiority of one active strategy. The absence of a significant difference also leaves open smaller benefits.
 
-Of 579 randomized children, [540](https://pubmed.ncbi.nlm.nih.gov/15060224/) were assessed at two years, [485](https://pubmed.ncbi.nlm.nih.gov/17667478/) at three and [436](https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/#T1) at eight. These are 93.3%, 83.8% and 75.3%. Treatment changed after month 14. The lack of a significant long-term difference by original assignment cannot determine the effect of taking medication continuously.
+Of 579 randomized children, [540](https://pubmed.ncbi.nlm.nih.gov/15060224/) were assessed at two years, [485](https://pubmed.ncbi.nlm.nih.gov/17667478/) at three and [436](https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/#T1) at eight. These are 93.3%, 83.8% and 75.3%. The [eight-year medication counts](COMPARISONS.md) show that the share using medication on most days declined by 48.6% relative to baseline at 14 months. Treatment changed after month 14. The lack of a significant long-term difference by original assignment cannot determine the effect of taking medication continuously.
 
 ## Rank 9
 
