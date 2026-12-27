@@ -15,6 +15,9 @@ with sync_playwright() as pw:
         ('reviews','39919144','risk','retraction'),
         ('reviews','41406085','none','notice'),
         ('reviews','36977764','context','crosses zero'),
+        ('cited','16919409','risk','A 2024 paper reverses'),
+        ('current','PMC11074862','risk','Reference 52 describes'),
+        ('cited','24464188','verify','Two entries'),
         ('cited','19738093','risk','slopes'),
         ('cited','19625983','match','rounding'),
         ('cited','12003449','risk','46%'),
@@ -113,6 +116,11 @@ with sync_playwright() as pw:
         summary.click()
         page.wait_for_selector('details[open] .impact.'+level)
         assert page.evaluate('document.body.scrollWidth') == 375
+    page.evaluate("location.hash='deep'")
+    page.wait_for_function("document.querySelector('#mode').value==='deep'")
+    assert page.locator('main summary').count()==14
+    assert page.locator('main a[href*="TOP_CITED.md#rank-"]').count()==14
+    assert '45.13' in page.locator('main details').last.text_content()
     page.evaluate("location.hash='ranks126'")
     page.wait_for_function("document.querySelector('#mode').value==='ranks126'")
     assert page.locator('main summary').count() == 25
