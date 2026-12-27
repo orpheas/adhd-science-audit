@@ -1,5 +1,7 @@
 # Fourteen highly cited ADHD papers, checked against their evidence
 
+[All 100 reviews, source coverage and additional checks](TOP_100.md)
+
 **Two later citations change what the source says.** One reverses the direction of a resting-state MRI finding ([rank 6](#rank-6)). Another describes a broad persistence estimate as continued diagnosis ([rank 10](#rank-10)). A prevalence meta-analysis has two apparent table errors ([rank 14](#rank-14)). Neither changes its adjusted time-trend result.
 
 We used the first 14 consecutive entries in the [frozen Europe PMC ranking](impact.csv), from 3,811 to 1,199 citations. The index covers 10,555 papers from 1971–2019 identified through selected reference lists. It cannot establish the most cited ADHD papers worldwide. Citation counts determined the order only.

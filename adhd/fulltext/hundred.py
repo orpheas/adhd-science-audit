@@ -1,0 +1,64 @@
+"""Generate the evidence index and reuse the same adjudications in the explorer."""
+from pathlib import Path
+from collections import Counter
+import json
+from report import read
+
+ROOT = Path(__file__).parent
+EXTRA = {
+    15: [('Working memory citation','PMC10466945'),('Variability citation','PMC10749351'),
+         ('ABCD mediation analysis','PMC9763105')],
+    29: [('Correction record','https://pubmed.ncbi.nlm.nih.gov/32111626/')],
+    47: [('Age strata','PMC5933934/#T4'),('Correction record','https://pubmed.ncbi.nlm.nih.gov/28506628/')],
+    49: [('Page 1783 erratum record','https://doi.org/10.1097/00004583-199712000-00033')],
+    83: [('Figure 5','PMC3520745/#F5')],
+    90: [('Figure 3','PMC2958516/#F3'),('JAMA correction record','https://doi.org/10.1001/jama.302.13.1420-a')]
+}
+STATUS = {15:'none',16:'verify',23:'verify',29:'verify',36:'verify',45:'risk',47:'verify',
+          49:'verify',53:'match',78:'risk',83:'context',90:'risk'}
+
+
+def reviews():
+    sources = read('hundred_sources')
+    traces = Counter(r['rank'] for r in read('hundred_trace'))
+    result = {}
+    for row in (ROOT/'hundred_reviews.txt').read_text().splitlines():
+        number,links,headline,analysis = row.split('|')
+        rank = int(number)
+        source = sources[rank-1]
+        assert int(source['rank'])==rank
+        related = [int(x) for x in links.split(',')]
+        extra = [[name, 'https://pmc.ncbi.nlm.nih.gov/articles/'+url if url.startswith('PMC') else url]
+                 for name,url in EXTRA.get(rank,[])]
+        result[source['pmid']] = dict(headline=headline,analysis=analysis,level=STATUS.get(rank,'context'),
+             scope=source['scope'],url=source['source'],paragraphs=traces[number],related=related,extra=extra)
+    return result
+
+
+def generate():
+    data = reviews()
+    notes=json.loads((ROOT/'impact_notes.json').read_text())
+    papers=read('impact')[:100]
+    sources=read('hundred_sources')
+    traces=Counter(r['rank'] for r in read('hundred_trace'))
+    text=['# The 100 most cited papers in the historical ADHD index','',
+          (ROOT/'hundred_intro.md').read_text().strip(),'','## Evidence index','',
+          '| Rank | Report | Citations | Original source checked | Linked paragraphs |',
+          '|---:|---|---:|---|---:|']
+    for i,(p,s) in enumerate(zip(papers,sources,strict=True),1):
+        assert p['pmid']==s['pmid'] and p['rank']==s['rank']==str(i)
+        link=('TOP_CITED.md' if i<=14 else '')+'#rank-'+str(i)
+        text.append(f"| {i} | [{p['title']}]({link}) | {int(p['citations']):,} | [{s['scope']}]({s['source']}) | {traces[str(i)]} |")
+    for p in papers[14:]:
+        r=data[p['pmid']]
+        links=[f"[Rank {j}]({'TOP_CITED.md' if j<=14 else ''}#rank-{j})" for j in r['related']]
+        links.extend(f'[{name}]({url})' for name,url in r['extra'])
+        text.extend(['',f"## Rank {p['rank']}",'',f"### {p['title']}",'',
+            f"[{r['scope']}]({r['url']}) · PMID {p['pmid']} · {int(p['citations']):,} citations",'',
+            '**'+r['headline']+'**','',notes[p['pmid']] if p['rank']!='15' else 'The original is indexed without an abstract in our archive. This is a review of its citation trail.',
+            '',r['analysis'],'','Related evidence · '+' · '.join(links)])
+    return '\n'.join(text)+'\n'
+
+
+if __name__=='__main__':
+    (ROOT/'TOP_100.md').write_text(generate())
