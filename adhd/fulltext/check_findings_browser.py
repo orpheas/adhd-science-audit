@@ -18,9 +18,9 @@ with sync_playwright() as pw:
         ('cited','16919409','risk','A 2024 paper reverses'),
         ('current','PMC11074862','risk','Reference 52 describes'),
         ('cited','24464188','verify','Two entries'),
-        ('cited','19738093','risk','slopes'),
+        ('cited','19738093','risk','PET plots'),
         ('cited','19625983','match','rounding'),
-        ('cited','12003449','risk','46%'),
+        ('cited','12003449','risk','Switching informants'),
         ('history','22912605','risk','The classifier m'),
         ('history','22969710','verify','One row cannot f'),
         ('history','24260229','risk','The 90.18% peak '),
@@ -92,7 +92,7 @@ with sync_playwright() as pw:
         ('history','26307356','verify','Three atlases place'),
         ('history','18590567','context','Four primary pap'),
         ('history','24314347','context','The 212 entries '),
-        ('history','22983386','context','The 55 papers gi'),
+        ('history','22983386','context','Fifty-five imaging studies'),
         ('history','26846227','context','Four of five rep'),
         ('history','30790635','verify','One table lists '),
         ('history','26321911','verify','paired t'),
@@ -116,6 +116,20 @@ with sync_playwright() as pw:
         summary.click()
         page.wait_for_selector('details[open] .impact.'+level)
         assert page.evaluate('document.body.scrollWidth') == 375
+    page.evaluate("location.hash='top100'")
+    page.wait_for_function("document.querySelector('#mode').value==='top100'")
+    assert '31' in page.inner_text('#stats') and '68' in page.inner_text('#stats')
+    for batch in range(4):
+        assert page.locator('main summary').count()==25
+        assert page.locator('main .impact a[href*=".md#rank-"]').count()==25
+        assert page.evaluate('document.body.scrollWidth') == 375
+        if batch<3:
+            page.click('#next')
+    assert 'behavioral interaction' in page.locator('main summary').nth(2).inner_text()
+    assert page.locator('#next').is_disabled()
+    for mode,total in [('deepfull',31),('deepabstract',68)]:
+        page.select_option('#mode',mode)
+        assert f'of {total} records' in page.inner_text('#count')
     page.evaluate("location.hash='deep'")
     page.wait_for_function("document.querySelector('#mode').value==='deep'")
     assert page.locator('main summary').count()==14

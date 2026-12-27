@@ -218,6 +218,11 @@ const judgments={
  27554190:['context','The CBT estimate was smaller against active controls than waiting lists.','Both estimates favored CBT. Separate trial sets cannot establish that the estimates differ significantly.'],
 };
 for(const paper of cited){
+ if(paper.deepReview){
+  const review=paper.deepReview;
+  judgments[paper.pmid]=[review.level,review.headline,review.analysis];
+  continue;
+ }
  const headline=rankedHeadlines[paper.pmid];
  if(headline){
   const [level,line,source]=headline;
@@ -294,6 +299,14 @@ function findingDetail(a,p){
  add(panel,'p',why||descriptions[level]);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.pmid==='38715980'||p.pmid==='16919409')link(panel,'Compare the indexed Zang abstract','https://pubmed.ncbi.nlm.nih.gov/16919409/');
+ if(p.deepReview){
+  const d=p.deepReview;
+  add(panel,'p','Original evidence · '+d.scope+' · '+d.paragraphs+' linked paragraphs located automatically');
+  link(panel,'Read the audit for rank '+p.rank,'https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_100.md#rank-'+p.rank);
+  if(d.scope==='Full text')link(panel,'Open original study',d.url);
+  for(const [label,url] of d.extra)link(panel,label,url);
+  if([47,78,83].includes(p.rank))link(panel,'Check the calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_100.md#what-we-recalculated');
+ }
  if(p.rank<=14){
   const full=[3,7,11,13,14].includes(p.rank);
   add(panel,'p',full?'Deeper review · Original full text and selected tables checked.':'Deeper review · Original abstract checked. See the report for supporting studies and access limits.');

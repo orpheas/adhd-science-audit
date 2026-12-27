@@ -28,6 +28,9 @@ import csv
 archive={r['pmid']:r for r in read('history')}
 notes=json.loads(Path('context.json').read_text())
 insights=json.loads(Path('impact_notes.json').read_text())
+from hundred import reviews as hundred_reviews
+for key,review in hundred_reviews().items():
+    archive[key]['deepReview']=review
 for row in read('impact'):
     key=row['pmid']
     archive[key].update(rank=int(row['rank']),citations=int(row['citations']))
