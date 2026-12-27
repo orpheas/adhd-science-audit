@@ -1,6 +1,7 @@
 """One reviewed downstream use of each historically ranked source."""
 from collections import Counter
 import csv
+from fulltext_scope import FULL
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -18,12 +19,14 @@ def reviewed():
     selected=rows('citation_selection')
     notes=(ROOT/'citation_checks.txt').read_text().splitlines()
     result={}
+    source=[s for s in source if s['rank'] in FULL]
+    selected=[c for c in selected if c['rank'] in FULL]
     for s,c,line in zip(source,selected,notes,strict=True):
         rank,status,note=line.split('|')
-        assert rank==s['rank']==c['rank']==str(len(result)+1)
+        assert rank==s['rank']==c['rank']
         result[s['pmid']]=dict(**s,**{k:c[k] for k in ('citing_pmc','paragraph','rid')},
                                label=LABELS[status],note=note)
-    assert len(result)==100
+    assert len(result)==len(FULL)
     return result
 
 
@@ -42,12 +45,12 @@ def verify_archive():
 def report():
     data=list(reviewed().values())
     counts=Counter(r['label'] for r in data)
-    text=['# How later papers use the historical top 100','',
-          'One citation per ranked source was checked across '+str(len({r['citing_pmc'] for r in data}))+' later papers. Six passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.','',
-          '**The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83). Ranks 10 and 12 have smaller numerical differences.','',
+    text=['# Full-text citation checks in the historical top 100','',
+          'One citation per eligible full-text original was checked across '+str(len({r['citing_pmc'] for r in data}))+' later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.','',
+          '**The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).','',
           '## What was checked','',
           'From [5,565 linked paragraphs](hundred_trace.csv) we prioritized explicit author attribution, numerical statements, single references and reporting verbs. We reviewed the selected claim against the [original evidence available for that rank](TOP_100.md). The sample deliberately favors specific claims. Do not extrapolate a citation error rate from it. Grouped references may support different parts of a sentence.','',
-          'The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.','',
+          'Only references with both full texts qualify. The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.','',
           ' · '.join(f'**{label}** {counts[label]}' for label in LABELS.values()),'',
           'Consistent means the checked point agrees. Scope matters identifies a condition or limit on interpretation. Unresolved means the accessible evidence does not settle the point. Citation mismatch marks a specific discrepancy.','',
           '| Rank | Original evidence | Later article and paragraph | Assessment | What the comparison shows |',
