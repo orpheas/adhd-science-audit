@@ -1,0 +1,220 @@
+match {'left': 3, 'right': 3, 'mirror': 0, 'points': 30, 'box1': '0.0405 0.1248 0.6374 0.4601', 'box2': '0.2097 0.1247 0.8131 0.4598'}
+match {'left': 4, 'right': 6, 'mirror': 0, 'points': 9, 'box1': '0.4989 0.4128 0.7529 0.6905', 'box2': '0.0807 0.5589 0.7807 0.9604'}
+match {'left': 6, 'right': 4, 'mirror': 0, 'points': 9, 'box1': '0.0807 0.5589 0.7807 0.9604', 'box2': '0.4989 0.4128 0.7529 0.6905'}
+match {'left': 8, 'right': 8, 'mirror': 0, 'points': 14, 'box1': '0.0138 0.1399 0.679 0.4754', 'box2': '0.0154 0.648 0.6915 0.9901'}
+match {'left': 16, 'right': 16, 'mirror': 0, 'points': 12, 'box1': '0.0202 0.3053 0.9067 0.3655', 'box2': '0.0202 0.4695 0.9067 0.5303'}
+match {'left': 23, 'right': 23, 'mirror': 0, 'points': 40, 'box1': '0.3026 0.577 0.9274 0.9407', 'box2': '0.3036 0.0809 0.9279 0.4451'}
+match {'left': 25, 'right': 25, 'mirror': 1, 'points': 9, 'box1': '0.0151 0.0578 0.4708 0.9197', 'box2': '0.527 0.0578 0.9834 0.9196'}
+match {'left': 29, 'right': 30, 'mirror': 0, 'points': 10, 'box1': '0.0037 0.011 0.5848 0.775', 'box2': '0.0036 0.0123 0.5629 0.8007'}
+match {'left': 29, 'right': 29, 'mirror': 0, 'points': 9, 'box1': '0.116 0.0077 0.211 0.3981', 'box2': '0.7955 0.0079 0.8748 0.398'}
+match {'left': 30, 'right': 29, 'mirror': 0, 'points': 11, 'box1': '0.0036 0.0123 0.5408 0.6781', 'box2': '0.0037 0.011 0.5642 0.6499'}
+match {'left': 34, 'right': 34, 'mirror': 0, 'points': 11, 'box1': '0.3759 0.3426 0.5776 0.9308', 'box2': '0.7039 0.3459 0.9077 0.9302'}
+match {'left': 48, 'right': 48, 'mirror': 0, 'points': 10, 'box1': '0.0352 0.7859 0.3354 0.9892', 'box2': '0.5036 0.7853 0.8045 0.9907'}
+match {'left': 50, 'right': 50, 'mirror': 0, 'points': 15, 'box1': '0.0354 0.3571 0.399 0.4969', 'box2': '0.5655 0.3571 0.9206 0.4905'}
+match {'left': 51, 'right': 51, 'mirror': 0, 'points': 25, 'box1': '0.0177 0.3588 0.2668 0.9438', 'box2': '0.4846 0.372 0.7327 0.9439'}
+match {'left': 52, 'right': 52, 'mirror': 0, 'points': 16, 'box1': '0.0151 0.1445 0.5625 0.503', 'box2': '0.0177 0.5926 0.5637 0.9616'}
+match {'left': 53, 'right': 55, 'mirror': 0, 'points': 19, 'box1': '0.1362 0.0339 0.6695 0.9614', 'box2': '0.1468 0.0329 0.6825 0.9712'}
+match {'left': 53, 'right': 53, 'mirror': 0, 'points': 14, 'box1': '0.0184 0.6301 0.22 0.9109', 'box2': '0.3309 0.6175 0.5408 0.9091'}
+match {'left': 55, 'right': 53, 'mirror': 0, 'points': 13, 'box1': '0.1468 0.0329 0.6825 0.9623', 'box2': '0.1362 0.0339 0.6695 0.9524'}
+match {'left': 58, 'right': 58, 'mirror': 0, 'points': 23, 'box1': '0.2649 0.5362 0.7201 0.5522', 'box2': '0.2981 0.0296 0.7283 0.0446'}
+match {'left': 59, 'right': 60, 'mirror': 0, 'points': 22, 'box1': '0.0324 0.3164 0.0528 0.7872', 'box2': '0.0342 0.2644 0.0552 0.761'}
+match {'left': 60, 'right': 59, 'mirror': 0, 'points': 21, 'box1': '0.0342 0.2644 0.0552 0.761', 'box2': '0.0324 0.3164 0.0528 0.7872'}
+match {'left': 64, 'right': 64, 'mirror': 0, 'points': 50, 'box1': '0.2447 0.5521 0.9786 0.9236', 'box2': '0.2452 0.0405 0.9789 0.4092'}
+0 crop 1
+0 mirror 1
+0 scale 1
+1 crop 1
+1 mirror 1
+1 scale 1
+2 crop 1
+2 mirror 1
+2 scale 0
+3 crop 1
+3 mirror 1
+3 scale 1
+4 crop 1
+4 mirror 1
+4 scale 1
+5 crop 1
+5 mirror 1
+5 scale 1
+6 crop 1
+6 mirror 1
+6 scale 1
+7 crop 1
+7 mirror 1
+7 scale 1
+8 crop 1
+8 mirror 1
+8 scale 1
+9 crop 1
+9 mirror 1
+9 scale 1
+10 crop 1
+10 mirror 1
+10 scale 0
+11 crop 1
+11 mirror 1
+11 scale 1
+12 crop 1
+12 mirror 1
+12 scale 1
+13 crop 1
+13 mirror 1
+13 scale 1
+14 crop 1
+14 mirror 1
+14 scale 1
+15 crop 1
+15 mirror 1
+15 scale 1
+16 crop 1
+16 mirror 1
+16 scale 0
+17 crop 1
+17 mirror 1
+17 scale 1
+18 crop 1
+18 mirror 1
+18 scale 0
+19 crop 1
+19 mirror 1
+19 scale 1
+20 crop 1
+20 mirror 1
+20 scale 1
+21 crop 1
+21 mirror 1
+21 scale 1
+22 crop 1
+22 mirror 1
+22 scale 1
+23 crop 1
+23 mirror 1
+23 scale 1
+24 crop 1
+24 mirror 1
+24 scale 1
+25 crop 1
+25 mirror 1
+25 scale 1
+26 crop 1
+26 mirror 1
+26 scale 1
+27 crop 1
+27 mirror 1
+27 scale 1
+28 crop 1
+28 mirror 1
+28 scale 1
+29 crop 1
+29 mirror 1
+29 scale 1
+30 crop 1
+30 mirror 1
+30 scale 1
+31 crop 1
+31 mirror 1
+31 scale 1
+32 crop 1
+32 mirror 1
+32 scale 1
+33 crop 1
+33 mirror 1
+33 scale 1
+34 crop 1
+34 mirror 1
+34 scale 1
+35 crop 1
+35 mirror 1
+35 scale 1
+36 crop 1
+36 mirror 1
+36 scale 1
+37 crop 1
+37 mirror 1
+37 scale 1
+38 crop 1
+38 mirror 1
+38 scale 1
+39 crop 1
+39 mirror 1
+39 scale 1
+40 crop 1
+40 mirror 1
+40 scale 1
+41 crop 1
+41 mirror 1
+41 scale 1
+42 crop 1
+42 mirror 1
+42 scale 1
+43 crop 1
+43 mirror 1
+43 scale 1
+44 crop 1
+44 mirror 1
+44 scale 1
+45 crop 1
+45 mirror 1
+45 scale 1
+46 crop 1
+46 mirror 1
+46 scale 1
+47 crop 1
+47 mirror 1
+47 scale 1
+48 crop 1
+48 mirror 1
+48 scale 1
+49 crop 1
+49 mirror 1
+49 scale 1
+50 crop 1
+50 mirror 1
+50 scale 1
+51 crop 1
+51 mirror 1
+51 scale 1
+52 crop 1
+52 mirror 1
+52 scale 1
+53 crop 1
+53 mirror 1
+53 scale 1
+54 crop 1
+54 mirror 1
+54 scale 1
+55 crop 1
+55 mirror 1
+55 scale 1
+56 crop 1
+56 mirror 1
+56 scale 1
+57 crop 1
+57 mirror 1
+57 scale 1
+58 crop 1
+58 mirror 1
+58 scale 1
+59 crop 1
+59 mirror 1
+59 scale 0
+60 crop 1
+60 mirror 1
+60 scale 1
+61 crop 1
+61 mirror 1
+61 scale 1
+62 crop 1
+62 mirror 1
+62 scale 1
+63 crop 1
+63 mirror 1
+63 scale 1
+64 crop 1
+64 mirror 1
+64 scale 1
+65 crop 1
+65 mirror 1
+65 scale 0
