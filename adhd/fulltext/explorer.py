@@ -20,6 +20,11 @@ for r in read('asset_checks'):
 for p in papers.values():
     p['tests'].sort(key=lambda t:t[-1]!='review')
     p['flags']=sum(t[-1]=='review' for t in p['tests'])
+from citation_review import reviewed
+citation_checks=reviewed()
+for check in citation_checks.values():
+    if check['label']=='Citation mismatch':
+        papers[check['citing_pmc']]['citationIssue']=check
 payload=json.dumps(list(papers.values()),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
 
 # Keep the historical publication index and NICE contrasts separate. A study
@@ -29,6 +34,8 @@ archive={r['pmid']:r for r in read('history')}
 notes=json.loads(Path('context.json').read_text())
 insights=json.loads(Path('impact_notes.json').read_text())
 from hundred import reviews as hundred_reviews
+for key,check in citation_checks.items():
+    archive[key]['citationCheck']=check
 for key,review in hundred_reviews().items():
     archive[key]['deepReview']=review
 for row in read('impact'):

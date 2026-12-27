@@ -259,6 +259,10 @@ function assess(p){
  if(p.status==='notice'||/Retraction of|Expression of concern for/i.test(notice))
   return ['none','This record is a publication notice.','Check the linked article to see which findings the notice affects.'];
  if(judgments[p.pmid])return judgments[p.pmid];
+ if(p.citationIssue&&!p.flags){
+  const c=p.citationIssue;
+  return ['verify','A citation differs from the original study at rank '+c.rank+'.',c.note+' This concerns a supporting claim.'];
+ }
  if(p.cross&&['21463041','21451498','31658722','26379533'].includes(p.pmid))
   return ['verify','The unadjusted test crosses .05, but the study used a different method.','The simple recalculation cannot establish that the published conclusion changes.'];
  if(p.cross)return ['verify','A recalculated p-value crosses .05.', 'The ordinary unadjusted test changes the statistical conclusion. Verify the model and any adjustments before interpreting this as an error.'];
@@ -291,6 +295,8 @@ function findingSummary(summary,p){
  const [level,line]=p.finding;
  const row=add(summary,'span');row.className='finding '+level;
  add(row,'b',labels[level]);add(row,'span',line);
+ if(p.citationCheck?.label==='Citation mismatch')add(summary,'span','A later citation changes this finding.').className='citation-mismatch';
+ if(p.citationIssue&&p.flags)add(summary,'span','A supporting citation also needs checking.').className='citation-mismatch';
 }
 function findingDetail(a,p){
  const [level,,why,source]=p.finding;
@@ -313,6 +319,16 @@ function findingDetail(a,p){
   link(panel,'Read the evidence and calculations for rank '+p.rank,'https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_CITED.md#rank-'+p.rank);
   if(p.rank===6)link(panel,'Publisher correction record','https://doi.org/10.1016/j.braindev.2012.01.002');
   if(p.rank===7)link(panel,'Expanded genetic analysis','https://pmc.ncbi.nlm.nih.gov/articles/PMC10914347/');
+ }
+ if(p.citationCheck||p.citationIssue){
+  const c=p.citationCheck||p.citationIssue;
+  const section=add(panel,'section');
+  section.className='citation-check';
+  add(section,'b',p.citationCheck?'Later citation · '+c.label:'Supporting citation · Rank '+c.rank);
+  if(p.citationCheck||!why.includes(c.note))add(section,'p',c.note);
+  link(section,'Citing paper · '+c.citing_pmc,'https://pmc.ncbi.nlm.nih.gov/articles/'+c.citing_pmc+'/#'+c.rid);
+  link(section,'Original record',c.source);
+  link(section,'All 100 citation checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CITATION_REVIEW.md');
  }
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
  if(['39418298','36746929','32210565','36061501','39424632'].includes(p.pmid))link(panel,'Review the imaging calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING_METRICS.md');

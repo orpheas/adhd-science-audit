@@ -126,6 +126,7 @@ with sync_playwright() as pw:
         assert page.locator('main summary').count()==25
         assert page.locator('main .impact a[href*=".md#rank-"]').count()==25
         assert page.evaluate('document.body.scrollWidth') == 375
+        assert page.locator('main .citation-check').count()==25
         if batch<3:
             page.click('#next')
     assert 'behavioral interaction' in page.locator('main summary').nth(2).inner_text()
