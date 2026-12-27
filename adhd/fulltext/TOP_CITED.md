@@ -98,6 +98,8 @@ This changes the interpretation of the prior work in the 2024 paper. It does not
 
 All [12 printed p-values](top_cited_loci.csv) fall below the study’s genome-wide threshold of 5 × 10⁻⁸. Five odds ratios are below one for the listed allele. Expressing each result for the higher-odds allele by taking the reciprocal where necessary gives a range of approximately 1.078–1.198. These are relative odds per allele, not absolute probabilities of diagnosis. This checks the table against the threshold, without recalculating the associations from genotype data.
 
+The annotation paragraph names rs112984125 for the first locus, while Table 1 names rs11420276. [Check which marker was used](HUNDRED_SENSITIVITY.md) before assigning an effect to a specific variant.
+
 The [2023 expansion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10914347/) included 38,691 cases and 186,843 controls. Six of the original 12 loci remained genome-wide significant. The other six still had p below .0008. The analysis expanded earlier cohorts and reused published data, so 6/12 cannot be interpreted as a 50% independent replication rate. The original study also reports imperfect replication in external datasets with differing case definitions.
 
 ## Rank 8

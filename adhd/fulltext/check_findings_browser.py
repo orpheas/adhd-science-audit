@@ -19,6 +19,7 @@ with sync_playwright() as pw:
         ('current','PMC11074862','risk','Reference 52 describes'),
         ('cited','24464188','verify','Two entries'),
         ('cited','19738093','risk','PET plots'),
+        ('cited','17888409','verify','coding check'),
         ('cited','19625983','match','rounding'),
         ('cited','12003449','risk','Switching informants'),
         ('history','22912605','risk','The classifier m'),

@@ -4,6 +4,7 @@ The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 paper
 
 ## Findings that change how the papers should be used
 
+* [Rank 48](#rank-48) reports negative symptom correlations. Under the published inattention scoring and signed connectivity estimates, the pooled sign must be positive. See the [additional statistical and figure checks](HUNDRED_SENSITIVITY.md).
 * [Rank 78](#rank-78) reports different behavioral responses to medication in two groups. The direct behavioral interactions were nonsignificant. A separate imaging interaction holds up.
 * [Rank 47](#rank-47) has four age-specific intervals that disagree with the nominal significance of the corresponding p-values in PMC. The archived table has clear formatting problems. Do not silently substitute reconstructed signs.
 * [Rank 83](#rank-83) counts 55 favorable results among 76 outcomes. Only about 29 outcomes measured improvement against an untreated comparison group. Other favorable results include stability.

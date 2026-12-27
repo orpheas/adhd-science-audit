@@ -10,11 +10,12 @@ EXTRA = {
          ('ABCD mediation analysis','PMC9763105')],
     29: [('Correction record','https://pubmed.ncbi.nlm.nih.gov/32111626/')],
     47: [('Age strata','PMC5933934/#T4'),('Correction record','https://pubmed.ncbi.nlm.nih.gov/28506628/')],
+    48: [('Figure 4','PMC2745053/#F4')],
     49: [('Page 1783 erratum record','https://doi.org/10.1097/00004583-199712000-00033')],
     83: [('Figure 5','PMC3520745/#F5')],
     90: [('Figure 3','PMC2958516/#F3'),('JAMA correction record','https://doi.org/10.1001/jama.302.13.1420-a')]
 }
-STATUS = {15:'none',16:'verify',23:'verify',29:'verify',36:'verify',45:'risk',47:'verify',
+STATUS = {15:'none',16:'verify',23:'verify',29:'verify',36:'verify',45:'risk',47:'verify',48:'verify',
           49:'verify',53:'match',78:'risk',83:'context',90:'risk'}
 
 
@@ -30,6 +31,8 @@ def reviews():
         related = [int(x) for x in links.split(',')]
         extra = [[name, 'https://pmc.ncbi.nlm.nih.gov/articles/'+url if url.startswith('PMC') else url]
                  for name,url in EXTRA.get(rank,[])]
+        if rank in (48,78,90):
+            extra.append(['Sensitivity calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/HUNDRED_SENSITIVITY.md'])
         result[source['pmid']] = dict(headline=headline,analysis=analysis,level=STATUS.get(rank,'context'),
              scope=source['scope'],url=source['source'],paragraphs=traces[number],related=related,extra=extra)
     return result
