@@ -34,6 +34,7 @@ archive={r['pmid']:r for r in read('history')}
 notes=json.loads(Path('context.json').read_text())
 insights=json.loads(Path('impact_notes.json').read_text())
 from hundred import reviews as hundred_reviews
+from fulltext_scope import FULL
 for key,check in citation_checks.items():
     archive[key]['citationCheck']=check
 for key,review in hundred_reviews().items():
@@ -65,6 +66,14 @@ for row in read('older_checks'):
         result='review · 0.05 crossing · unadjusted p range '+t['p_min']+' to '+t['p_max']
     p.setdefault('historical_tests',[]).append([row['location'],row['printed'],result])
 for p in archive.values():
+    if p.get('rank',201)<=100:
+        evidence=FULL.get(str(p['rank']))
+        p['pending']=evidence is None
+        p['source']='Full text pending' if not evidence else 'Full text'
+        for field in ('historical_tests','cross','refs','note','insight','references'):
+            p.pop(field,None)
+        if evidence:
+            p['checkedSection']=evidence['section']
     tests=p.get('historical_tests',[])
     tests.sort(key=lambda t:not t[2].startswith('review'))
     p['flags']=sum(t[2].startswith('review') for t in tests)

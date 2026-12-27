@@ -79,19 +79,9 @@ const rankedHeadlines={
 const judgments={
  24464188:["verify", "Two entries in the prevalence table need checking. The time trend remains uncertain.", "Table 2 gives an upper limit of 45.13 for a 3.32-point difference. A symmetric interval suggests about 5.14. The geography p-value fits six degrees of freedom rather than the printed one. The adjusted time trend allows a decline of 1.6 or an increase of 2.0 percentage points per decade.", "PMC4817588/#dyt261-T2"],
  18024590:["context", "The three-year delay describes cortical points across groups. Nearly half the children had one scan.", "The four waves contributed 446, 230, 118 and 30 scans. The 824 scans reconcile, but only 230 of 446 children had repeat imaging. The published precision concerns modeled cortical points and cannot be applied to an individual child.", "PMC2148343/#T2"],
- 25733754:["context", "The 7.2% estimate cannot serve as a universal threshold for overdiagnosis.", "There were 179 estimates from 175 studies. Comparing a local diagnosis rate with this pooled estimate cannot determine whether individuals were correctly diagnosed. Rank 14 investigates differences between study methods.", ""],
  22976615:["context", "Teacher-based estimates ranged from 7.1% with full criteria to 13.3% using symptoms alone.", "The two estimates come from different sets of studies. For parents the corresponding figures were 6.1% and 8.8%. These comparisons show how definitions and samples matter, without isolating the effect of one rule.", "PMC3441936/#Tab1"],
- 16420712:["risk", "A later paper treats 65% as meeting full criteria. The original estimate was about 15%.", "The concern applies to the citation. In a separate MTA follow-up, 104 of 175 participants who experienced full remission later had partial or full recurrence. Recurrence could not be assessed for 29. A single assessment cannot establish lasting recovery.", "PMC8810708/#T3"],
- 15950004:["context", "The 76% twin estimate and the later 21.6% genetic estimate measure different things.", "The later study estimated the contribution tagged by common variants assuming 5% prevalence. The earlier review drew on 20 twin studies. Subtracting these percentages cannot tell us how much ADHD is environmental.", "PMC6481311/"],
- 10591283:["context", "The trial found no significant direct advantage of combined care over medication management.", "Combined care beat comparison groups on some additional outcomes. A difference in which comparisons reached significance does not establish that the two active strategies differed. Later follow-up tracked changing treatments.", ""],
  30478444:["verify", "All 12 signals pass, but two different markers are named for the first locus.", "Table 1 names rs11420276. The annotation text names rs112984125. Verify the marker before reusing its odds ratio. Six loci also passed in the 2023 study, which reused earlier cohorts. Its other six signals still had p below .0008. This comparison cannot measure independent replication. The original effect estimates were small, with risk-oriented odds ratios around 1.08 to 1.20.", "PMC6481311/#T1"],
- 16919409:["risk","A 2024 paper reverses the direction of one brain-region finding.","The indexed abstract reports increased left sensorimotor activity. Reference 52 in the later paper describes a decrease. This affects the later summary of prior research. The precise scope of the 2012 erratum remains unresolved.","PMC11074862/"],
- 38715980:["risk","Reference 52 describes the left sensorimotor finding in the opposite direction.","This paper describes a decrease in a summary of earlier work. The currently indexed Zang abstract reports an increase. This affects the background comparison and does not establish a problem with the new classification model.","PMC11074862/"],
- 15950006:["context", "A group difference on executive tasks leaves substantial overlap between individuals.", "The reported effect sizes of 0.46 to 0.69 imply about 73–82% overlap if scores follow normal distributions with equal variance. That illustration cannot establish a diagnostic cutoff.", ""],
- 15841682:["context", "A 97.9% accuracy figure does not tell you how often a positive screen is correct.", "Six questions were selected to fit clinical ratings in the NCS-R. In a separate sample of 40 patients with major depression, 14 screened positive. Eleven met symptom-count criteria and three met full DSM-IV criteria. That small sample illustrates why clinical context matters.", "PMC5946096/"],
  16585449:["context", "The US estimate of 4.4% relied on 154 clinical interviews and statistical imputation.", "Table 1 gives about 4.22% by simple weighting. A simpler model for cross-country comparison gave 5.2% in the same US survey. The paper used ten imputed datasets. The lowest-risk group comprised 85.8% of the sample, so even a hypothetical 0.5% rate there would add 0.43 percentage points. The authors did not apply DSM-IV’s diagnostic hierarchy rule.", "PMC2859678/#T1"],
- 17541055:["context", "The 5.29% estimate is a pooled childhood rate, with substantial variation across studies.", "The later analysis at rank 14 estimates a 2.32 percentage point higher prevalence without an impairment requirement. Changing the definition can shift a rate by more than the gap between the two headline estimates at ranks 2 and 12.", "PMC4817588/#dyt261-T2"],
- 9000892:["context", "The inhibition theory predicts a pattern of deficits. How universal is it?", "The later review at rank 5 found moderate average differences across 83 studies, with substantial variation between people. That supports an association. It cannot establish that impaired inhibition causes every case.", ""],
  22912605:["risk", "The classifier missed every ADHD case at two sites.", "Combined three-class accuracy reached 73% at KKI and 76% at OHSU. Binary sensitivity was zero at both sites and 24% overall in Table 4.", "PMC3419970/#T4"],
  22969710:["verify", "One row cannot fit the 169-person test set.", "ReHo accuracy implies 96 correct overall, yet its specificity requires at least 121 correct controls under simple pooled counting. Check averaging and exclusions. The combined model fits and missed 44 of 75 cases.", "PMC3432508/#T4"],
  24260229:["risk", "The 90.18% peak may overstate performance on new patients.", "The authors compared feature sets in 110 people. It is unclear whether each held-out person was excluded from every feature selection step. Leakage remains unconfirmed.", "PMC3834213/#pone-0079476-t003"],
@@ -174,10 +164,6 @@ const judgments={
  33286662:['verify','Site rows add to 797 participants while the paper reports 1,019.','The 68.6% equal-site mean reproduces. Weighting by the disputed site totals gives 66.1%. The KKI sex counts also disagree with the ADHD subtotal.','PMC7517519/#entropy-22-00893-t001'],
  33526765:['context','The adult MRI model scored 0.56 AUC on held-out data, with chance inside the interval.','The age-specific MRI-only models had test AUCs of 0.56 in adults (95% CI 0.49–0.62) and 0.64 in children (0.58–0.69). AUC describes ranking across thresholds.','PMC7851168/'],
  34899414:['risk','The reported 100% SPECT sensitivity and specificity lack a documented test in independent patients.','The post-hoc analysis compared ADHD without comorbidity with healthy controls. Accuracy in new patients remains unknown. Table 1 also conflicts with the text on age and race. None of 40 Table 3 F statistics reproduced under ordinary one-way ANOVA with the stated group sizes and assumed SDs. All 40 central estimates remain nominally significant. See Image forensics for assumptions.','PMC8653781/#T1'],
- 16023516:['verify','An indexed erratum may affect the interpretation of this overview.','Check the corrected text before quoting the proposed mechanisms.'],
- 12003449:['risk','Estimated persistence changed from 5% to 46% depending on who reported symptoms.','The choice of informant materially changes the estimate. Both figures refer to the same follow-up.'],
- 11211365:['context','The 12-point difference uses a secondary definition of treatment success.','The comparison uses a different outcome from the primary MTA analysis.'],
- 7717410:['match','Both reported genetic association p-values reproduce after rounding.','Repeating the analysis with fewer diagnoses does not provide an independent replication.'],
  27866355:['context','All 20 surveys relied on a US model to estimate diagnoses.','The validity of country comparisons depends on how well this model transfers.'],
  11694667:['context','The abstract reports no difference between the two higher doses.','A claim of equivalence would require an appropriate margin and a sufficiently precise comparison.'],
  19625983:['match','All 12 sleep comparisons agree within rounding. One sits at p = .050.','The daytime sleepiness result could fall on either side of .05 before rounding.'],
@@ -250,6 +236,7 @@ function trialFinding(p){
   p.omissions?'No tested omission'+(p.comparison?' or model switch':'')+' changed the interval status.':'The printed group summaries reproduce this row. Bias and trial quality were outside this calculation.'];
 }
 function assess(p){
+ if(p.pending)return ['none','Full text pending','No conclusion is assigned until the original full text has been reviewed.'];
  if(p.metric)return trialFinding(p);
  const notice=p.notices||p.linked_notices||'';
  if(p.status==='retracted'||/Retraction in|Retractedand republished/i.test(notice)){
@@ -303,8 +290,9 @@ function findingDetail(a,p){
  const panel=add(a,'section');panel.className='impact '+level;
  add(panel,'b','What this means');
  add(panel,'p',why||descriptions[level]);
+ if(p.pending)return;
+ if(p.checkedSection)add(panel,'p','Full text checked · '+p.checkedSection);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
- if(p.pmid==='38715980'||p.pmid==='16919409')link(panel,'Compare the indexed Zang abstract','https://pubmed.ncbi.nlm.nih.gov/16919409/');
  if(p.deepReview){
   const d=p.deepReview;
   add(panel,'p','Original evidence · '+d.scope+' · '+d.paragraphs+' linked paragraphs located automatically');
@@ -314,10 +302,7 @@ function findingDetail(a,p){
   if([47,78,83].includes(p.rank))link(panel,'Check the calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_100.md#what-we-recalculated');
  }
  if(p.rank<=14){
-  const full=[3,7,11,13,14].includes(p.rank);
-  add(panel,'p',full?'Deeper review · Original full text and selected tables checked.':'Deeper review · Original abstract checked. See the report for supporting studies and access limits.');
   link(panel,'Read the evidence and calculations for rank '+p.rank,'https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_CITED.md#rank-'+p.rank);
-  if(p.rank===6)link(panel,'Publisher correction record','https://doi.org/10.1016/j.braindev.2012.01.002');
   if(p.rank===7)link(panel,'Expanded genetic analysis','https://pmc.ncbi.nlm.nih.gov/articles/PMC10914347/');
  }
  if(p.citationCheck||p.citationIssue){
@@ -328,7 +313,7 @@ function findingDetail(a,p){
   if(p.citationCheck||!why.includes(c.note))add(section,'p',c.note);
   link(section,'Citing paper · '+c.citing_pmc,'https://pmc.ncbi.nlm.nih.gov/articles/'+c.citing_pmc+'/#'+c.rid);
   link(section,'Original record',c.source);
-  link(section,'All 100 citation checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CITATION_REVIEW.md');
+  link(section,'Full-text citation checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/CITATION_REVIEW.md');
  }
  if(p.insight&&(!why.includes(p.insight)))add(panel,'p',p.insight);
  if(['39418298','36746929','32210565','36061501','39424632'].includes(p.pmid))link(panel,'Review the imaging calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING_METRICS.md');

@@ -9,21 +9,23 @@ with sync_playwright() as pw:
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.set_content(Path(__file__).with_name('explorer.html').read_text())
+    assert page.input_value('#mode')=='top100'
+    assert 'of 31 records' in page.inner_text('#count')
+    assert page.evaluate("cited.filter(p=>p.pending).every(p=>!p.insight&&!p.deepReview&&!p.citationCheck&&!p.historical_tests&&p.finding[0]==='none')")
     page.evaluate("location.hash='issues'")
     page.wait_for_selector('#focus .risk[aria-pressed=true]')
     for view, query, level, phrase in [
         ('reviews','39919144','risk','retraction'),
         ('reviews','41406085','none','notice'),
         ('reviews','36977764','context','crosses zero'),
-        ('cited','16919409','risk','A 2024 paper reverses'),
-        ('current','PMC11074862','risk','Reference 52 describes'),
+        ('cited','16919409','none','Full text pending'),
         ('cited','24464188','verify','Two entries'),
         ('cited','19738093','risk','PET plots'),
         ('cited','19252145','verify','age-by-sex interaction'),
         ('cited','30097390','context','Direct trials'),
         ('cited','17888409','verify','coding check'),
         ('cited','19625983','match','rounding'),
-        ('cited','12003449','risk','Switching informants'),
+        ('cited','12003449','none','Full text pending'),
         ('history','22912605','risk','The classifier m'),
         ('history','22969710','verify','One row cannot f'),
         ('history','24260229','risk','The 90.18% peak '),
@@ -121,23 +123,23 @@ with sync_playwright() as pw:
         assert page.evaluate('document.body.scrollWidth') == 375
     page.evaluate("location.hash='top100'")
     page.wait_for_function("document.querySelector('#mode').value==='top100'")
-    assert '31' in page.inner_text('#stats') and '68' in page.inner_text('#stats')
-    for batch in range(4):
-        assert page.locator('main summary').count()==25
-        assert page.locator('main .impact a[href*=".md#rank-"]').count()==25
+    assert '31' in page.inner_text('#stats') and '69' in page.inner_text('#stats')
+    for batch,size in enumerate([25,6]):
+        assert page.locator('main summary').count()==size
+        assert page.locator('main .citation-check').count()==size
+        assert 'pending' not in page.locator('main').inner_text().lower()
         assert page.evaluate('document.body.scrollWidth') == 375
-        assert page.locator('main .citation-check').count()==25
-        if batch<3:
-            page.click('#next')
-    assert 'behavioral interaction' in page.locator('main summary').nth(2).inner_text()
-    assert page.locator('#next').is_disabled()
-    for mode,total in [('deepfull',31),('deepabstract',68)]:
-        page.select_option('#mode',mode)
-        assert f'of {total} records' in page.inner_text('#count')
+        if not batch: page.click('#next')
+    page.select_option('#mode','pending')
+    assert 'of 69 records' in page.inner_text('#count')
+    for batch,size in enumerate([25,25,19]):
+        assert page.locator('main .impact.none').count()==size
+        assert not page.locator('main .citation-check').count()
+        if batch<2: page.click('#next')
     page.evaluate("location.hash='deep'")
     page.wait_for_function("document.querySelector('#mode').value==='deep'")
-    assert page.locator('main summary').count()==14
-    assert page.locator('main a[href*="TOP_CITED.md#rank-"]').count()==14
+    assert page.locator('main summary').count()==5
+    assert page.locator('main a[href*="TOP_CITED.md#rank-"]').count()==5
     assert '45.13' in page.locator('main details').last.text_content()
     page.evaluate("location.hash='ranks126'")
     page.wait_for_function("document.querySelector('#mode').value==='ranks126'")
