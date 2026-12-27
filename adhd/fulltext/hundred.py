@@ -3,6 +3,7 @@ from pathlib import Path
 from collections import Counter
 import json
 from report import read
+from fulltext_scope import FULL
 
 ROOT = Path(__file__).parent
 EXTRA = {
@@ -26,10 +27,12 @@ def reviews():
     result = {}
     for row in (ROOT/'hundred_reviews.txt').read_text().splitlines():
         number,links,headline,analysis = row.split('|')
+        if number not in FULL:
+            continue
         rank = int(number)
         source = sources[rank-1]
         assert int(source['rank'])==rank
-        related = [int(x) for x in links.split(',')]
+        related = [int(x) for x in links.split(',') if x in FULL]
         extra = [[name, 'https://pmc.ncbi.nlm.nih.gov/articles/'+url if url.startswith('PMC') else url]
                  for name,url in EXTRA.get(rank,[])]
         if rank in (20,22,32,46,76):
@@ -43,7 +46,7 @@ def reviews():
 
 def generate():
     data = reviews()
-    notes=json.loads((ROOT/'impact_notes.json').read_text())
+
     papers=read('impact')[:100]
     sources=read('hundred_sources')
     traces=Counter(r['rank'] for r in read('hundred_trace'))
@@ -53,17 +56,21 @@ def generate():
           '|---:|---|---:|---|---:|']
     for i,(p,s) in enumerate(zip(papers,sources,strict=True),1):
         assert p['pmid']==s['pmid'] and p['rank']==s['rank']==str(i)
+        if str(i) not in FULL:
+            text.append(f"| {i} | [{p['title']}]({s['source']}) | {int(p['citations']):,} | Full text pending | — |")
+            continue
         link=('TOP_CITED.md' if i<=14 else '')+'#rank-'+str(i)
         text.append(f"| {i} | [{p['title']}]({link}) | {int(p['citations']):,} | [{s['scope']}]({s['source']}) | {traces[str(i)]} |")
     for p in papers[14:]:
+        if p['rank'] not in FULL: continue
         r=data[p['pmid']]
         links=[f"[Rank {j}]({'TOP_CITED.md' if j<=14 else ''}#rank-{j})" for j in r['related']]
         links.extend(f'[{name}]({url})' for name,url in r['extra'])
         text.extend(['',f"## Rank {p['rank']}",'',f"### {p['title']}",'',
             f"[{r['scope']}]({r['url']}) · PMID {p['pmid']} · {int(p['citations']):,} citations",'',
-            '**'+r['headline']+'**','',notes[p['pmid']] if p['rank']!='15' else 'The original is indexed without an abstract in our archive. This is a review of its citation trail.',
-            '',r['analysis'],'','Related evidence · '+' · '.join(links)])
-    return '\n'.join(text)+'\n'
+            '**'+r['headline']+'**','','Checked in the original · '+FULL[p['rank']]['section'],
+            '',r['analysis'],'' ,('Related evidence · '+' · '.join(links)) if links else ''])
+    return '\n'.join(text).rstrip()+'\n'
 
 
 if __name__=='__main__':

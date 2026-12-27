@@ -1,8 +1,10 @@
+> **Historical screening archive.** This earlier file includes abstract-based leads. Use the [full-text review](TOP_100.md) for current conclusions.
+
 # Which widely cited ADHD claims need context?
 
-[All 100 reviews, source coverage and additional checks](TOP_100.md)
+[Top 100 full-text coverage](TOP_100.md)
 
-[In-depth reviews of ranks 1–14](TOP_CITED.md) include five original full-text checks and nine abstract-based reviews with supporting evidence. The source counts below describe the initial screen.
+[In-depth reviews of ranks 1–14](TOP_CITED.md) include five original full-text checks with supporting evidence. The source counts below describe the initial screen.
 
 The [ranking](impact.csv) orders all 10,555 historical records by Europe PMC citedByCount from the December 2026 metadata snapshot, breaking ties by PMID as a string. This is a ranking within our selective 1971–2019 index. It excludes newer papers and studies missing from the extracted reference lists. Europe PMC counts differ from Google Scholar and can change. They include citations outside our study sample. The separate sample_citers column counts citing papers among 1,926 sampled articles. Neither measure establishes validity.
 

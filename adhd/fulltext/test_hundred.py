@@ -11,10 +11,11 @@ class HundredReviewTests(unittest.TestCase):
         self.assertEqual(Counter(x['scope'] for x in rows),
                          {'Full text':31,'Abstract':68,'Citation trail only':1})
         self.assertEqual((ROOT/'TOP_100.md').read_text(),generate())
-        self.assertEqual(len(reviews()),86)
+        self.assertEqual(len(reviews()),26)
         for key,d in reviews().items():
             self.assertTrue(all(1<=n<=100 and rows[n-1]['pmid']!=key for n in d['related']))
             self.assertTrue(d['paragraphs']>0)
+            self.assertEqual(d['scope'],'Full text')
 
     def test_traces(self):
         rows=read('hundred_trace')

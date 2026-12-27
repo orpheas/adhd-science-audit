@@ -1,8 +1,8 @@
 The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 papers from 1971–2019 identified in a selected reference network. This review follows ranks 1–100 without skipping inaccessible papers. Citation counts range from 463 to 3,811. This is a historical sample. It excludes later research and papers outside the reference network.
 
-**Coverage matters.** We checked selected original full-text methods, results or tables for 31 papers and original abstracts for 68. Rank 15 has only an indirect review through its citing literature. The [first fourteen reports](TOP_CITED.md) and the 86 below separate reported findings from interpretation, sensitivity checks and open questions. Abstract-based judgments cannot establish that an omitted method was absent from the paper. We did not reanalyze raw scans, participant files or genotype data.
+**Full texts only.** We checked selected original methods, results or tables for 31 of 100 ranked papers. The other 69 remain pending. The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
 
-[One later citation for every rank](CITATION_REVIEW.md) was checked across 79 papers. Six statements differ from their sources. The most consequential change a prevalence difference into an absolute estimate, broaden a screening recommendation, change the ages in a medication follow-up or count outcomes as studies. These are issues in later citations.
+[Citation checks](CITATION_REVIEW.md) require both the original and the citing article in full. Four selected passages differ from the original in meaning. These discrepancies concern the later papers.
 
 ## Findings that change how the papers should be used
 
@@ -12,8 +12,6 @@ The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 paper
 * [Rank 78](#rank-78) reports different behavioral responses to medication in two groups. The direct behavioral interactions were nonsignificant. A separate imaging interaction holds up.
 * [Rank 47](#rank-47) has four age-specific intervals that disagree with the nominal significance of the corresponding p-values in PMC. The archived table has clear formatting problems. Do not silently substitute reconstructed signs.
 * [Rank 83](#rank-83) counts 55 favorable results among 76 outcomes. Only about 29 outcomes measured improvement against an untreated comparison group. Other favorable results include stability.
-* [Rank 39](#rank-39) and [rank 8](TOP_CITED.md#rank-8) use different definitions of success in the same trial. The secondary analysis found a combined-treatment advantage on a threshold outcome. The primary symptom comparison did not show a significant advantage over medication management.
-* [Rank 6](TOP_CITED.md#rank-6) and [rank 10](TOP_CITED.md#rank-10) have later citations that change the meaning of the original results. These concerns apply to the citing statements.
 * [Rank 90](#rank-90) has a conflict between plotted and printed directions. The publisher identifies an incorrect-wording correction. Its title cannot settle the signed estimates.
 
 ## What we recalculated
@@ -35,10 +33,8 @@ The approximation assumes a missing decimal in printed values such as “−019�
 
 ## Audit trail
 
-[Source scope for each rank](hundred_sources.csv) · [Calculations for ranks 15–100](hundred_checks.csv) · [First fourteen calculations](top_cited_checks.csv) · [MRI checks](hundred_mri.csv) · [Citation locations](hundred_trace.csv)
+[Source availability](hundred_sources.csv) · [First five eligible reports](TOP_CITED.md) · [Aggregate checks](hundred_checks.csv) · [Early rank checks](top_cited_checks.csv) · [MRI checks](hundred_mri.csv) · [Review notes](hundred_reviews.txt)
 
-The citation locator found 5,565 paper–paragraph links in 1,457 sampled articles. Each row represents one ranked PMID in one body paragraph, counted once even if cited repeatedly there. Paragraph numbering starts at one in the archived XML. This is an automated locator. Only selected passages received manual interpretation. A match does not establish endorsement or replication. The same study may underlie several papers, as with MTA reports 8, 39, 46 and 74 and the US calibration used in 3, 4, 32 and 76.
+The index preserves citation rank when an original is unavailable. Counts of linked paragraphs measure retrieval only. Earlier abstract screens and citation leads are excluded from these findings. The scope of corrections for ranks 29, 47 and 90 remains unverified.
 
-Seven records had indexed notices in the initial screen. The relevant ranks are 6, 16, 23, 29, 47, 49 and 90. The scope of those corrections was not verified from the complete correction texts. An indexed correction alone does not establish an invalid result or misconduct.
-
-Run `python hundred.py` to rebuild this index from the frozen files and `python -m unittest test_hundred` to verify its coverage. Re-extracting MRI cells and citation links with `python hundred_checks.py` and `python hundred_trace.py` also requires the original PMC cache. Aggregate check inputs are transcribed in code except where extracted from tables. The [review judgments](hundred_reviews.txt) are keyed to this frozen rank order.
+Rebuild with `python hundred.py` and `python citation_review.py`. Use `python -m unittest discover` to test the published records.

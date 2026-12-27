@@ -1,101 +1,101 @@
 rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,source
-1,9000892,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9000892/
-2,17541055,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17541055/
+1,9000892,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9000892/
+2,17541055,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17541055/
 3,16585449,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/
-4,15841682,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15841682/
-5,15950006,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15950006/
-6,16919409,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16919409/
+4,15841682,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15841682/
+5,15950006,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15950006/
+6,16919409,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16919409/
 7,30478444,Full text,0,3,5,https://pmc.ncbi.nlm.nih.gov/articles/PMC6481311/
-8,10591283,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10591283/
-9,15950004,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15950004/
-10,16420712,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16420712/
+8,10591283,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10591283/
+9,15950004,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15950004/
+10,16420712,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16420712/
 11,22976615,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3441936/
-12,25733754,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/25733754/
+12,25733754,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/25733754/
 13,18024590,Full text,7,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/
 14,24464188,Full text,0,2,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/
-15,12154363,Citation trail only,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12154363/
-16,16023516,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16023516/
+15,12154363,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12154363/
+16,16023516,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16023516/
 17,22003063,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/
-18,27189265,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/27189265/
-19,12365958,Abstract,3,0,0,https://pubmed.ncbi.nlm.nih.gov/12365958/
+18,27189265,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/27189265/
+19,12365958,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12365958/
 20,19252145,Full text,0,0,0,https://doi.org/10.1192/bjp.bp.107.048827
-21,17581453,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17581453/
+21,17581453,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17581453/
 22,30097390,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/
-23,8494063,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8494063/
-24,15689731,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15689731/
-25,10784477,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10784477/
-26,2018156,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2018156/
-27,12431845,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12431845/
-28,29033005,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/29033005/
+23,8494063,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8494063/
+24,15689731,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15689731/
+25,10784477,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10784477/
+26,2018156,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2018156/
+27,12431845,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12431845/
+28,29033005,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/29033005/
 29,31570648,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/
 30,24480998,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/
 31,29892054,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889/
 32,17470954,Full text,0,0,0,https://doi.org/10.1192/bjp.bp.106.034389
-33,15782085,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15782085/
-34,26386541,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/26386541/
+33,15782085,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15782085/
+34,26386541,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/26386541/
 35,22983386,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3879048/
 36,24342384,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/
-37,15949990,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949990/
-38,16460990,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16460990/
-39,11211365,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11211365/
-40,8317950,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8317950/
+37,15949990,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949990/
+38,16460990,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16460990/
+39,11211365,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11211365/
+40,8317950,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8317950/
 41,29363986,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/
-42,2387789,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2387789/
-43,19506906,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/19506906/
-44,23360949,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23360949/
-45,12003449,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12003449/
+42,2387789,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2387789/
+43,19506906,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/19506906/
+44,23360949,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23360949/
+45,12003449,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12003449/
 46,19318991,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/
 47,28219628,Full text,0,2,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/
 48,17888409,Full text,1,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2745053/
-49,9256583,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9256583/
-50,8660127,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8660127/
-51,10360128,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10360128/
-52,16209748,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16209748/
-53,7717410,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/7717410/
-54,15949993,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949993/
+49,9256583,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9256583/
+50,8660127,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8660127/
+51,10360128,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10360128/
+52,16209748,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16209748/
+53,7717410,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/7717410/
+54,15949993,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949993/
 55,21382538,Full text,0,8,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/
-56,9546570,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9546570/
+56,9546570,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9546570/
 57,22612200,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/
-58,16950217,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16950217/
-59,11783738,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11783738/
-60,10836893,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10836893/
-61,15949992,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949992/
-62,12424652,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12424652/
+58,16950217,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16950217/
+59,11783738,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11783738/
+60,10836893,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10836893/
+61,15949992,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949992/
+62,12424652,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12424652/
 63,22169776,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/
-64,9183127,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9183127/
-65,16429090,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16429090/
-66,23247506,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23247506/
+64,9183127,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9183127/
+65,16429090,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16429090/
+66,23247506,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23247506/
 67,20815868,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/
-68,11581465,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11581465/
-69,16420713,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16420713/
+68,11581465,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11581465/
+69,16420713,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16420713/
 70,16504359,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC1892795/
-71,17623385,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17623385/
-72,14624804,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/14624804/
-73,10376114,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10376114/
-74,11211363,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11211363/
-75,8238632,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8238632/
+71,17623385,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17623385/
+72,14624804,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/14624804/
+73,10376114,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10376114/
+74,11211363,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11211363/
+75,8238632,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8238632/
 76,27866355,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC5325787/
-77,9055518,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9055518/
+77,9055518,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9055518/
 78,9826728,Full text,8,6,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC24401/
-79,11864715,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11864715/
-80,16651511,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16651511/
-81,11911007,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11911007/
-82,21550021,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/21550021/
+79,11864715,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11864715/
+80,16651511,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16651511/
+81,11911007,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11911007/
+82,21550021,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/21550021/
 83,22947230,Full text,0,7,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3520745/
-84,7943460,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/7943460/
-85,12559224,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12559224/
+84,7943460,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/7943460/
+85,12559224,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12559224/
 86,16946911,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC1525089/
-87,17073984,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17073984/
+87,17073984,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17073984/
 88,20496381,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871159/
-89,25726514,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/25726514/
+89,25726514,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/25726514/
 90,19738093,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2958516/
-91,12777257,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12777257/
-92,23872284,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23872284/
-93,17768285,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17768285/
-94,1514878,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/1514878/
+91,12777257,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12777257/
+92,23872284,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23872284/
+93,17768285,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17768285/
+94,1514878,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/1514878/
 95,29428394,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC8063758/
 96,28830387,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC5567978/
-97,9708845,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9708845/
-98,15291727,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15291727/
-99,11548968,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11548968/
-100,8919704,Abstract,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8919704/
+97,9708845,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9708845/
+98,15291727,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15291727/
+99,11548968,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11548968/
+100,8919704,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8919704/

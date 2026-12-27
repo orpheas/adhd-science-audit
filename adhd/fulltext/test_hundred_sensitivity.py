@@ -27,7 +27,7 @@ class SensitivityTests(unittest.TestCase):
         self.assertGreater(between-within,3.55)
         with open('hundred_tests.csv') as f:
             rows = list(csv.reader(f))[1:]
-        self.assertEqual(len(rows),19)
+        self.assertEqual(len(rows),16)
         self.assertTrue(all(intervals(x)[2] for x in rows))
         self.assertFalse(intervals(['48','t','38','','5.10','=','0.20','','2'])[2])
 

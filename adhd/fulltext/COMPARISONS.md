@@ -44,7 +44,7 @@ The expanded paper's prevalence paragraph ends by assigning 2.8% adult and 2.2% 
 
 For each of 20 surveys and the overall row, multiplying the childhood threshold and subthreshold rates by their respective conditional adult rates and adding the products can reproduce adult prevalence within rounding. Overall, 2.2% × 57.0% contributes 1.254 points and 3.7% × 41.1% contributes 1.521 points. About 55% of estimated adult cases thus come from the group recalling subthreshold childhood ADHD. This is a retrospective, imputed distribution. It cannot establish adult onset or a prospective persistence rate among children with a confirmed diagnosis.
 
-## Ranks 8 and 46 · Did medication use fall by 62%?
+## Rank 46 · Did medication use fall by 62%?
 
 [Molina et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/) report a 62% decrease in their abstract. The Results and Discussion clarify the denominator. Among 406 children with complete medication data, 257 met the threshold of medication on more than half of days in the prior year at 14 months, 132 at eight years, and 99 at both assessments.
 

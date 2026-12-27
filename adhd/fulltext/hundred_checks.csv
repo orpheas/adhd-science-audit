@@ -1,57 +1,24 @@
 rank,check,calculation,value
-19,F upper tail,"F(1,280) = 8.3",0.0042711
-19,F upper tail,"F(1,280) = 12.29",0.0005301
 22,Clinician gap in SMDs,1.02 - 0.78,0.24
-24,Training sample percent,100 * 44 / 53,83.0188679
-24,Training sample percent,100 * 42 / 53,79.245283
-24,Training sample percent,100 * 11 / 53,20.754717
-27,Binding ratio,77 / 5,15.4
-27,Binding ratio,1451 / 5,290.2
 31,Illustrative variance percent,74 / 3,24.6666667
-33,Spatial minus verbal,0.85 - 0.47,0.38
-33,Spatial minus verbal,1.06 - 0.43,0.63
 36,Weighted product (%),10.95 * 82.25 / 100,9.006375
 36,Weighted product (%),11.00 * 82.30 / 100,9.053
 36,Weighted product (%),11.05 * 82.35 / 100,9.099675
-39,Descriptive gap,68 - 56,12
-39,Descriptive gap,68 - 25,43
-40,Descriptive gap,11 - 1,10
-40,Descriptive gap,16 - 4,12
 41,Weighted product (%),9.35 * 89.35 / 100,8.354225
 41,Weighted product (%),9.40 * 89.40 / 100,8.4036
 41,Weighted product (%),9.45 * 89.45 / 100,8.453025
-45,Descriptive gap,46 - 5,41
-45,Descriptive gap,66 - 12,54
-45,Descriptive gap,12 - 5,7
-45,Descriptive gap,66 - 46,20
 46,Absent at follow-up,100 * 143 / 579,24.6977547
-53,Chi-square upper tail,chi2(1) = 7.51,0.0061357
-53,Chi-square upper tail,chi2(1) = 7.29,0.0069339
 55,Reduction in log odds (%),100 * (1 - ln(1.58)/ln(2.29)),44.7922463
 57,Descriptive gap,59 - 35,24
-58,Illustrative overlap (%),200 * Phi(-0.408/2),83.8353499
-61,Any positive (%),100 * (1 - .95^5),22.6219063
-65,Descriptive gap,38 - 4,34
-65,Ratio,38 / 4,9.5
-69,Retained (%),100 * 112 / 140,80.0
-69,Retained (%),100 * 105 / 120,87.5
 76,Descriptive gap,3.6 - 1.4,2.2
 78,F upper tail,"F(1,14) = 7",0.0191876
 78,F upper tail,"F(1,14) = 3.2",0.0952897
 78,F upper tail,"F(1,14) = 9.7",0.0076103
 78,Within-group p,"1 tail(s), t(9) = 1.8",0.0526953
 78,Within-group p,"2 tail(s), t(9) = 1.8",0.1053907
-80,With follow-up and imaging (%),100 * 97 / 163,59.5092025
 83,Implied outcome count,"38% of 76, nearest whole percent",29
 83,Implied outcome count,"22% of 76, nearest whole percent",17
 83,Implied outcome count,"12% of 76, nearest whole percent",9
 83,Studies in both categories,37 + 15 - 48,4
-89,Excess deaths per 10000 person-years,5.85 - 2.21,3.64
-89,Crude ratio,5.85 / 2.21,2.6470588
 90,Shared variance (%),100 * 0.31^2,9.61
 90,Shared variance (%),100 * 0.37^2,13.69
-92,Descriptive gap,0.76 - 0.25,0.51
-93,Neither lower (%),100 - 47.9 - 32,20.1
-93,Neither upper (%),"100 - max(47.9,32)",52.1
-94,Relatives per index participant,822 / (140 + 120),3.1615385
-100,Mean sample,5768 / 155,37.2129032

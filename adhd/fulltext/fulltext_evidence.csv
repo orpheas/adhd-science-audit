@@ -1,0 +1,32 @@
+rank,pmid,source,section,format,body_chars,sha256
+3,16585449,https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/,Table 1,HTML,26912,e79fe7105ca5c284f3bf1149d035ba330384c93969890f4effddc356069359c5
+7,30478444,https://pmc.ncbi.nlm.nih.gov/articles/PMC6481311/,Table 1,HTML,76859,80e8c341614aa160d35ddcadf6b64ef57230dc900f87c1fd1682dfdf57af78c9
+11,22976615,https://pmc.ncbi.nlm.nih.gov/articles/PMC3441936/,Table 1,HTML,43695,4b4599f845d3e49881d913b8424f27a89ebaf447f7b2ef83ce4ab44ad182e226
+13,18024590,https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/,Methods and cortical peak curves,HTML,25711,a0fa0e4dd70a186d5794d3e6c87520ad5fc4ca3a7c20f47b902dee8f31ecffd3
+14,24464188,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/,Table 2,HTML,30559,13a6d1a1793592ecf5d43212814b2a3d1180dd6b2a6a93e0fa94b17c99d79e8e
+17,22003063,https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/,Action statement 1,HTML,63371,2065ed4e2cf6668b7301db4b585d0bf0efc21f48a8edb21d7c88a22794bde541
+20,19252145,https://doi.org/10.1192/bjp.bp.107.048827,"Tables 1 and 3, Figure 1",HTML,45008,1bd100a606772b4442b79a3e506afc2e72ff0ebc1009c656fbb55ea0bc112f87
+22,30097390,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/,"Tables 1 and 2, supplement S12",HTML,51025,93cb4aa6d4220a734650c63435c3388894e844fb6c3712df09f4132884a4a630
+29,31570648,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/,Preschool treatment recommendations,HTML,91345,ae16ea335d262ce970f77609d15fd618197461ff5b7ac289807eba75df78f8ca
+30,24480998,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/,Table 1 and adult clinical studies,HTML,48993,9220f381ab40cd85da1ab35bb0cb13e3a3da9267da5948af27a2b7f723e88474
+31,29892054,https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889/,Twin and GWAS estimates,HTML,39108,f2e0d313a7b24051590de5b060cd81cb591c9bfd7515c313623786b490e9464a
+32,17470954,https://doi.org/10.1192/bjp.bp.106.034389,Table 2 and note 3,HTML,46215,d380e235f4a4ca9be1b3deeef33f75b0245cf21523caa0c6eef4b0adaa45cf65
+35,22983386,https://pmc.ncbi.nlm.nih.gov/articles/PMC3879048/,Methods and task-specific results,HTML,56486,fc7bb813302e456cf523847394000294957e6711bca6227b4f98be08ab7ac861
+36,24342384,https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/,Table 1 and prevalence results,XML,28009,a16d45accbc4e567c661143ec234d1de0b67671f0c06d4fde2d631390dc0e015
+41,29363986,https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/,Current diagnosis and medication results,HTML,54898,7957493940a2cfddd4fd6f0f75c839a16a41fa9ca2dd3abc373e8199d7b19447
+46,19318991,https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/,Tables 1–3 and medication results,HTML,63953,3e361349313431973d3bc988539bd26af179ba54c7185994aca506ffcfebed03
+47,28219628,https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/,Table 4,HTML,47495,7f978ac38adfb4381b426bda80579ddbcd92273b92161158288259bbb774e19f
+48,17888409,https://pmc.ncbi.nlm.nih.gov/articles/PMC2745053/,Table 1 and Figure 4,HTML,24222,d36287b721ce8a3a3836da82369b9b58528fd5973ba965b11d0877e18acf9150
+55,21382538,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/,Cannabis sensitivity analysis,HTML,54850,f73c6d18d437012aeb7266536a021fda81094fa7dd8e3ba0de2c946168e4d44b
+57,22612200,https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/,Subtype stability and inter-rater agreement,HTML,84725,22936a82b0020fd7785483e85196b5da52b962dc113e198a7e7bbd9fb2200984
+63,22169776,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/,Network connectivity discussion,HTML,32976,7b48d0e3d0ca17dd76705ae17cca7fb263d44b2c516edf0dfbbf1e073fa50329
+67,20815868,https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/,Diagnostic assessment,HTML,84088,d4b85c1fcdafe67522710cbae43cc005ad21c6aa288d8697f70060d9af71c799
+70,16504359,https://pmc.ncbi.nlm.nih.gov/articles/PMC1892795/,Stop-signal and delay tasks,HTML,50443,1eff395a1c010b4d1da3863b24a8bc676109255112169b0ea31c8c7a9839ead6
+76,27866355,https://pmc.ncbi.nlm.nih.gov/articles/PMC5325787/,Table 2,HTML,75857,58fba11d1ba160757bc283fbdff567d8d05541cd30764ddf3763984552362774
+78,9826728,https://pmc.ncbi.nlm.nih.gov/articles/PMC24401/,Table 1 and behavioral results,HTML,28042,48c33913980ede93d348889d1ceee148eee44810f7d5bd7952a312316937ab2a
+83,22947230,https://pmc.ncbi.nlm.nih.gov/articles/PMC3520745/,Figures 5 and 6,HTML,52401,5887323954dce7a106bfd8fa35069baca588d4dad41e5e2fc91e7876876cce9a
+86,16946911,https://pmc.ncbi.nlm.nih.gov/articles/PMC1525089/,International comparisons,HTML,36333,b2266ca21e9a9e3c249b76a92eb8ff13c78593d3503ef2cb3c1569954f71bb6c
+88,20496381,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871159/,Connectivity and stimulant studies,HTML,50901,2cf341f4504dc8c78ea35ad1ba779337d591f5136c93f952146cd9ec93dcdbfc
+90,19738093,https://pmc.ncbi.nlm.nih.gov/articles/PMC2958516/,Tables 1–2 and Figure 3,HTML,34522,756f634da9d95d5868bfe4c554cceeb8ee0b1349947862ccc5f7910bd6f22d99
+95,29428394,https://pmc.ncbi.nlm.nih.gov/articles/PMC8063758/,Methods and transporter effects,XML,36450,e0d32e76b593494e3e7a1408c42f942bd4535eecce8d283de1b05c2572c5b3cc
+96,28830387,https://pmc.ncbi.nlm.nih.gov/articles/PMC5567978/,Methods and treatment sequencing,XML,50455,ab30a352105e6a29b5fe3fe8fc961ee11e8a0a57b8976e341f9c20635cf22e44

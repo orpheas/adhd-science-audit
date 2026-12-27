@@ -3,26 +3,6 @@ rank,pmid,source,check,value,unit
 3,16585449,PMC2859678 T1,Weighted approximation if lowest stratum=0.5%,4.6453,percent
 3,16585449,PMC2859678 T1,Weighted approximation if lowest stratum=1%,5.0743,percent
 3,16585449,PMC2859678 T1,Reappraisal fraction,4.814004,percent
-4,15841682,PMC5946096 results,symptom count sensitivity,55.0,percent
-4,15841682,PMC5946096 results,symptom count specificity,85.0,percent
-4,15841682,PMC5946096 results,symptom count PPV,78.571429,percent
-4,15841682,PMC5946096 results,symptom count NPV,65.384615,percent
-4,15841682,PMC5946096 results,symptom count accuracy,70.0,percent
-4,15841682,PMC5946096 results,full DSM-IV sensitivity,60.0,percent
-4,15841682,PMC5946096 results,full DSM-IV specificity,68.571429,percent
-4,15841682,PMC5946096 results,full DSM-IV PPV,21.428571,percent
-4,15841682,PMC5946096 results,full DSM-IV NPV,92.307692,percent
-4,15841682,PMC5946096 results,full DSM-IV accuracy,67.5,percent
-5,15950006,PMID15950006 abstract,Illustrative overlap for d=0.46,81.809177,percent
-5,15950006,PMID15950006 abstract,Illustrative overlap for d=0.69,73.009437,percent
-8,10591283,MTA follow-up,Observed fraction at year 2,93.264249,percent
-8,10591283,MTA follow-up,Observed fraction at year 3,83.765112,percent
-8,10591283,MTA follow-up,Observed fraction at year 8,75.302245,percent
-10,16420712,PMC8810708 T2,full remission at year 16,14.593301,percent
-10,16420712,PMC8810708 T2,partial remission at year 16,45.69378,percent
-10,16420712,PMC8810708 T2,persistent at year 16,39.712919,percent
-10,16420712,PMC8810708 T3,Recurrence among 175,59.428571,percent
-10,16420712,PMC8810708 T3,Recurrence among 146,71.232877,percent
 11,22976615,PMC3441936 Tab1,parent symptom-only minus full,2.7,points
 11,22976615,PMC3441936 Tab1,teacher symptom-only minus full,6.2,points
 13,18024590,PMC2148343 T2,Total scans,824,scans
