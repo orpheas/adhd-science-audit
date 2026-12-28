@@ -7,6 +7,7 @@
 20|Scope|The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate.
 21|Scope|The 60–85% range matches the parameter. Its endpoint is meeting criteria during adolescence, a narrower outcome than continuing to show symptoms.
 22|Scope|An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts.
+28|Fits|The approximate 2–7% range and 5% summary describe community prevalence. Administrative records have different denominators.
 29|Fits|The guideline explicitly describes limited access to mental health clinicians. It does not quantify the local supply of parent training.
 30|Scope|The quoted 34–70% comes from adult clinic samples. The review explicitly calls for population studies.
 31|Fits|The twin estimate is 74%. Applying this number to variation captured by common measured variants would change the quantity.
@@ -32,5 +33,6 @@
 86|Scope|The review discusses prevalence up to one child in twenty. The 7% upper limit in this joint citation requires another source.
 88|Scope|The review discusses connectivity across systems. The specific cerebellar assertion is a secondary synthesis and should be traced to the underlying scans.
 90|Scope|The PET study measured dopamine receptor and transporter availability. The accompanying claim about lower norepinephrine requires independent evidence.
+92|Scope|The 0.71 matches the comparison with typically developing peers. It does not establish the expected effect or statistical power for the citing experiment.
 95|Fits|Dopamine and norepinephrine reuptake inhibition matches the pharmacology review. Country-specific prescribing advice appears under other citations.
 96|Scope|The review repeats 15–65%. The review does not give a single persistence definition for that range. The underlying paper is pending full-text review.

@@ -5,8 +5,8 @@ from citation_review import ROOT, reviewed, report, rows
 class CitationReview(unittest.TestCase):
     def test_trace(self):
         data=reviewed()
-        self.assertEqual(len(data),36)
-        self.assertEqual(len({x['citing_pmc'] for x in data.values()}),32)
+        self.assertEqual(len(data),38)
+        self.assertEqual(len({x['citing_pmc'] for x in data.values()}),34)
         self.assertTrue(all(r['scope']=='Full text' for r in data.values()))
         trace={(x['pmid'], x['citing_pmc'], x['paragraph'],ref)
                for x in rows('hundred_trace') for ref in x['refs'].split()}

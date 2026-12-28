@@ -38,6 +38,8 @@ def reviews():
                  for name,url in EXTRA.get(rank,[])]
         if rank in (20,22,32,46,76):
             extra.append(['Tables and calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/COMPARISONS.md'])
+        if rank in (28,92):
+            extra.append(['Prevalence and response time checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/PREVALENCE_TIMING.md'])
         if rank in (21,34,62):
             extra.append(['Review and figure checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TRAINING_AND_GUIDANCE.md'])
         if rank in (22,46):
