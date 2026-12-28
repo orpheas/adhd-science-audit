@@ -18,7 +18,7 @@ rank,pmid,source,section,format,body_chars,sha256
 47,28219628,https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/,Table 4,HTML,47495,7f978ac38adfb4381b426bda80579ddbcd92273b92161158288259bbb774e19f
 48,17888409,https://pmc.ncbi.nlm.nih.gov/articles/PMC2745053/,Table 1 and Figure 4,HTML,24222,d36287b721ce8a3a3836da82369b9b58528fd5973ba965b11d0877e18acf9150
 53,7717410,https://europepmc.org/articles/PMC1801209?pdf=render,"pp. 994–996, Tables 3–4",PDF,36539,e953cb20ecc83a8c8d11447aa5cdd0dad2b1f62c97740fca3fab8b7b99cc0eec
-55,21382538,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/,Cannabis sensitivity analysis,HTML,54850,f73c6d18d437012aeb7266536a021fda81094fa7dd8e3ba0de2c946168e4d44b
+55,21382538,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/,Methods and publication bias paragraph and Figures 1–8,HTML,54850,f73c6d18d437012aeb7266536a021fda81094fa7dd8e3ba0de2c946168e4d44b
 57,22612200,https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/,Subtype stability and inter-rater agreement,HTML,84725,22936a82b0020fd7785483e85196b5da52b962dc113e198a7e7bbd9fb2200984
 63,22169776,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/,Network connectivity discussion,HTML,32976,7b48d0e3d0ca17dd76705ae17cca7fb263d44b2c516edf0dfbbf1e073fa50329
 67,20815868,https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/,Diagnostic assessment,HTML,84088,d4b85c1fcdafe67522710cbae43cc005ad21c6aa288d8697f70060d9af71c799
