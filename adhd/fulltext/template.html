@@ -248,7 +248,7 @@ function choose(next){
  }
  start=0;draw()
 }
-for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>{location.hash=btn.dataset.view;choose(btn.dataset.view)};
+for(const btn of document.querySelectorAll('#views button'))btn.onclick=()=>{if(location.hash!=='#'+btn.dataset.view)history.pushState(null,'','#'+btn.dataset.view);choose(btn.dataset.view)};
 for(const id of ['query','year','mode','decade'])el(id).oninput=()=>{if(id==='decade')years();start=0;draw()};
 for(const [id,delta] of [['prev',-25],['next',25]])el(id).onclick=()=>{start+=delta;draw();el('query').scrollIntoView()};
 function route(){if(location.hash==='#issues'){
