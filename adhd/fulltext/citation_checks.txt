@@ -16,11 +16,13 @@
 46|Mismatch|The later paper puts the 62% decline at ages 17–21. The MTA describes ages 13–18 across the two follow-ups. The 62% concerns those initially above the medication threshold.
 47|Scope|The blood pressure paper proposes an analogy. The cross-sectional brain volume comparison cannot explain why a blood pressure association disappeared.
 48|Scope|The first contrast showed weaker anticorrelation. The within-network result used a seed chosen in the same participants. These are dependent results.
+53|Fits|The 480 bp allele is the ten-repeat allele. Cook et al. report a preliminary association, consistent with the qualified reference to mixed evidence.
 55|Scope|The review pools substance-specific odds ratios. An odds ratio above 1.5 need not imply a risk ratio above 1.5, especially for common outcomes.
 57|Fits|The review explicitly describes low to moderate agreement. Parent and teacher symptom correlations were .43 and .42. These are not diagnostic agreement percentages.
 63|Fits|The review explicitly extends the frontostriatal account to several large-scale systems. The citation preserves that scope.
 67|Scope|The consensus covers European underrecognition. A comparison of recorded diagnoses with estimated lifetime prevalence mixes ascertainment methods.
 70|Scope|The review addresses several forms of impulsivity in animal models. Human omission errors cannot be attributed to inattention alone from this citation.
+71|Scope|The cited .63–.72 alpha range fits the six items. The .58–.77 retest range applies to their 0–24 sum. The 0–6 count described nearby gave .47–.67. These estimates do not validate the full 18-item total.
 76|Fits|The 2.8% overall and 1.4% versus 3.6% income-group averages match Table 2. Individual surveys extended beyond that range.
 78|Open|The paper notes motion-related exclusions. I could not verify a 30–50% failure denominator or a direct fNIRS comparison from this study.
 83|Mismatch|The later paper says half of studies found no benefit. Figure 6 counts antisocial behavior outcomes. Multiple outcomes can come from one study.

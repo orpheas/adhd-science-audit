@@ -51,7 +51,7 @@ rank,pmid,scope,source
 50,8660127,Abstract,https://pubmed.ncbi.nlm.nih.gov/8660127/
 51,10360128,Abstract,https://pubmed.ncbi.nlm.nih.gov/10360128/
 52,16209748,Abstract,https://pubmed.ncbi.nlm.nih.gov/16209748/
-53,7717410,Abstract,https://pubmed.ncbi.nlm.nih.gov/7717410/
+53,7717410,Full text,https://europepmc.org/articles/PMC1801209?pdf=render
 54,15949993,Abstract,https://pubmed.ncbi.nlm.nih.gov/15949993/
 55,21382538,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/
 56,9546570,Abstract,https://pubmed.ncbi.nlm.nih.gov/9546570/
@@ -69,7 +69,7 @@ rank,pmid,scope,source
 68,11581465,Abstract,https://pubmed.ncbi.nlm.nih.gov/11581465/
 69,16420713,Abstract,https://pubmed.ncbi.nlm.nih.gov/16420713/
 70,16504359,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC1892795/
-71,17623385,Abstract,https://pubmed.ncbi.nlm.nih.gov/17623385/
+71,17623385,Full text,https://europepmc.org/articles/PMC2044504?pdf=render
 72,14624804,Abstract,https://pubmed.ncbi.nlm.nih.gov/14624804/
 73,10376114,Abstract,https://pubmed.ncbi.nlm.nih.gov/10376114/
 74,11211363,Abstract,https://pubmed.ncbi.nlm.nih.gov/11211363/

@@ -1,6 +1,6 @@
 # Full-text citation checks in the historical top 100
 
-One citation per eligible full-text original was checked across 27 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
+One citation per eligible full-text original was checked across 29 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
 
 **The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).
 
@@ -10,7 +10,7 @@ From [5,565 linked paragraphs](hundred_trace.csv) we prioritized explicit author
 
 Only references with both full texts qualify. The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.
 
-**Consistent** 7 · **Scope matters** 18 · **Unresolved** 2 · **Citation mismatch** 4
+**Consistent** 8 · **Scope matters** 19 · **Unresolved** 2 · **Citation mismatch** 4
 
 Consistent means the checked point agrees. Scope matters identifies a condition or limit on interpretation. Unresolved means the accessible evidence does not settle the point. Citation mismatch marks a specific discrepancy.
 
@@ -34,11 +34,13 @@ Consistent means the checked point agrees. Scope matters identifies a condition 
 | 46 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/) | [PMC9966311 ¶79](https://pmc.ncbi.nlm.nih.gov/articles/PMC9966311/#B72-medicina-59-00338) | Citation mismatch | The later paper puts the 62% decline at ages 17–21. The MTA describes ages 13–18 across the two follow-ups. The 62% concerns those initially above the medication threshold. |
 | 47 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/) | [PMC7918102 ¶18](https://pmc.ncbi.nlm.nih.gov/articles/PMC7918102/#B58-ijerph-18-01864) | Scope matters | The blood pressure paper proposes an analogy. The cross-sectional brain volume comparison cannot explain why a blood pressure association disappeared. |
 | 48 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2745053/) | [PMC7481992 ¶2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7481992/#B13) | Scope matters | The first contrast showed weaker anticorrelation. The within-network result used a seed chosen in the same participants. These are dependent results. |
+| 53 | [Full text](https://europepmc.org/articles/PMC1801209?pdf=render) | [PMC7232962 ¶6](https://pmc.ncbi.nlm.nih.gov/articles/PMC7232962/#B10) | Consistent | The 480 bp allele is the ten-repeat allele. Cook et al. report a preliminary association, consistent with the qualified reference to mixed evidence. |
 | 55 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/) | [PMC9448791 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9448791/#CR5) | Scope matters | The review pools substance-specific odds ratios. An odds ratio above 1.5 need not imply a risk ratio above 1.5, especially for common outcomes. |
 | 57 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/) | [PMC9121124 ¶7](https://pmc.ncbi.nlm.nih.gov/articles/PMC9121124/#B67) | Consistent | The review explicitly describes low to moderate agreement. Parent and teacher symptom correlations were .43 and .42. These are not diagnostic agreement percentages. |
 | 63 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/) | [PMC10171499 ¶36](https://pmc.ncbi.nlm.nih.gov/articles/PMC10171499/#hbm26290-bib-0007) | Consistent | The review explicitly extends the frontostriatal account to several large-scale systems. The citation preserves that scope. |
 | 67 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/) | [PMC7527218 ¶5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7527218/#R19) | Scope matters | The consensus covers European underrecognition. A comparison of recorded diagnoses with estimated lifetime prevalence mixes ascertainment methods. |
 | 70 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC1892795/) | [PMC7054716 ¶42](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054716/#B62) | Scope matters | The review addresses several forms of impulsivity in animal models. Human omission errors cannot be attributed to inattention alone from this citation. |
+| 71 | [Full text](https://europepmc.org/articles/PMC2044504?pdf=render) | [PMC9099549 ¶17](https://pmc.ncbi.nlm.nih.gov/articles/PMC9099549/#B46-ijerph-19-05509) | Scope matters | The cited .63–.72 alpha range fits the six items. The .58–.77 retest range applies to their 0–24 sum. The 0–6 count described nearby gave .47–.67. These estimates do not validate the full 18-item total. |
 | 76 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5325787/) | [PMC7303368 ¶9](https://pmc.ncbi.nlm.nih.gov/articles/PMC7303368/#brb31605-bib-0011) | Consistent | The 2.8% overall and 1.4% versus 3.6% income-group averages match Table 2. Individual surveys extended beyond that range. |
 | 78 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC24401/) | [PMC7005005 ¶45](https://pmc.ncbi.nlm.nih.gov/articles/PMC7005005/#B91) | Unresolved | The paper notes motion-related exclusions. I could not verify a 30–50% failure denominator or a direct fNIRS comparison from this study. |
 | 83 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3520745/) | [PMC9035006 ¶37](https://pmc.ncbi.nlm.nih.gov/articles/PMC9035006/#CR16) | Citation mismatch | The later paper says half of studies found no benefit. Figure 6 counts antisocial behavior outcomes. Multiple outcomes can come from one study. |

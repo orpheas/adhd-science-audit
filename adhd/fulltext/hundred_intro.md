@@ -1,6 +1,8 @@
 The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 papers from 1971–2019 identified in a selected reference network. This review follows ranks 1–100 without skipping inaccessible papers. Citation counts range from 463 to 3,811. This is a historical sample. It excludes later research and papers outside the reference network.
 
-**Full texts only.** We checked selected original methods, results or tables for 31 of 100 ranked papers. The other 69 remain pending. The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
+**Full texts only.** We checked selected original methods, results or tables for 33 of 100 ranked papers. The other 67 remain pending. The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
+
+**[Family and screening studies](FAMILY_SCREENING.md).** Rank 53 retains a nominal association when restricted to complete families. At rank 71 the adult screener’s AUC was .90 across four score bands and .64 for a four-positive-item cutoff. The scoring rule matters when citing performance.
 
 [Citation checks](CITATION_REVIEW.md) require both the original and the citing article in full. Four selected passages differ from the original in meaning. These discrepancies concern the later papers.
 

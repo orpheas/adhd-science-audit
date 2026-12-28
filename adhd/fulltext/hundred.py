@@ -37,6 +37,8 @@ def reviews():
                  for name,url in EXTRA.get(rank,[])]
         if rank in (20,22,32,46,76):
             extra.append(['Tables and calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/COMPARISONS.md'])
+        if rank in (53,71):
+            extra.append(['Table checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/FAMILY_SCREENING.md'])
         if rank in (48,78,90):
             extra.append(['Sensitivity calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/HUNDRED_SENSITIVITY.md'])
         result[source['pmid']] = dict(headline=headline,analysis=analysis,level=STATUS.get(rank,'context'),
