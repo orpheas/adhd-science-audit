@@ -5,11 +5,13 @@
 14|Mismatch|The later paper calls 5.47% the teacher-based prevalence. Table 2 gives 5.47 as the adjusted difference from best-estimate assessment. The unadjusted 8.24 is also a difference.
 17|Mismatch|The later statement says all 4–5-year-olds. Action statement 1 requires academic or behavioral problems plus relevant symptoms and covers ages 4–18. Universal screening does not follow.
 20|Scope|The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate.
+21|Scope|The 60–85% range matches the parameter. Its endpoint is meeting criteria during adolescence, a narrower outcome than continuing to show symptoms.
 22|Scope|An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts.
 29|Fits|The guideline explicitly describes limited access to mental health clinicians. It does not quantify the local supply of parent training.
 30|Scope|The quoted 34–70% comes from adult clinic samples. The review explicitly calls for population studies.
 31|Fits|The twin estimate is 74%. Applying this number to variation captured by common measured variants would change the quantity.
 32|Scope|The 3.4% mean falls inside the cited 3–5% range. Individual countries spanned 1.2–7.3%.
+34|Scope|The two numbers are present. The seminar credits separate sources for persistence including partial remission and adult population prevalence. One does not imply the other.
 35|Open|The task-specific Results list frontal and anterior insular clusters. Confirm the three-network interpretation and eight-experiment count against the task subset before reuse.
 36|Scope|The US child figure concerns a parent report of ever having received a diagnosis. Current diagnosis was less frequent.
 41|Fits|The 62% medication figure matches children with current ADHD. The same study estimates 5.1% of all US children aged 2–17.
@@ -19,6 +21,7 @@
 53|Fits|The 480 bp allele is the ten-repeat allele. Cook et al. report a preliminary association, consistent with the qualified reference to mixed evidence.
 55|Scope|The review pools substance-specific odds ratios. An odds ratio above 1.5 need not imply a risk ratio above 1.5, especially for common outcomes.
 57|Fits|The review explicitly describes low to moderate agreement. Parent and teacher symptom correlations were .43 and .42. These are not diagnostic agreement percentages.
+62|Scope|The citation groups several studies as mixed evidence. This pilot reports positive task changes in children aged 7–15. It cannot settle whether preschool training improves academic skills.
 63|Fits|The review explicitly extends the frontostriatal account to several large-scale systems. The citation preserves that scope.
 67|Scope|The consensus covers European underrecognition. A comparison of recorded diagnoses with estimated lifetime prevalence mixes ascertainment methods.
 70|Scope|The review addresses several forms of impulsivity in animal models. Human omission errors cannot be attributed to inattention alone from this citation.

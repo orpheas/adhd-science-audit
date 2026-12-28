@@ -19,7 +19,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 18,27189265,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/27189265/
 19,12365958,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12365958/
 20,19252145,Full text,0,0,0,https://doi.org/10.1192/bjp.bp.107.048827
-21,17581453,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17581453/
+21,17581453,Full text,0,0,0,https://www.aacap.org/App_Themes/AACAP/docs/practice_parameters/jaacap_adhd_2007.pdf
 22,30097390,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/
 23,8494063,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8494063/
 24,15689731,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15689731/
@@ -32,7 +32,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 31,29892054,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889/
 32,17470954,Full text,0,0,0,https://doi.org/10.1192/bjp.bp.106.034389
 33,15782085,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15782085/
-34,26386541,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/26386541/
+34,26386541,Full text,0,0,0,https://orca.cardiff.ac.uk/id/eprint/78414/1/Thapar%20%20Cooper%202015%20Lancet%20ADHD%20review%20-%20final%20accepted%20manuscript.pdf
 35,22983386,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3879048/
 36,24342384,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/
 37,15949990,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949990/
@@ -60,7 +60,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 59,11783738,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11783738/
 60,10836893,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10836893/
 61,15949992,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949992/
-62,12424652,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12424652/
+62,12424652,Full text,0,0,0,https://www.klingberglab.se/pub/TrainingWMChildrenADHD.pdf
 63,22169776,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/
 64,9183127,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9183127/
 65,16429090,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16429090/

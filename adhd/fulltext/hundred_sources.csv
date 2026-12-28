@@ -19,7 +19,7 @@ rank,pmid,scope,source
 18,27189265,Abstract,https://pubmed.ncbi.nlm.nih.gov/27189265/
 19,12365958,Abstract,https://pubmed.ncbi.nlm.nih.gov/12365958/
 20,19252145,Full text,https://doi.org/10.1192/bjp.bp.107.048827
-21,17581453,Abstract,https://pubmed.ncbi.nlm.nih.gov/17581453/
+21,17581453,Full text,https://www.aacap.org/App_Themes/AACAP/docs/practice_parameters/jaacap_adhd_2007.pdf
 22,30097390,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/
 23,8494063,Abstract,https://pubmed.ncbi.nlm.nih.gov/8494063/
 24,15689731,Abstract,https://pubmed.ncbi.nlm.nih.gov/15689731/
@@ -32,7 +32,7 @@ rank,pmid,scope,source
 31,29892054,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889/
 32,17470954,Full text,https://doi.org/10.1192/bjp.bp.106.034389
 33,15782085,Abstract,https://pubmed.ncbi.nlm.nih.gov/15782085/
-34,26386541,Abstract,https://pubmed.ncbi.nlm.nih.gov/26386541/
+34,26386541,Full text,https://orca.cardiff.ac.uk/id/eprint/78414/1/Thapar%20%20Cooper%202015%20Lancet%20ADHD%20review%20-%20final%20accepted%20manuscript.pdf
 35,22983386,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC3879048/
 36,24342384,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/
 37,15949990,Abstract,https://pubmed.ncbi.nlm.nih.gov/15949990/
@@ -60,7 +60,7 @@ rank,pmid,scope,source
 59,11783738,Abstract,https://pubmed.ncbi.nlm.nih.gov/11783738/
 60,10836893,Abstract,https://pubmed.ncbi.nlm.nih.gov/10836893/
 61,15949992,Abstract,https://pubmed.ncbi.nlm.nih.gov/15949992/
-62,12424652,Abstract,https://pubmed.ncbi.nlm.nih.gov/12424652/
+62,12424652,Full text,https://www.klingberglab.se/pub/TrainingWMChildrenADHD.pdf
 63,22169776,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/
 64,9183127,Abstract,https://pubmed.ncbi.nlm.nih.gov/9183127/
 65,16429090,Abstract,https://pubmed.ncbi.nlm.nih.gov/16429090/
