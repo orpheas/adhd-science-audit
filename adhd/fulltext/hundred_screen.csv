@@ -26,7 +26,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 25,10784477,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10784477/
 26,2018156,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2018156/
 27,12431845,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12431845/
-28,29033005,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/29033005/
+28,29033005,Full text,0,0,0,https://kclpure.kcl.ac.uk/ws/files/101894088/ADHD_in_children_and_SAYAL_Publishedonline9October2017_GREEN_AAM.pdf
 29,31570648,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/
 30,24480998,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/
 31,29892054,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889/
@@ -90,7 +90,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 89,25726514,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/25726514/
 90,19738093,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2958516/
 91,12777257,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12777257/
-92,23872284,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23872284/
+92,23872284,Full text,0,0,0,https://www.childrenslearningclinic.com/Publications/CLC_Kofler2013.pdf
 93,17768285,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17768285/
 94,1514878,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/1514878/
 95,29428394,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC8063758/
