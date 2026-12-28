@@ -6,7 +6,7 @@ rank,pmid,source,section,format,body_chars,sha256
 14,24464188,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/,Table 2,HTML,30559,13a6d1a1793592ecf5d43212814b2a3d1180dd6b2a6a93e0fa94b17c99d79e8e
 17,22003063,https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/,Action statement 1,HTML,63371,2065ed4e2cf6668b7301db4b585d0bf0efc21f48a8edb21d7c88a22794bde541
 20,19252145,https://doi.org/10.1192/bjp.bp.107.048827,"Tables 1 and 3, Figure 1",HTML,45008,1bd100a606772b4442b79a3e506afc2e72ff0ebc1009c656fbb55ea0bc112f87
-22,30097390,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/,"Tables 1 and 2, supplement S12",HTML,51025,93cb4aa6d4220a734650c63435c3388894e844fb6c3712df09f4132884a4a630
+22,30097390,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/,"Tables 1 and 2, supplement S10, S12, S15, S16 and S20",HTML,51025,93cb4aa6d4220a734650c63435c3388894e844fb6c3712df09f4132884a4a630
 29,31570648,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/,Preschool treatment recommendations,HTML,91345,ae16ea335d262ce970f77609d15fd618197461ff5b7ac289807eba75df78f8ca
 30,24480998,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/,Table 1 and adult clinical studies,HTML,48993,9220f381ab40cd85da1ab35bb0cb13e3a3da9267da5948af27a2b7f723e88474
 31,29892054,https://pmc.ncbi.nlm.nih.gov/articles/PMC6477889/,Twin and GWAS estimates,HTML,39108,f2e0d313a7b24051590de5b060cd81cb591c9bfd7515c313623786b490e9464a

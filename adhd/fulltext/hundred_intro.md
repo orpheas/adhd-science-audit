@@ -2,6 +2,8 @@ The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 paper
 
 **Full texts only.** We checked selected original methods, results or tables for 33 of 100 ranked papers. The other 67 remain pending. The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
 
+**[Treatment data checks](TREATMENT_CHECKS.md).** We reconstructed 62 medication rankings from 186 comparisons at rank 22 and checked 159 model statistics from the eight-year follow-up at rank 46. The primary conclusions stand.
+
 **[Family and screening studies](FAMILY_SCREENING.md).** Rank 53 retains a nominal association when restricted to complete families. At rank 71 the adult screener’s AUC was .90 across four score bands and .64 for a four-positive-item cutoff. The scoring rule matters when citing performance.
 
 [Citation checks](CITATION_REVIEW.md) require both the original and the citing article in full. Four selected passages differ from the original in meaning. These discrepancies concern the later papers.
