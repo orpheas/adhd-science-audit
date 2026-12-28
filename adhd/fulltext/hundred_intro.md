@@ -12,7 +12,7 @@ The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 paper
 * [Rank 46](#rank-46) reports a 62% decrease in medication use. That figure describes those initially over the threshold. The net relative decline was 48.6%.
 * [Rank 48](#rank-48) reports negative symptom correlations. Under the published inattention scoring and signed connectivity estimates, the pooled sign must be positive. See the [additional statistical and figure checks](HUNDRED_SENSITIVITY.md).
 * [Rank 78](#rank-78) reports different behavioral responses to medication in two groups. The direct behavioral interactions were nonsignificant. A separate imaging interaction holds up.
-* [Rank 47](#rank-47) has four age-specific intervals that disagree with the nominal significance of the corresponding p-values in PMC. The archived table has clear formatting problems. Do not silently substitute reconstructed signs.
+* [Rank 47](#rank-47) cannot exclude small adult differences or modest stimulant effects. [Reanalysis of 21 sites](ENIGMA.md) reproduces the reported site estimates. The article has four age-specific intervals that disagree with the nominal significance of the corresponding p-values in PMC. The archived table has clear formatting problems. Do not silently substitute reconstructed signs.
 * [Rank 83](#rank-83) counts 55 favorable results among 76 outcomes. Only about 29 outcomes measured improvement against an untreated comparison group. Other favorable results include stability.
 * [Rank 90](#rank-90) has a conflict between plotted and printed directions. The publisher identifies an incorrect-wording correction. Its title cannot settle the signed estimates.
 

@@ -15,7 +15,7 @@ rank,pmid,source,section,format,body_chars,sha256
 36,24342384,https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/,Table 1 and prevalence results,XML,28009,a16d45accbc4e567c661143ec234d1de0b67671f0c06d4fde2d631390dc0e015
 41,29363986,https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/,Current diagnosis and medication results,HTML,54898,7957493940a2cfddd4fd6f0f75c839a16a41fa9ca2dd3abc373e8199d7b19447
 46,19318991,https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/,Tables 1–3 and medication results,HTML,63953,3e361349313431973d3bc988539bd26af179ba54c7185994aca506ffcfebed03
-47,28219628,https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/,Table 4,HTML,47495,7f978ac38adfb4381b426bda80579ddbcd92273b92161158288259bbb774e19f
+47,28219628,https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/,Tables 2–5 and corrected appendix sTables 4 and 6–9 and sFigure 5,HTML,47495,7f978ac38adfb4381b426bda80579ddbcd92273b92161158288259bbb774e19f
 48,17888409,https://pmc.ncbi.nlm.nih.gov/articles/PMC2745053/,Table 1 and Figure 4,HTML,24222,d36287b721ce8a3a3836da82369b9b58528fd5973ba965b11d0877e18acf9150
 53,7717410,https://europepmc.org/articles/PMC1801209?pdf=render,"pp. 994–996, Tables 3–4",PDF,36539,e953cb20ecc83a8c8d11447aa5cdd0dad2b1f62c97740fca3fab8b7b99cc0eec
 55,21382538,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/,Methods and publication bias paragraph and Figures 1–8,HTML,54850,f73c6d18d437012aeb7266536a021fda81094fa7dd8e3ba0de2c946168e4d44b
