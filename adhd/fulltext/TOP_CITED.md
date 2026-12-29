@@ -114,3 +114,15 @@ The first calculation is a diagnostic check, not a proposed exact correction. Bo
 The unweighted linear slope across those centers was approximately +0.08 percentage points per decade. Moving earlier and later centers two pixels in opposite directions gave −0.17 to +0.33. Separately, assigning all seven unresolved points to already visible centers in their respective periods gave extreme slopes of −0.50 and +0.69. These are sensitivity scenarios for reading the graph, not confidence limits. The graph alone cannot establish the direction of change. Reproducing the adjusted model requires study weights and moderator data.
 
 [Run the calculations](prevalence_trend.py) with Python, SciPy and NumPy. The [figure register](hundred_images.csv) gives the source image and SHA-256 digest. Europe PMC and Crossref returned no linked correction for this article in this check.
+
+## Full-text access follow-up
+
+The [retrieval log](access_retry.csv) records a repeat search for all 55 pending originals using OpenAlex and Europe PMC, including candidate PDF links and indexed errata. No complete originals were recovered in this pass. Ranks 16, 23 and 49 have erratum references that should be resolved alongside their originals. Blank fields mean no matching entry in the queried metadata. An unsuccessful download does not establish that a paper is unavailable elsewhere.
+
+| Rank | Correction lookup | What we can verify |
+|---|---|---|
+| 16 | [Lancet 367(9506), 210](https://doi.org/10.1016/S0140-6736%2806%2968031-8) | The issue and page match the indexed erratum. The notice text remains unavailable. |
+| 23 | [American Journal of Psychiatry 150(8), 1280](https://doi.org/10.1176/ajp.150.8.1280) | The [indexed wording](https://api.openalex.org/works/W4250668447) identifies a 0–3 response scale on the **Parents’ Rating Scale** in the opening paragraph. It gives no basis to change the Wender Utah self-report cutoff. Effects on the published calculations remain unverified. |
+| 49 | [JAACAP 36(12), 1783](https://doi.org/10.1097/00004583-199712000-00033) | The issue and page match. The notice text remains unavailable. A separate [same-title item on pp. 1136–1139](https://doi.org/10.1097/00004583-199708000-00023) cannot substitute for the [original on pp. 1036–1045](https://doi.org/10.1097/00004583-199708000-00011). |
+
+[Rank 18 at Radboud](https://hdl.handle.net/2066/291735) lists a publisher PDF. The download returned HTTP 403 here. We also checked [the Zenodo record linked to rank 77](https://zenodo.org/records/1234800) without recovering its file. Both remain pending identity and completeness checks.
