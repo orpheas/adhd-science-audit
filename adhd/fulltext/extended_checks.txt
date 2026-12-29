@@ -1,0 +1,25 @@
+110 parent inattention >1.8 LR: 2.109741
+110 parent inattention >2.4 LR: 4.982664
+110 parent hyperactivity >1.8 LR: 3.116334
+110 inattention >1.8 posttest at 20%: 0.345308
+144 childhood to adult: 0.049180
+144 adult without childhood diagnosis: 0.903226
+155 weighted persistence (%): 36.329800
+155 normal approximation lower (%): 27.284000
+155 normal approximation upper (%): 45.316000
+160 motion exclusions: 0.303571
+160 smallest unadjusted p: 0.001583
+160 Bonferroni threshold: 0.000556
+160 smallest Bonferroni p: 0.142510
+160 corrected hits among reported regions: 0.000000
+175 any comorbidity (%): 67.000000
+175 low versus high income crude ratio: 3.750000
+212 repeated exposure approximate p: 0.041068
+215 childhood to age 18: 0.210526
+215 age 18 without childhood diagnosis: 0.679012
+215 without medication-only cases, lower: 0.660131
+215 without medication-only cases, upper: 0.718954
+230 full criteria: 0.354545
+230 full or symptomatic: 0.572727
+230 adding functional impairment: 0.718182
+230 broad persistence: 0.781818
