@@ -1,6 +1,6 @@
 # Full-text citation checks in the historical top 100
 
-One citation per eligible full-text original was checked across 35 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
+One citation per eligible full-text original was checked across 36 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
 
 **The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).
 
@@ -10,13 +10,14 @@ From [5,565 linked paragraphs](hundred_trace.csv) we prioritized explicit author
 
 Only references with both full texts qualify. The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.
 
-**Consistent** 9 · **Scope matters** 24 · **Unresolved** 2 · **Citation mismatch** 4
+**Consistent** 9 · **Scope matters** 25 · **Unresolved** 2 · **Citation mismatch** 4
 
 Consistent means the checked point agrees. Scope matters identifies a condition or limit on interpretation. Unresolved means the accessible evidence does not settle the point. Citation mismatch marks a specific discrepancy.
 
 | Rank | Original evidence | Later article and paragraph | Assessment | What the comparison shows |
 |---:|---|---|---|---|
 | 3 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/) | [PMC8785267 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8785267/#bibr19-10870547211020073) | Scope matters | The US adult figure is 4.4% for ages 18–44. The 11% child figure comes from the companion citation. |
+| 6 | [Full text](https://helab.bnu.edu.cn/wp-content/uploads/pdf/Zang-Brain%20&%20Develop-2007.pdf) | [PMC9529483 ¶3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9529483/#B7) | Scope matters | The listed directions correspond to selected peaks in Table 1. A separate cluster spanning left cerebellum and fusiform gyrus went in the opposite direction. These exploratory results do not describe the whole cerebellum. |
 | 7 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6481311/) | [PMC7419307 ¶40](https://pmc.ncbi.nlm.nih.gov/articles/PMC7419307/#CR6) | Scope matters | The citing team explicitly reports 85.7% overlap. Treat the new analysis as dependent evidence. Verifying the percentage requires cohort rosters. |
 | 11 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3441936/) | [PMC11427612 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427612/#R61) | Scope matters | A roughly twofold sex difference depends on age and informant. The accompanying 9.4% US figure is attributed separately. |
 | 13 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/) | [PMC11194347 ¶26](https://pmc.ncbi.nlm.nih.gov/articles/PMC11194347/#B88) | Scope matters | Delayed maturation here means later peak cortical thickness across sampled points. It does not measure a general developmental age for each child. |

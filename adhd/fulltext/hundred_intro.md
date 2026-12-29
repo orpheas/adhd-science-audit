@@ -1,6 +1,8 @@
 The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 papers from 1971–2019 identified in a selected reference network. This review follows ranks 1–100 without skipping inaccessible papers. Citation counts range from 463 to 3,811. This is a historical sample. It excludes later research and papers outside the reference network.
 
-**Full texts only.** We checked selected original methods, results or tables for 39 of 100 ranked papers. The other 61 remain pending. The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
+**Full texts only.** We checked selected original methods, results or tables for 40 of 100 ranked papers. The other 60 remain pending. The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
+
+**[Resting-state imaging](ZANG_ALFF.md).** At rank 6 the 11 reported peaks agree in direction with the published plot. These were exploratory comparisons. The scope of the linked erratum remains unresolved.
 
 **[Prevalence and reaction times](PREVALENCE_TIMING.md).** Rank 28 distinguishes community prevalence from recorded diagnoses. At rank 92 the comparison group matters when interpreting differences in reaction time variability.
 

@@ -10,7 +10,7 @@ with sync_playwright() as pw:
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.set_content(Path(__file__).with_name('explorer.html').read_text())
     assert page.input_value('#mode')=='top100'
-    assert 'of 39 records' in page.inner_text('#count')
+    assert 'of 40 records' in page.inner_text('#count')
     assert page.evaluate("cited.filter(p=>p.pending).every(p=>!p.insight&&!p.deepReview&&!p.citationCheck&&!p.historical_tests&&p.finding[0]==='none')")
     page.evaluate("location.hash='issues'")
     page.wait_for_selector('#focus .risk[aria-pressed=true]')
@@ -18,7 +18,7 @@ with sync_playwright() as pw:
         ('reviews','39919144','risk','retraction'),
         ('reviews','41406085','none','notice'),
         ('reviews','36977764','context','crosses zero'),
-        ('cited','16919409','none','Full text pending'),
+        ('cited','16919409','context','11 scanner peaks'),
         ('cited','24464188','verify','Two entries'),
         ('cited','19738093','risk','PET plots'),
         ('cited','19252145','verify','age-by-sex interaction'),
@@ -123,23 +123,23 @@ with sync_playwright() as pw:
         assert page.evaluate('document.body.scrollWidth') == 375
     page.evaluate("location.hash='top100'")
     page.wait_for_function("document.querySelector('#mode').value==='top100'")
-    assert '39' in page.inner_text('#stats') and '61' in page.inner_text('#stats')
-    for batch,size in enumerate([25,14]):
+    assert '40' in page.inner_text('#stats') and '60' in page.inner_text('#stats')
+    for batch,size in enumerate([25,15]):
         assert page.locator('main summary').count()==size
         assert page.locator('main .citation-check').count()==size
         assert 'pending' not in page.locator('main').inner_text().lower()
         assert page.evaluate('document.body.scrollWidth') == 375
         if not batch: page.click('#next')
     page.select_option('#mode','pending')
-    assert 'of 61 records' in page.inner_text('#count')
-    for batch,size in enumerate([25,25,11]):
+    assert 'of 60 records' in page.inner_text('#count')
+    for batch,size in enumerate([25,25,10]):
         assert page.locator('main .impact.none').count()==size
         assert not page.locator('main .citation-check').count()
         if batch<2: page.click('#next')
     page.evaluate("location.hash='deep'")
     page.wait_for_function("document.querySelector('#mode').value==='deep'")
-    assert page.locator('main summary').count()==5
-    assert page.locator('main a[href*="TOP_CITED.md#rank-"]').count()==5
+    assert page.locator('main summary').count()==6
+    assert page.locator('main a[href*="TOP_CITED.md#rank-"]').count()==6
     assert '45.13' in page.locator('main details').last.text_content()
     page.evaluate("location.hash='ranks126'")
     page.wait_for_function("document.querySelector('#mode').value==='ranks126'")

@@ -7,6 +7,8 @@ from fulltext_scope import FULL
 
 ROOT = Path(__file__).parent
 EXTRA = {
+    6: [('Image and peak checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ZANG_ALFF.md'),
+        ('2012 erratum','https://doi.org/10.1016/j.braindev.2012.01.002')],
     15: [('Working memory citation','PMC10466945'),('Variability citation','PMC10749351'),
          ('ABCD mediation analysis','PMC9763105')],
     29: [('Correction record','https://pubmed.ncbi.nlm.nih.gov/32111626/')],
