@@ -40,3 +40,25 @@ class SurveyReplication(unittest.TestCase):
             self.assertAlmostEqual(sum(float(x['estimate']) for x in cells),100,5)
             self.assertEqual(int(data['current']['domain_n']),45736)
             self.assertEqual(int(data['current']['events_or_reference_n']),4259)
+
+    def test_trend_ratios(self):
+        def key(row):
+            return row['group'],row['outcome'],row['base']
+        calc={key(r):r for r in rows('nsch_ratios')}
+        reported=rows('nsch_table2')
+        self.assertEqual(len(set(map(key,reported))),24)
+        for row in reported:
+            for field in ('ratio','lower','upper'):
+                self.assertEqual(round(float(calc[key(row)][field]),2),float(row[field]))
+        for metric in ('ever','current','medication'):
+            self.assertGreater(float(calc['landline',metric,'2007']['lower']),1)
+
+    def test_age_interaction(self):
+        results={r['contrast']:r for r in rows('nsch_age') if r['scale']=='logit'}
+        for key,value in [('age by year',2.57),('combined other race',7.30),('highest education HS',4.05)]:
+            self.assertEqual(round(float(results[key]['F']),2),value)
+        self.assertEqual(round(float(results['age by year']['p']),4),.0359)
+        self.assertEqual(round(float(results['15-17']['p']),4),.0080)
+        counts=[int(r['n']) for r in rows('nsch_rates') if r['group']=='all' and r['outcome']=='ever']
+        self.assertEqual(counts,[79264,73123,76015])
+        self.assertEqual(sum(counts)-204,int(results['age by year']['df']))
