@@ -9,12 +9,14 @@ rank,pmid,source,section,format,body_chars,sha256
 11,22976615,https://pmc.ncbi.nlm.nih.gov/articles/PMC3441936/,Table 1,HTML,43695,4b4599f845d3e49881d913b8424f27a89ebaf447f7b2ef83ce4ab44ad182e226
 13,18024590,https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/,Methods and cortical peak curves,HTML,25711,a0fa0e4dd70a186d5794d3e6c87520ad5fc4ca3a7c20f47b902dee8f31ecffd3
 14,24464188,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/,Table 2,HTML,30559,13a6d1a1793592ecf5d43212814b2a3d1180dd6b2a6a93e0fa94b17c99d79e8e
+15,12154363,https://www.nature.com/articles/nrn896.pdf,"Publisher PDF pp. 617–628, proposed traits and Figure 4",PDF,127196,738a977892f687d4ac1a0ab133fed84097c2de0872832c53cf55f8bef603fd59
 17,22003063,https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/,Action statement 1,HTML,63371,2065ed4e2cf6668b7301db4b585d0bf0efc21f48a8edb21d7c88a22794bde541
 18,27189265,https://sebastiaandovis.com/wp-content/uploads/2015/11/Faraone-et-al-2015-ADHD.pdf,"Prevalence p. 1, medication adherence p. 12, references 2 and 150",PDF,240649,b97ea0af880777bc6355e78dbfc20ff5e30402190c6050a6ca70cb431e6d4728
 20,19252145,https://doi.org/10.1192/bjp.bp.107.048827,"Tables 1 and 3, Figure 1",HTML,45008,1bd100a606772b4442b79a3e506afc2e72ff0ebc1009c656fbb55ea0bc112f87
 21,17581453,https://www.aacap.org/App_Themes/AACAP/docs/practice_parameters/jaacap_adhd_2007.pdf,"pp. 895–896 and 912–913, Recommendations 10–13",PDF,186319,4d1e67d46332069d285e2f64299f048b9e4d563abd946a6a2929ff6af4e46ee1
 22,30097390,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/,"Tables 1 and 2, supplement S10, S12, S15, S16 and S20",HTML,51025,93cb4aa6d4220a734650c63435c3388894e844fb6c3712df09f4132884a4a630
 24,15689731,https://www.klingberglab.se/pub/CompTrainWM.pdf,"pp. 177–186, Figures 1–2 and Tables 1–3",PDF,58882,7eceb3f4b44e2b40f0a0d4b5218dc71f51aa3f527b39445003a0daf4de888cda
+27,12431845,https://www.nature.com/articles/1395936.pdf,"Publisher PDF pp. 699–711, Figures 2–3 and regional comparisons",PDF,82872,a4067e93598cf7a2aa924f136fa729dccec54dd8b5510b4af99b0ede2685561f
 28,29033005,https://kclpure.kcl.ac.uk/ws/files/101894088/ADHD_in_children_and_SAYAL_Publishedonline9October2017_GREEN_AAM.pdf,Tables 1–3 and search flow diagrams,PDF,95289,c64a50ff6bc6aa38273e2d4243756c9c92ac818a9256175960188e34b0d483b3
 29,31570648,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/,Preschool treatment recommendations,HTML,91345,ae16ea335d262ce970f77609d15fd618197461ff5b7ac289807eba75df78f8ca
 30,24480998,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/,Table 1 and adult clinical studies,HTML,48993,9220f381ab40cd85da1ab35bb0cb13e3a3da9267da5948af27a2b7f723e88474
@@ -24,12 +26,14 @@ rank,pmid,source,section,format,body_chars,sha256
 35,22983386,https://pmc.ncbi.nlm.nih.gov/articles/PMC3879048/,Methods and task-specific results,HTML,56486,fc7bb813302e456cf523847394000294957e6711bca6227b4f98be08ab7ac861
 36,24342384,https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/,Table 1 and prevalence results,XML,28009,a16d45accbc4e567c661143ec234d1de0b67671f0c06d4fde2d631390dc0e015
 41,29363986,https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/,Current diagnosis and medication results,HTML,54898,7957493940a2cfddd4fd6f0f75c839a16a41fa9ca2dd3abc373e8199d7b19447
+43,19506906,https://link.springer.com/content/pdf/10.1007/s00439-009-0694-x.pdf,"Publisher PDF pp. 51–90, statistical methods and Table 1",PDF,240642,2b1468b85bbd74ca0d41d64fc7021a441555a4e2aba80fe3a713aa74dd9e555e
 46,19318991,https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/,Tables 1–3 and medication results,HTML,63953,3e361349313431973d3bc988539bd26af179ba54c7185994aca506ffcfebed03
 47,28219628,https://pmc.ncbi.nlm.nih.gov/articles/PMC5933934/,Tables 2–5 and corrected appendix sTables 4 and 6–9 and sFigure 5,HTML,47495,7f978ac38adfb4381b426bda80579ddbcd92273b92161158288259bbb774e19f
 48,17888409,https://pmc.ncbi.nlm.nih.gov/articles/PMC2745053/,Table 1 and Figure 4,HTML,24222,d36287b721ce8a3a3836da82369b9b58528fd5973ba965b11d0877e18acf9150
 53,7717410,https://europepmc.org/articles/PMC1801209?pdf=render,"pp. 994–996, Tables 3–4",PDF,36539,e953cb20ecc83a8c8d11447aa5cdd0dad2b1f62c97740fca3fab8b7b99cc0eec
 55,21382538,https://pmc.ncbi.nlm.nih.gov/articles/PMC3180912/,Methods and publication bias paragraph and Figures 1–8,HTML,54850,f73c6d18d437012aeb7266536a021fda81094fa7dd8e3ba0de2c946168e4d44b
 57,22612200,https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/,Subtype stability and inter-rater agreement,HTML,84725,22936a82b0020fd7785483e85196b5da52b962dc113e198a7e7bbd9fb2200984
+59,11783738,https://link.springer.com/content/pdf/10.1023/A:1017592030434.pdf,"Publisher PDF pp. 183–207, Family Stress and recommendations",PDF,196471,3a932732b9ec7a7d2cd5f2942c481c06513196dccd45456f900bf24662ef0f5c
 62,12424652,https://www.klingberglab.se/pub/TrainingWMChildrenADHD.pdf,"pp. 782–787, Tables 1–2 and Figure 1",PDF,43963,09023fdc33c18f6a3e094a6c80f220d385be591cb9ea0ac7746b54b8a9eab493
 63,22169776,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/,Network connectivity discussion,HTML,32976,7b48d0e3d0ca17dd76705ae17cca7fb263d44b2c516edf0dfbbf1e073fa50329
 67,20815868,https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/,Diagnostic assessment,HTML,84088,d4b85c1fcdafe67522710cbae43cc005ad21c6aa288d8697f70060d9af71c799

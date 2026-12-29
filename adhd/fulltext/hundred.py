@@ -25,7 +25,7 @@ EXTRA = {
     83: [('Figure 5','PMC3520745/#F5')],
     90: [('Figure 3','PMC2958516/#F3'),('JAMA correction record','https://doi.org/10.1001/jama.302.13.1420-a')]
 }
-STATUS = {8:'verify',15:'none',16:'verify',20:'verify',23:'verify',29:'verify',36:'context',45:'risk',46:'verify',47:'risk',48:'verify',
+STATUS = {8:'verify',15:'context',43:'risk',16:'verify',20:'verify',23:'verify',29:'verify',36:'context',45:'risk',46:'verify',47:'risk',48:'verify',
           49:'verify',53:'match',55:'verify',76:'verify',78:'risk',83:'context',90:'risk'}
 
 
@@ -43,6 +43,8 @@ def reviews():
         related = [int(x) for x in links.split(',') if x in FULL]
         extra = [[name, 'https://pmc.ncbi.nlm.nih.gov/articles/'+url if url.startswith('PMC') else url]
                  for name,url in EXTRA.get(rank,[])]
+        if rank in (15,27,43,59):
+            extra.append(['Publisher checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/PUBLISHER.md'])
         if rank in (20,22,32,46,76):
             extra.append(['Tables and calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/COMPARISONS.md'])
         if rank in (36,41):

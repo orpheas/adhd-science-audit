@@ -9,9 +9,9 @@ class HundredReviewTests(unittest.TestCase):
         rows=read('hundred_sources')
         self.assertEqual(len(rows),100)
         self.assertEqual(Counter(x['scope'] for x in rows),
-                         {'Full text':47,'Abstract':52,'Citation trail only':1})
+                         {'Full text':51,'Abstract':49})
         self.assertEqual((ROOT/'TOP_100.md').read_text(),generate())
-        self.assertEqual(len(reviews()),42)
+        self.assertEqual(len(reviews()),46)
         for key,d in reviews().items():
             self.assertTrue(all(1<=n<=100 and rows[n-1]['pmid']!=key for n in d['related']))
             self.assertTrue(d['paragraphs']>0)

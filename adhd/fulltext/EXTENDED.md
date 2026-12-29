@@ -49,7 +49,7 @@ These percentages cannot be pooled directly. Follow-up ages, informants, recruit
 
 We checked the [historical citation list](impact.csv) against NCBI’s PMID-to-PMC conversion service through rank 250. Of 33 linked records at ranks 101–250, we verified 24 XML bodies and seven HTML articles. Ranks 120 and 239 supplied landing pages with PDF links but no retrievable full body in this pass. The register identifies the eight selected checks above. The other 23 are available for review. Ranks 149 and 198 have indexed errata to resolve first.
 
-A separate Europe PMC title and publication-year search for all 53 outstanding top-100 papers yielded no verified new match. Coverage stays at 47/100. This extension uses published summaries and tables. It does not reproduce participant-level analyses. Run `python extended_checks.py` with SciPy to regenerate the numerical checks.
+A separate Europe PMC title and publication-year search for all 53 outstanding top-100 papers yielded no verified new match. A later [publisher search](PUBLISHER.md) raised coverage to 51/100. This extension uses published summaries and tables. It does not reproduce participant-level analyses. Run `python extended_checks.py` with SciPy to regenerate the numerical checks.
 
 ## Article links
 

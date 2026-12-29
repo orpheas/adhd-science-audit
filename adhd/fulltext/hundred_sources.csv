@@ -13,7 +13,7 @@ rank,pmid,scope,source
 12,25733754,Abstract,https://pubmed.ncbi.nlm.nih.gov/25733754/
 13,18024590,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/
 14,24464188,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/
-15,12154363,Citation trail only,https://pubmed.ncbi.nlm.nih.gov/12154363/
+15,12154363,Full text,https://www.nature.com/articles/nrn896.pdf
 16,16023516,Abstract,https://pubmed.ncbi.nlm.nih.gov/16023516/
 17,22003063,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/
 18,27189265,Full text,https://sebastiaandovis.com/wp-content/uploads/2015/11/Faraone-et-al-2015-ADHD.pdf
@@ -25,7 +25,7 @@ rank,pmid,scope,source
 24,15689731,Full text,https://www.klingberglab.se/pub/CompTrainWM.pdf
 25,10784477,Abstract,https://pubmed.ncbi.nlm.nih.gov/10784477/
 26,2018156,Abstract,https://pubmed.ncbi.nlm.nih.gov/2018156/
-27,12431845,Abstract,https://pubmed.ncbi.nlm.nih.gov/12431845/
+27,12431845,Full text,https://www.nature.com/articles/1395936.pdf
 28,29033005,Full text,https://kclpure.kcl.ac.uk/ws/files/101894088/ADHD_in_children_and_SAYAL_Publishedonline9October2017_GREEN_AAM.pdf
 29,31570648,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/
 30,24480998,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/
@@ -41,7 +41,7 @@ rank,pmid,scope,source
 40,8317950,Abstract,https://pubmed.ncbi.nlm.nih.gov/8317950/
 41,29363986,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/
 42,2387789,Abstract,https://pubmed.ncbi.nlm.nih.gov/2387789/
-43,19506906,Abstract,https://pubmed.ncbi.nlm.nih.gov/19506906/
+43,19506906,Full text,https://link.springer.com/content/pdf/10.1007/s00439-009-0694-x.pdf
 44,23360949,Abstract,https://pubmed.ncbi.nlm.nih.gov/23360949/
 45,12003449,Abstract,https://pubmed.ncbi.nlm.nih.gov/12003449/
 46,19318991,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/
@@ -57,7 +57,7 @@ rank,pmid,scope,source
 56,9546570,Abstract,https://pubmed.ncbi.nlm.nih.gov/9546570/
 57,22612200,Full text,https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/
 58,16950217,Abstract,https://pubmed.ncbi.nlm.nih.gov/16950217/
-59,11783738,Abstract,https://pubmed.ncbi.nlm.nih.gov/11783738/
+59,11783738,Full text,https://link.springer.com/content/pdf/10.1023/A:1017592030434.pdf
 60,10836893,Abstract,https://pubmed.ncbi.nlm.nih.gov/10836893/
 61,15949992,Abstract,https://pubmed.ncbi.nlm.nih.gov/15949992/
 62,12424652,Full text,https://www.klingberglab.se/pub/TrainingWMChildrenADHD.pdf

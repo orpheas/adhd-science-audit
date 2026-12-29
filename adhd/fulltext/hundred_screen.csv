@@ -13,7 +13,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 12,25733754,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/25733754/
 13,18024590,Full text,7,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/
 14,24464188,Full text,0,2,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/
-15,12154363,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12154363/
+15,12154363,Full text,0,0,0,https://www.nature.com/articles/nrn896.pdf
 16,16023516,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16023516/
 17,22003063,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/
 18,27189265,Full text,0,0,0,https://sebastiaandovis.com/wp-content/uploads/2015/11/Faraone-et-al-2015-ADHD.pdf
@@ -25,7 +25,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 24,15689731,Full text,0,0,0,https://www.klingberglab.se/pub/CompTrainWM.pdf
 25,10784477,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10784477/
 26,2018156,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2018156/
-27,12431845,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12431845/
+27,12431845,Full text,0,0,0,https://www.nature.com/articles/1395936.pdf
 28,29033005,Full text,0,0,0,https://kclpure.kcl.ac.uk/ws/files/101894088/ADHD_in_children_and_SAYAL_Publishedonline9October2017_GREEN_AAM.pdf
 29,31570648,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/
 30,24480998,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/
@@ -41,7 +41,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 40,8317950,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8317950/
 41,29363986,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/
 42,2387789,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2387789/
-43,19506906,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/19506906/
+43,19506906,Full text,0,0,0,https://link.springer.com/content/pdf/10.1007/s00439-009-0694-x.pdf
 44,23360949,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23360949/
 45,12003449,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12003449/
 46,19318991,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/
@@ -57,7 +57,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 56,9546570,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9546570/
 57,22612200,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC3622557/
 58,16950217,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16950217/
-59,11783738,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11783738/
+59,11783738,Full text,0,0,0,https://link.springer.com/content/pdf/10.1023/A:1017592030434.pdf
 60,10836893,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10836893/
 61,15949992,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15949992/
 62,12424652,Full text,0,0,0,https://www.klingberglab.se/pub/TrainingWMChildrenADHD.pdf
