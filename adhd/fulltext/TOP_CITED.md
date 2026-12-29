@@ -73,7 +73,7 @@ The [2023 expansion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10914347/) include
 
 [Endpoint calculations and table comparison](MTA_PRIMER.md)
 
-The printed combined-treatment mean of 1.85 is higher than all three alternatives at 14 months. The longitudinal model favors combined treatment over behavioral and community care. Verify the printed number before using it. Three other core ratings show no comparable reversal.
+The printed combined-treatment mean of 1.85 is higher than all three alternatives at 14 months. The longitudinal model favors combined treatment over behavioral and community care. Verify the printed number before using it. A later MTA graph also conflicts with the implied total score if scoring and participants match. The other three arms fit their plotted ranges.
 
 ## Rank 11
 
