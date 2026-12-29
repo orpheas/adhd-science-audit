@@ -7,6 +7,8 @@ from fulltext_scope import FULL
 
 ROOT = Path(__file__).parent
 EXTRA = {
+    8: [('Endpoint calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/MTA_PRIMER.md')],
+    18: [('Prevalence and follow-up checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/MTA_PRIMER.md#rank-18--what-the-2015-primer-actually-reports')],
     2: [('Prevalence plot and regional comparisons','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/POLANCZYK.md')],
     1: [('Model and data checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/BARKLEY.md'),
         ('Later impairment study','PMC6204311/#F1'), ('Training comparison','PMC9763728/')],
@@ -23,7 +25,7 @@ EXTRA = {
     83: [('Figure 5','PMC3520745/#F5')],
     90: [('Figure 3','PMC2958516/#F3'),('JAMA correction record','https://doi.org/10.1001/jama.302.13.1420-a')]
 }
-STATUS = {15:'none',16:'verify',20:'verify',23:'verify',29:'verify',36:'context',45:'risk',46:'verify',47:'risk',48:'verify',
+STATUS = {8:'verify',15:'none',16:'verify',20:'verify',23:'verify',29:'verify',36:'context',45:'risk',46:'verify',47:'risk',48:'verify',
           49:'verify',53:'match',55:'verify',76:'verify',78:'risk',83:'context',90:'risk'}
 
 

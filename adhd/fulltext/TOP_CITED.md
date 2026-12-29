@@ -1,6 +1,6 @@
 # Full-text checks among the first fourteen ranks
 
-[All ranks and pending originals](TOP_100.md) · Only ranks 1, 2, 3, 4, 6, 7, 11, 13 and 14 have eligible originals here.
+[All ranks and pending originals](TOP_100.md) · Only ranks 1, 2, 3, 4, 6, 7, 8, 11, 13 and 14 have eligible originals here.
 
 ## Rank 1
 
@@ -67,6 +67,14 @@ The annotation paragraph names rs112984125 for the first locus, while Table 1 na
 
 The [2023 expansion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10914347/) included 38,691 cases and 186,843 controls. Six of the original 12 loci remained genome-wide significant. The other six still had p below .0008. The analysis expanded earlier cohorts and reused published data, so 6/12 cannot be interpreted as a 50% independent replication rate. The original study also reports imperfect replication in external datasets with differing case definitions.
 
+## Rank 8
+
+### MTA · Does combined treatment improve parent-rated hyperactivity?
+
+[Endpoint calculations and table comparison](MTA_PRIMER.md)
+
+The printed combined-treatment mean of 1.85 is higher than all three alternatives at 14 months. The longitudinal model favors combined treatment over behavioral and community care. Verify the printed number before using it. Three other core ratings show no comparable reversal.
+
 ## Rank 11
 
 ### Willcutt · What changes when full criteria are required?
@@ -125,4 +133,4 @@ The [retrieval log](access_retry.csv) records a repeat search for all 55 pending
 | 23 | [American Journal of Psychiatry 150(8), 1280](https://doi.org/10.1176/ajp.150.8.1280) | The [indexed wording](https://api.openalex.org/works/W4250668447) identifies a 0–3 response scale on the **Parents’ Rating Scale** in the opening paragraph. It gives no basis to change the Wender Utah self-report cutoff. Effects on the published calculations remain unverified. |
 | 49 | [JAACAP 36(12), 1783](https://doi.org/10.1097/00004583-199712000-00033) | The issue and page match. The notice text remains unavailable. A separate [same-title item on pp. 1136–1139](https://doi.org/10.1097/00004583-199708000-00023) cannot substitute for the [original on pp. 1036–1045](https://doi.org/10.1097/00004583-199708000-00011). |
 
-[Rank 18 at Radboud](https://hdl.handle.net/2066/291735) lists a publisher PDF. The download returned HTTP 403 here. We also checked [the Zenodo record linked to rank 77](https://zenodo.org/records/1234800) without recovering its file. Both remain pending identity and completeness checks.
+[Rank 18 at Radboud](https://hdl.handle.net/2066/291735) lists a publisher PDF. The download returned HTTP 403 here. We also checked [the Zenodo record linked to rank 77](https://zenodo.org/records/1234800) without recovering its file. A subsequent search recovered ranks 8 and 18 from other hosts. Rank 77 remains pending.

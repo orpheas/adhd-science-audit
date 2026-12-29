@@ -1,8 +1,8 @@
 # Full-text citation checks in the historical top 100
 
-One citation per eligible full-text original was checked across 40 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
+One citation per eligible full-text original was checked across 42 later papers. Five passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
 
-**The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).
+**The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a confidence interval excluding its own estimate (18), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).
 
 ## What was checked
 
@@ -10,7 +10,7 @@ From [5,565 linked paragraphs](hundred_trace.csv) we prioritized explicit author
 
 Only references with both full texts qualify. The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.
 
-**Consistent** 10 · **Scope matters** 29 · **Unresolved** 2 · **Citation mismatch** 4
+**Consistent** 10 · **Scope matters** 30 · **Unresolved** 2 · **Citation mismatch** 5
 
 Consistent means the checked point agrees. Scope matters identifies a condition or limit on interpretation. Unresolved means the accessible evidence does not settle the point. Citation mismatch marks a specific discrepancy.
 
@@ -22,10 +22,12 @@ Consistent means the checked point agrees. Scope matters identifies a condition 
 | 4 | [Full text](https://www.academia.edu/70257729/The_World_Health_Organization_Adult_ADHD_Self_Report_Scale_ASRS_a_short_screening_scale_for_use_in_the_general_population) | [PMC8987425 ¶27](https://pmc.ncbi.nlm.nih.gov/articles/PMC8987425/#B15) | Scope matters | Kessler tested the ASRS against clinical assessments. Requiring both WURS and ASRS to be positive was the later study’s decision. The calibration paper did not validate that combined rule. |
 | 6 | [Full text](https://helab.bnu.edu.cn/wp-content/uploads/pdf/Zang-Brain%20&%20Develop-2007.pdf) | [PMC9529483 ¶3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9529483/#B7) | Scope matters | The listed directions correspond to selected peaks in Table 1. A separate cluster spanning left cerebellum and fusiform gyrus went in the opposite direction. These exploratory results do not describe the whole cerebellum. |
 | 7 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6481311/) | [PMC7419307 ¶40](https://pmc.ncbi.nlm.nih.gov/articles/PMC7419307/#CR6) | Scope matters | The citing team explicitly reports 85.7% overlap. Treat the new analysis as dependent evidence. Verifying the percentage requires cohort rosters. |
+| 8 | [Full text](https://escolasaude.sergas.es/Docs/EGSPC/pilula/01_Intro_TDAH/resources/mta_1999a.pdf) | [PMC10108330 ¶2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10108330/#bibr7-00099228221124676) | Scope matters | The citing paper discusses both behavioral and medication treatments. The MTA directly compared them. Improvement within each arm does not establish equal efficacy or isolate effects against no care. |
 | 11 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3441936/) | [PMC11427612 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427612/#R61) | Scope matters | A roughly twofold sex difference depends on age and informant. The accompanying 9.4% US figure is attributed separately. |
 | 13 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2148343/) | [PMC11194347 ¶26](https://pmc.ncbi.nlm.nih.gov/articles/PMC11194347/#B88) | Scope matters | Delayed maturation here means later peak cortical thickness across sampled points. It does not measure a general developmental age for each child. |
 | 14 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4817588/) | [PMC7691597 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7691597/#B42) | Citation mismatch | The later paper calls 5.47% the teacher-based prevalence. Table 2 gives 5.47 as the adjusted difference from best-estimate assessment. The unadjusted 8.24 is also a difference. |
 | 17 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4500647/) | [PMC9143733 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9143733/#B4-jpm-12-00731) | Citation mismatch | The later statement says all 4–5-year-olds. Action statement 1 requires academic or behavioral problems plus relevant symptoms and covers ages 4–18. Universal screening does not follow. |
+| 18 | [Full text](https://sebastiaandovis.com/wp-content/uploads/2015/11/Faraone-et-al-2015-ADHD.pdf) | [PMC10065098 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10065098/#B1) | Citation mismatch | The citing article gives 5.3% with a 2.6–4.5% interval. Both cited sources give 5.01–5.56%. The error is in the later article. |
 | 20 | [Full text](https://doi.org/10.1192/bjp.bp.107.048827) | [PMC7376623 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7376623/#bibr30-0269881120904949) | Scope matters | The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate. |
 | 21 | [Full text](https://www.aacap.org/App_Themes/AACAP/docs/practice_parameters/jaacap_adhd_2007.pdf) | [PMC9205482 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9205482/#pone.0269495.ref006) | Scope matters | The 60–85% range matches the parameter. Its endpoint is meeting criteria during adolescence, a narrower outcome than continuing to show symptoms. |
 | 22 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/) | [PMC8394071 ¶3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8394071/#B13-cells-10-02156) | Scope matters | An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts. |

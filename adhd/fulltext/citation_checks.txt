@@ -4,10 +4,12 @@
 4|Scope|Kessler tested the ASRS against clinical assessments. Requiring both WURS and ASRS to be positive was the later study’s decision. The calibration paper did not validate that combined rule.
 6|Scope|The listed directions correspond to selected peaks in Table 1. A separate cluster spanning left cerebellum and fusiform gyrus went in the opposite direction. These exploratory results do not describe the whole cerebellum.
 7|Scope|The citing team explicitly reports 85.7% overlap. Treat the new analysis as dependent evidence. Verifying the percentage requires cohort rosters.
+8|Scope|The citing paper discusses both behavioral and medication treatments. The MTA directly compared them. Improvement within each arm does not establish equal efficacy or isolate effects against no care.
 11|Scope|A roughly twofold sex difference depends on age and informant. The accompanying 9.4% US figure is attributed separately.
 13|Scope|Delayed maturation here means later peak cortical thickness across sampled points. It does not measure a general developmental age for each child.
 14|Mismatch|The later paper calls 5.47% the teacher-based prevalence. Table 2 gives 5.47 as the adjusted difference from best-estimate assessment. The unadjusted 8.24 is also a difference.
 17|Mismatch|The later statement says all 4–5-year-olds. Action statement 1 requires academic or behavioral problems plus relevant symptoms and covers ages 4–18. Universal screening does not follow.
+18|Mismatch|The citing article gives 5.3% with a 2.6–4.5% interval. Both cited sources give 5.01–5.56%. The error is in the later article.
 20|Scope|The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate.
 21|Scope|The 60–85% range matches the parameter. Its endpoint is meeting criteria during adolescence, a narrower outcome than continuing to show symptoms.
 22|Scope|An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts.
