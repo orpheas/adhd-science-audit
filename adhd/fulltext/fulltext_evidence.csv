@@ -1,5 +1,6 @@
 rank,pmid,source,section,format,body_chars,sha256
 3,16585449,https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/,Table 1,HTML,26912,e79fe7105ca5c284f3bf1149d035ba330384c93969890f4effddc356069359c5
+4,15841682,https://www.academia.edu/70257729/The_World_Health_Organization_Adult_ADHD_Self_Report_Scale_ASRS_a_short_screening_scale_for_use_in_the_general_population,"pp. 245–256, scoring methods and Tables 2–4",HTML,53986,abe82bc7bb1d1c5e082b1fc804d4b3449f0c7431068655d206ab960b2b8ea6b6
 6,16919409,https://helab.bnu.edu.cn/wp-content/uploads/pdf/Zang-Brain%20&%20Develop-2007.pdf,"pp. 83–91, Figures 2–3 and Table 1, erratum scope unresolved",PDF,51408,6da7b3eedaaddab7df3ffb48fe0c35e5fde0ded4d072ec83b7d1fe26a22a170e
 7,30478444,https://pmc.ncbi.nlm.nih.gov/articles/PMC6481311/,Table 1,HTML,76859,80e8c341614aa160d35ddcadf6b64ef57230dc900f87c1fd1682dfdf57af78c9
 11,22976615,https://pmc.ncbi.nlm.nih.gov/articles/PMC3441936/,Table 1,HTML,43695,4b4599f845d3e49881d913b8424f27a89ebaf447f7b2ef83ce4ab44ad182e226
@@ -28,6 +29,7 @@ rank,pmid,source,section,format,body_chars,sha256
 62,12424652,https://www.klingberglab.se/pub/TrainingWMChildrenADHD.pdf,"pp. 782–787, Tables 1–2 and Figure 1",PDF,43963,09023fdc33c18f6a3e094a6c80f220d385be591cb9ea0ac7746b54b8a9eab493
 63,22169776,https://pmc.ncbi.nlm.nih.gov/articles/PMC3272832/,Network connectivity discussion,HTML,32976,7b48d0e3d0ca17dd76705ae17cca7fb263d44b2c516edf0dfbbf1e073fa50329
 67,20815868,https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/,Diagnostic assessment,HTML,84088,d4b85c1fcdafe67522710cbae43cc005ad21c6aa288d8697f70060d9af71c799
+68,11581465,https://www.academia.edu/100095535/Clinical_Practice_Guideline_Treatment_of_the_School_Aged_Child_With_Attention_Deficit_Hyperactivity_Disorder,"pp. 1033–1044, Recommendations 1–5",HTML,68605,e942cc0b938e72702431168b3d6f1331ba81ba8b4aef708e2bda9faa3b81ad1a
 70,16504359,https://pmc.ncbi.nlm.nih.gov/articles/PMC1892795/,Stop-signal and delay tasks,HTML,50443,1eff395a1c010b4d1da3863b24a8bc676109255112169b0ea31c8c7a9839ead6
 71,17623385,https://europepmc.org/articles/PMC2044504?pdf=render,Cross-validation methods and Tables 3–6,PDF,78295,1faca8f560952b1ae0fc2805c53ab8a4186660ca387fbea2973e8c46aa420225
 76,27866355,https://pmc.ncbi.nlm.nih.gov/articles/PMC5325787/,Table 2,HTML,75857,58fba11d1ba160757bc283fbdff567d8d05541cd30764ddf3763984552362774
@@ -37,5 +39,6 @@ rank,pmid,source,section,format,body_chars,sha256
 88,20496381,https://pmc.ncbi.nlm.nih.gov/articles/PMC6871159/,Connectivity and stimulant studies,HTML,50901,2cf341f4504dc8c78ea35ad1ba779337d591f5136c93f952146cd9ec93dcdbfc
 90,19738093,https://pmc.ncbi.nlm.nih.gov/articles/PMC2958516/,Tables 1–2 and Figure 3,HTML,34522,756f634da9d95d5868bfe4c554cceeb8ee0b1349947862ccc5f7910bd6f22d99
 92,23872284,https://www.childrenslearningclinic.com/Publications/CLC_Kofler2013.pdf,Tables 2–6 and online supplement,PDF,180574,156dfd74239a488ae45f51ed0e1034fb0abbfa9cf38e51a83b4d81c5cedf2194
+93,17768285,https://www.academia.edu/29860704/Prevalence_Recognition_and_Treatment_of_Attention_Deficit_Hyperactivity_Disorder_in_a_National_Sample_of_US_Children,"pp. 857–864, sample and Tables 1–5",HTML,51078,42f0615d06e4f0dbfb6abd2692ead0a8a54a3d6803c65d39788b1f2b1a2b41a9
 95,29428394,https://pmc.ncbi.nlm.nih.gov/articles/PMC8063758/,Methods and transporter effects,XML,36450,e0d32e76b593494e3e7a1408c42f942bd4535eecce8d283de1b05c2572c5b3cc
 96,28830387,https://pmc.ncbi.nlm.nih.gov/articles/PMC5567978/,Methods and treatment sequencing,XML,50455,ab30a352105e6a29b5fe3fe8fc961ee11e8a0a57b8976e341f9c20635cf22e44

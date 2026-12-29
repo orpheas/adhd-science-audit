@@ -2,7 +2,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 1,9000892,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/9000892/
 2,17541055,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17541055/
 3,16585449,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/
-4,15841682,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15841682/
+4,15841682,Full text,0,0,0,https://www.academia.edu/70257729/The_World_Health_Organization_Adult_ADHD_Self_Report_Scale_ASRS_a_short_screening_scale_for_use_in_the_general_population
 5,15950006,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15950006/
 6,16919409,Full text,0,0,0,https://helab.bnu.edu.cn/wp-content/uploads/pdf/Zang-Brain%20&%20Develop-2007.pdf
 7,30478444,Full text,0,3,5,https://pmc.ncbi.nlm.nih.gov/articles/PMC6481311/
@@ -66,7 +66,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 65,16429090,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16429090/
 66,23247506,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/23247506/
 67,20815868,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2942810/
-68,11581465,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/11581465/
+68,11581465,Full text,0,0,0,https://www.academia.edu/100095535/Clinical_Practice_Guideline_Treatment_of_the_School_Aged_Child_With_Attention_Deficit_Hyperactivity_Disorder
 69,16420713,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/16420713/
 70,16504359,Full text,0,1,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC1892795/
 71,17623385,Full text,0,0,0,https://europepmc.org/articles/PMC2044504?pdf=render
@@ -91,7 +91,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 90,19738093,Full text,0,3,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2958516/
 91,12777257,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12777257/
 92,23872284,Full text,0,0,0,https://www.childrenslearningclinic.com/Publications/CLC_Kofler2013.pdf
-93,17768285,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17768285/
+93,17768285,Full text,0,0,0,https://www.academia.edu/29860704/Prevalence_Recognition_and_Treatment_of_Attention_Deficit_Hyperactivity_Disorder_in_a_National_Sample_of_US_Children
 94,1514878,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/1514878/
 95,29428394,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC8063758/
 96,28830387,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC5567978/

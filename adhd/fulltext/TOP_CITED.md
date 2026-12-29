@@ -1,6 +1,6 @@
 # Full-text checks among the first fourteen ranks
 
-[All ranks and pending originals](TOP_100.md) · Only ranks 3, 6, 7, 11, 13 and 14 have eligible originals here.
+[All ranks and pending originals](TOP_100.md) · Only ranks 3, 4, 6, 7, 11, 13 and 14 have eligible originals here.
 
 ## Rank 3
 
@@ -22,6 +22,14 @@ Simple weighting gives **4.2163%**. The survey shares round to 99.9%. The author
 [Rank 32](COMPARISONS.md) estimates 5.2% for the same US survey using fewer predictors. Its Table 2 explicitly attributes the difference to the model. The gap cannot establish an increase over time.
 
 The largest stratum matters most to sensitivity. A hypothetical 0.5% rate there adds 0.429 points, holding the others fixed. That is an illustration, not a revised estimate. The methods also state that the DSM-IV diagnostic hierarchy rule was not applied, limiting separation from other explanations for symptoms. The direction of overall bias is uncertain.
+
+## Rank 4
+
+### Kessler et al. · Does a high accuracy mean the adult screener catches most cases?
+
+[Full article](https://www.academia.edu/70257729/The_World_Health_Organization_Adult_ADHD_Self_Report_Scale_ASRS_a_short_screening_scale_for_use_in_the_general_population) · [Predictive value calculations](SCREENING_SURVEYS.md)
+
+The six-question rule detected 68.7% of cases. The higher 97.9% overall accuracy includes correctly classified noncases. Published predictive values agree after accounting for rounding, with no independent validation in this calibration sample.
 
 ## Rank 6
 

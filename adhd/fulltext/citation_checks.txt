@@ -1,4 +1,5 @@
 3|Scope|The US adult figure is 4.4% for ages 18–44. The 11% child figure comes from the companion citation.
+4|Scope|Kessler tested the ASRS against clinical assessments. Requiring both WURS and ASRS to be positive was the later study’s decision. The calibration paper did not validate that combined rule.
 6|Scope|The listed directions correspond to selected peaks in Table 1. A separate cluster spanning left cerebellum and fusiform gyrus went in the opposite direction. These exploratory results do not describe the whole cerebellum.
 7|Scope|The citing team explicitly reports 85.7% overlap. Treat the new analysis as dependent evidence. Verifying the percentage requires cohort rosters.
 11|Scope|A roughly twofold sex difference depends on age and informant. The accompanying 9.4% US figure is attributed separately.
@@ -27,6 +28,7 @@
 62|Scope|The citation groups several studies as mixed evidence. This pilot reports positive task changes in children aged 7–15. It cannot settle whether preschool training improves academic skills.
 63|Fits|The review explicitly extends the frontostriatal account to several large-scale systems. The citation preserves that scope.
 67|Scope|The consensus covers European underrecognition. A comparison of recorded diagnoses with estimated lifetime prevalence mixes ascertainment methods.
+68|Scope|The AAP guideline supports collaborative goal setting and informed family decisions for school-aged children with ADHD. The citing sentence extends that principle to any medical treatment.
 70|Scope|The review addresses several forms of impulsivity in animal models. Human omission errors cannot be attributed to inattention alone from this citation.
 71|Scope|The cited .63–.72 alpha range fits the six items. The .58–.77 retest range applies to their 0–24 sum. The 0–6 count described nearby gave .47–.67. These estimates do not validate the full 18-item total.
 76|Fits|The 2.8% overall and 1.4% versus 3.6% income-group averages match Table 2. Individual surveys extended beyond that range.
@@ -36,5 +38,6 @@
 88|Scope|The review discusses connectivity across systems. The specific cerebellar assertion is a secondary synthesis and should be traced to the underlying scans.
 90|Scope|The PET study measured dopamine receptor and transporter availability. The accompanying claim about lower norepinephrine requires independent evidence.
 92|Scope|The 0.71 matches the comparison with typically developing peers. It does not establish the expected effect or statistical power for the citing experiment.
+93|Scope|The later article gives 5–7% across several citations. Froehlich reports 8.7% for US children aged 8–15, with a 95% interval of 7.3–10.1%. The broader range cannot be attributed to this survey alone.
 95|Fits|Dopamine and norepinephrine reuptake inhibition matches the pharmacology review. Country-specific prescribing advice appears under other citations.
 96|Scope|The review repeats 15–65%. The review does not give a single persistence definition for that range. The underlying paper is pending full-text review.
