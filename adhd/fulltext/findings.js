@@ -188,7 +188,7 @@ const judgments={
  24342384:['verify','The prevalence figures use different denominators. Rounding alone cannot reconcile them.','The weighted totals needed to resolve this gap are unavailable here.'],
  26504617:['context','A recalculated test differs, but both results remain below p = .01.','The standard calculation assumes independent observations. A different testing method could explain the gap.'],
  12509574:['risk','A larger follow-up review found no clear protective association.','Treat the earlier protection claim as uncertain. The later analysis separated outcomes and used a different study set.','PMC6688478'],
- 22947230:['context','The 72% figure counts favorable outcomes across studies, including stability.','It cannot estimate the percentage of patients who improved.'],
+ 22947230:['context','About 59% of results favored treatment against untreated groups.','The 72% figure also counts before-and-after results, including stability. Neither figure estimates a patient’s chance of improvement.'],
  24231201:['risk','Positive effects are paired with entirely negative intervals.','Verify which direction the scales use before interpreting benefit or harm.'],
  26954373:['risk','Recalculation changes the inference about missing data.','Verify the test before using it to justify assumptions about missing observations.'],
  26321911:['verify','The reported probabilities fit paired t tests, despite the F labels.','The choice of test changes which side of .05 these results fall on. Confirm the label before interpreting significance.'],

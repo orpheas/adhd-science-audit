@@ -59,3 +59,34 @@ If we raise the cap to all 579 originally enrolled, neither Table 1 outcome matc
 The Table 3 note specifies Cohen’s h for proportions. For police contact the displayed percentages give h = .582 for exactly once, .313 for repeated contacts and .714 for any contact. The printed value is .47. For arrest the corresponding values are .227, .212 and .316, with .38 printed. A different contrast for the three-category outcome could account for these differences. Verifying the magnitudes requires endpoint-specific denominators, raw category counts and the contrast used.
 
 The local comparison excludes 31 participants who met ADHD criteria at recruitment. This comparison concerns the cohorts. It does not show that a particular treatment caused later justice-system contact. Neither the Europe PMC record nor Crossref metadata identified a linked correction in this check.
+
+## Rank 83 · What did the 72% long-term benefit figure measure?
+
+[Shaw et al., Results and Figures 5–7](https://pmc.ncbi.nlm.nih.gov/articles/PMC3520745/#F5) · [Count reconstruction](shaw_outcomes.py)
+
+**About 59% of results comparing treated and untreated groups favored treatment.** The review's 72% includes comparisons with the same participants before treatment. The difference matters because changes over time can have other causes. Neither percentage gives an individual patient's chance of improvement.
+
+| Comparator | Improvement | Stability counted as benefit | No difference | Poorer result | Favorable share |
+|---|---:|---:|---:|---:|---:|
+| Untreated participants | 29 | — | 19 | 1 | 29/49 (59%) |
+| Before treatment | 17 | 9 | — | 1 | 26/27 (96%) |
+| Combined | 46 | 9 | 19 | 2 | 55/76 (72%) |
+
+**How the counts were recovered.** The percentages 38%, 22%, 12% and 25% of 76 each identify one integer under nearest-percent rounding. The Results describe one poorer result in each comparison. Each is 1.32% of 76, so the two printed 1.5% labels are approximate. We followed the review's explicit classification of the cocaine result as unfavorable, although a later sentence is ambiguous about which group did worse. Reversing this one result would give 30/49 (61%). Counting improvement alone across both designs gives 46/76 (61%).
+
+The review says none of the studies reporting stability included an untreated group. Its interpretation assumes that participants would otherwise have deteriorated. The 48 studies contributed 76 results, and four studies contributed both favorable and unfavorable or null results. The percentages weight reported outcomes equally. The review does not supply enough information to estimate a pooled causal effect or account for all dependence among outcomes.
+
+### Does the regional comparison hold up?
+
+The post hoc analysis in Figure 7 counts 6/7 favorable results in Europe and 11/22 in Canada and the US. The caption refers to studies, while these percentages describe outcomes. The figure lists 14 studies reporting benefit and 10 reporting no benefit, with one study contributing both. That implies 23 distinct studies for 29 outcomes.
+
+Applying the printed Figure 6 percentages to these 29 outcomes yields three possible allocations. All give 12/18 favorable results for drug use or addictive behavior, 1/3 for occupation, and 4/8 across antisocial behavior and service use. Four European successes involved drug use or addictive behavior. The single European unfavorable or null result could fall on either side of that split.
+
+| Location of that result | Drug or addictive behavior, Europe vs Northern America | Other three domains, Europe vs Northern America |
+|---|---|---|
+| Drug or addictive behavior | 4/5 vs 8/13 | 2/2 vs 3/9 |
+| Other three domains | 4/4 vs 8/14 | 2/3 vs 3/8 |
+
+The European share stays higher after this split. Evidence for a general regional difference remains weak. Even treating the 29 outcomes as independent, an illustrative two-sided Fisher test gives p = .187. Study overlap limits the test, and the four domains were selected after inspecting the results. The authors also discuss study design differences. The counts cannot establish a geographic difference in treatment effectiveness.
+
+Run `python shaw_outcomes.py` with SciPy to enumerate the tables. The [supplements](https://pmc.ncbi.nlm.nih.gov/articles/PMC3520745/#S1) cover search methods and treatment types. Neither provides the outcome-by-study data needed for an analysis accounting for clustering. Europe PMC and Crossref returned no linked correction for the review in this check.
