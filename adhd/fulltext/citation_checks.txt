@@ -1,4 +1,5 @@
 1|Fits|The later review accurately calls the three-part inhibition account a proposal. Barkley limited it to hyperactive-impulsive and combined ADHD. A personality scale is not a direct test of the proposed mechanism.
+2|Scope|The later review rounds 5.29% correctly to 5.3%. Its 7.47% African estimate includes three clinical samples. Polanczyk used community or school samples. This comparison alone cannot isolate a regional effect.
 3|Scope|The US adult figure is 4.4% for ages 18–44. The 11% child figure comes from the companion citation.
 4|Scope|Kessler tested the ASRS against clinical assessments. Requiring both WURS and ASRS to be positive was the later study’s decision. The calibration paper did not validate that combined rule.
 6|Scope|The listed directions correspond to selected peaks in Table 1. A separate cluster spanning left cerebellum and fusiform gyrus went in the opposite direction. These exploratory results do not describe the whole cerebellum.

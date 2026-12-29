@@ -7,6 +7,7 @@ from fulltext_scope import FULL
 
 ROOT = Path(__file__).parent
 EXTRA = {
+    2: [('Prevalence plot and regional comparisons','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/POLANCZYK.md')],
     1: [('Model and data checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/BARKLEY.md'),
         ('Later impairment study','PMC6204311/#F1'), ('Training comparison','PMC9763728/')],
     6: [('Image and peak checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/ZANG_ALFF.md'),

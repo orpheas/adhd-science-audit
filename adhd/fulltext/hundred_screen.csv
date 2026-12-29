@@ -1,6 +1,6 @@
 rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,source
 1,9000892,Full text,0,0,0,https://doi.org/10.1037/0033-2909.121.1.65
-2,17541055,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/17541055/
+2,17541055,Full text,0,0,0,https://doi.org/10.1176/ajp.2007.164.6.942
 3,16585449,Full text,0,0,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/
 4,15841682,Full text,0,0,0,https://www.academia.edu/70257729/The_World_Health_Organization_Adult_ADHD_Self_Report_Scale_ASRS_a_short_screening_scale_for_use_in_the_general_population
 5,15950006,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15950006/
