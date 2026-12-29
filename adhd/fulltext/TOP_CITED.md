@@ -134,3 +134,12 @@ The [retrieval log](access_retry.csv) records a repeat search for all 55 pending
 | 49 | [JAACAP 36(12), 1783](https://doi.org/10.1097/00004583-199712000-00033) | The issue and page match. The notice text remains unavailable. A separate [same-title item on pp. 1136–1139](https://doi.org/10.1097/00004583-199708000-00023) cannot substitute for the [original on pp. 1036–1045](https://doi.org/10.1097/00004583-199708000-00011). |
 
 [Rank 18 at Radboud](https://hdl.handle.net/2066/291735) lists a publisher PDF. The download returned HTTP 403 here. We also checked [the Zenodo record linked to rank 77](https://zenodo.org/records/1234800) without recovering its file. A subsequent search recovered ranks 8 and 18 from other hosts. Rank 77 remains pending.
+
+## Semantic Scholar retrieval check
+
+The [DOI lookup log](semantic_scholar_retry.csv) covers the 53 originals still pending after the two recoveries. We queried the Semantic Scholar Graph API at `/graph/v1/paper/DOI:{doi}?fields=title,openAccessPdf`. It returned 45 records with no PDF URL and eight with candidate links. Six leads failed to yield accessible originals. Two pointed to different records.
+
+* **Rank 9.** The [linked full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2847260/) is a 2010 review, DOI 10.1016/j.psc.2009.12.004. The [ranked paper](https://pubmed.ncbi.nlm.nih.gov/15950004/) appeared in 2005. The titles are nearly identical.
+* **Rank 49.** Even authors, title, journal and issue match. [Crossref’s record for the linked publisher identifier](https://api.crossref.org/works?filter=alternative-id:S0890856709626241) points to the separate item on pp. 1136–1139 discussed above. The original has identifier S0890856709626125.
+
+No paper advanced to review based on these links. The access labels describe the index at lookup time. Other public copies may exist.
