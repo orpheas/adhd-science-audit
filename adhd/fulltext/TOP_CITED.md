@@ -1,6 +1,6 @@
 # Full-text checks among the first fourteen ranks
 
-[All ranks and pending originals](TOP_100.md) · Only ranks 3, 7, 11, 13 and 14 have eligible originals here.
+[All ranks and pending originals](TOP_100.md) · Only ranks 3, 6, 7, 11, 13 and 14 have eligible originals here.
 
 ## Rank 3
 
@@ -22,6 +22,14 @@ Simple weighting gives **4.2163%**. The survey shares round to 99.9%. The author
 [Rank 32](COMPARISONS.md) estimates 5.2% for the same US survey using fewer predictors. Its Table 2 explicitly attributes the difference to the model. The gap cannot establish an increase over time.
 
 The largest stratum matters most to sensitivity. A hypothetical 0.5% rate there adds 0.429 points, holding the others fixed. That is an illustration, not a revised estimate. The methods also state that the DSM-IV diagnostic hierarchy rule was not applied, limiting separation from other explanations for symptoms. The direction of overall bias is uncertain.
+
+## Rank 6
+
+### Zang et al. · Do the resting-state maps agree with the reported peak tests?
+
+[Full article](https://helab.bnu.edu.cn/wp-content/uploads/pdf/Zang-Brain%20&%20Develop-2007.pdf) · [Figure checks and calculations](ZANG_ALFF.md) · [2012 erratum](https://doi.org/10.1016/j.braindev.2012.01.002)
+
+The plot supports the direction of all 11 peak differences. These peaks were selected from an uncorrected search in 13 boys with ADHD and 12 controls. Neither the extracted plot nor the peak table establishes significance across the full brain. The erratum text was unavailable, so its scope remains unresolved.
 
 ## Rank 7
 
