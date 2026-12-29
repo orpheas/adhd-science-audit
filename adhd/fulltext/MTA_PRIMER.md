@@ -21,6 +21,23 @@ Medication alone scores lower than behavioral and community care on all four mea
 
 A printing error is plausible. The same table lists a fractional sample size [0.92] for teacher-rated ODD aggression at baseline in the medication arm. The Europe PMC and Crossref records checked for [the trial](https://doi.org/10.1001/archpsyc.56.12.1073) supplied no linked correction resolving the value. Confirming it requires a corrected table or the participant ratings for the 133 combined-arm respondents. We left the printed number unchanged. This discrepancy alone establishes neither falsification nor a reversal of the overall trial conclusion.
 
+## Can a second analysis of the same children explain the discrepancy?
+
+**A later MTA figure makes a reporting error more plausible.** [Fernández de la Cruz et al. (2015), Methods and Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4284308/#fig2) split the cohort by baseline irritability. They plot parent ratings across all 18 SNAP symptoms. The [MTA scale description](https://pmc.ncbi.nlm.nih.gov/articles/PMC3587666/) specifies nine items per domain, each scored 0–3. With the same respondents and equal weighting, the overall score must be the average of the two domain means. It must also lie between the high- and low-irritability means, whatever the subgroup sizes.
+
+| 14-month arm | Mean implied by Table 4 | Figure 2 low to high irritability, approximate | Within range? |
+|---|---:|---:|---|
+| Combined | (1.02 + 1.85) / 2 = 1.435 | 0.78–1.07 | **No** |
+| Medication | 1.015 | 0.87–1.09 | Yes |
+| Behavioral | 1.320 | 1.22–1.40 | Yes |
+| Community | 1.420 | 1.24–1.52 | Yes |
+
+**Sensitivity to reading the plot.** Moving each marker and both axis anchors independently by up to three pixels raises the combined upper bound to 1.103. Even ten pixels gives only 1.176, below the smallest mean consistent with rounding (1.430). Under the three-pixel allowance, if the graph shows raw means for a subset of the 133 respondents, at least 23 would have to be absent even if every omitted child scored the maximum of 3. This is a hypothetical lower bound. We found no evidence that 23 children were actually omitted.
+
+**What remains uncertain.** Both Table 4 parent rows list 133 combined-arm ratings. Equal counts cannot establish identical participants or item-level missingness. The later graph lacks endpoint denominators by subgroup. Adjusted predictions or a different analysis sample could break the averaging identity. The later paper’s Table 3 also favors combined treatment over community care on total parent-rated symptoms (coefficient −0.50, 95% CI −0.65 to −0.36). This reuses the same trial. It cannot supply an exact replacement value or independently replicate efficacy. Keep the 1.85 cell out of quantitative pooling pending verification.
+
+Run [mta_figure.py](mta_figure.py) with Python and SciPy. The script records visually read coordinates from the [743 × 928 figure](https://pmc-oa-opendata.s3.amazonaws.com/PMC4284308.1/gr2.jpg) and checks the extreme combinations. SHA-256 for the figure is `b955513a2284769cc2c8a3e4461636d7cfe2f8831a183c9cbd66edaa8cf3d18c`. The [full text XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC4284308.1/PMC4284308.1.xml) has SHA-256 `bc24c8bb41cb5a357c02c3dc179e94881da837767ad965b5982ab8e515f9800d`.
+
 ## Rank 18 · What the 2015 primer actually reports
 
 [Faraone et al., pp. 1 and 12](https://sebastiaandovis.com/wp-content/uploads/2015/11/Faraone-et-al-2015-ADHD.pdf) · [Original prevalence analysis](POLANCZYK.md)
