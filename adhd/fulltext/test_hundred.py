@@ -32,3 +32,12 @@ class HundredReviewTests(unittest.TestCase):
         self.assertEqual([sum(x[k]=='True' for x in cells) for k in
                           ['missing_decimal','reversed','nominal_conflict']],[9,3,4])
         self.assertEqual([r['value'] for r in calculations() if r['rank']==83],[29,17,9,4])
+
+
+class AccessQueueTests(unittest.TestCase):
+    def test_outstanding_originals(self):
+        from fulltext_scope import FULL
+        waiting = read('pending_fulltexts')
+        self.assertEqual([(r['rank'],r['pmid']) for r in waiting],
+                         [(r['rank'],r['pmid']) for r in read('hundred_sources') if r['rank'] not in FULL])
+        self.assertTrue(all(r['publisher']=='https://doi.org/'+r['doi'] for r in waiting))
