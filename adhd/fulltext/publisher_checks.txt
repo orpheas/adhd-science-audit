@@ -1,0 +1,11 @@
+27 NE treatment p = 0.0049157243
+27 DA treatment p = 3.0576628e-07
+27 5-HT treatment p = 0.31945543
+43 DAT1 10 repeat directional p = 0.027866817
+43 DAT1 10 repeat two-sided p = 0.055733633
+43 DAT1 intron 8 directional p = 0.033602507
+43 DAT1 intron 8 two-sided p = 0.067205013
+43 DRD4 7 repeat directional p = 6.9708748e-05
+43 DRD4 7 repeat two-sided p = 0.0001394175
+43 DRD5 148 bp directional p = 0.0027155375
+43 DRD5 148 bp two-sided p = 0.0054310749
