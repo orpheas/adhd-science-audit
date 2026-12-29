@@ -42,3 +42,20 @@ We checked 159 group, time and interaction statistics against a chi-square refer
 - **One mismatch.** For Table 1 math achievement, 2.28 with six degrees of freedom gives p near .892. Three degrees of freedom, as used in nearby four-group comparisons, allow the printed .5156 after rounding. Either interpretation leaves the finding nonsignificant. The published value remains in the data file.
 
 Run `python medication_network.py` and `python mta_models.py` with SciPy. The appendix SHA-256 is `756112ccd07867d30aaa7f4eafdccf7b51adece7b784ba5e0cd6e6a1d1320c6f`.
+
+### Can the police and arrest percentages describe the same respondents?
+
+**The direction of the comparison holds, but the exact percentages need clarification.** In [Molina et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3063150/), the Results section reports that 26.8% of the MTA group had been arrested at least once. This agrees with Table 3, where 19.8% had one arrest and 7.0% had two or more. Combining the four treatment arms in Table 1 gives a different result under ordinary counting assumptions.
+
+| At least one event | Table 3 MTA | Possible MTA totals from Table 1 arms | From Table 2 trajectory classes | Table 3 local comparison group |
+|---|---:|---:|---:|---:|
+| Police contact | 49.9% | 50.36–52.32% | 50.23–54.36% | 17.2% |
+| Arrest | 26.8% | 27.06–28.90% | 27.43–29.13% | 14.2% |
+
+[Reproduce with Python](mta_contacts.py) by running `python mta_contacts.py`. For each outcome, we enumerated all positive denominators and integer counts compatible with both printed categories in each group. We allowed ±0.05 percentage points per entry, including ties. Each group can have its own denominator. The two categories must use the same respondents within a group, be mutually exclusive and use unweighted percentages. We then added counts across groups, allowing up to 436 participants in total. The ranges are extrema over feasible counts, not confidence intervals. Even allowing ±0.10 points on each Table 3 sum leaves a gap.
+
+If we raise the cap to all 579 originally enrolled, neither Table 1 outcome matches both Table 3 categories simultaneously. Some Table 2 totals then match. Different samples, weighting or coding across tables could explain discrepancies. The authors describe parent reports and cumulative logit models. Those models cannot be reconstructed from these percentages.
+
+The Table 3 note specifies Cohen’s h for proportions. For police contact the displayed percentages give h = .582 for exactly once, .313 for repeated contacts and .714 for any contact. The printed value is .47. For arrest the corresponding values are .227, .212 and .316, with .38 printed. A different contrast for the three-category outcome could account for these differences. Verifying the magnitudes requires endpoint-specific denominators, raw category counts and the contrast used.
+
+The local comparison excludes 31 participants who met ADHD criteria at recruitment. This comparison concerns the cohorts. It does not show that a particular treatment caused later justice-system contact. Neither the Europe PMC record nor Crossref metadata identified a linked correction in this check.
