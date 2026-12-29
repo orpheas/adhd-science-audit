@@ -1,6 +1,8 @@
-The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,553 papers from 1971–2019 identified in a selected reference network. This review follows ranks 1–100 without skipping inaccessible papers. Citation counts range from 463 to 3,811. This is a historical sample. It excludes later research and papers outside the reference network.
+The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 papers from 1971–2019 identified in a selected reference network. This review follows ranks 1–100 without skipping inaccessible papers. Citation counts range from 463 to 3,811. This is a historical sample. It excludes later research and papers outside the reference network.
 
 **Full texts only.** We checked selected original methods, results or tables for 47 of 100 ranked papers. The other [53 papers still need complete originals](pending_fulltexts.csv). The [evidence register](fulltext_evidence.csv) lists the original source, section and file fingerprint. Availability of a full article does not mean every analysis was replicated or raw data were available.
+
+**[Beyond the top 100](EXTENDED.md)**. We located 31 complete articles at ranks 101–250 and checked selected findings in eight. These are counted separately.
 
 **[MTA trial and 2015 primer](MTA_PRIMER.md).** At rank 8 one printed parent rating points against the modeled benefit of combined treatment. At rank 18 the prevalence interval agrees with the original. A later citation changes it.
 

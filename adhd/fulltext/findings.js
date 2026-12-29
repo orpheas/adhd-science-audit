@@ -1,5 +1,6 @@
 // Editorial judgments keyed by PMID. Each applies to the named result only.
 const rankedHeadlines={
+ 18310593:["risk", "Parent inattention scores above 1.8 give a likelihood ratio of 2.11, below the abstract’s claim of over 3."],
  16950228:["context", "The symptom correlation combined adolescents with ADHD and healthy controls."],
  24259638:["context", "The medication overview covers evidence through August 2013."],
  27663939:["context", "The school completion finding describes an association with ADHD."],
@@ -34,7 +35,7 @@ const rankedHeadlines={
  15950016:["match", "The reported reaction-time cycle of about 20 seconds fits the stated frequency."],
  10654654:["context", "Different diagnostic rules can change the mix of children studied."],
  31014101:["context", "Smaller differences in older groups cannot demonstrate individual catch-up."],
- 18219621:["context", "The resting-state analysis had 39 participants despite measuring 90 brain regions."],
+ 18219621:["risk", "None of 11 reported locations passes a Bonferroni correction across the 90 regions tested."],
  22118249:["risk", "The MRI comparisons cannot establish that medication caused structural improvements."],
  9256586:["context", "The proposed anxiety and behavioral subtypes need direct treatment comparisons."],
  11431228:["context", "Teachers and parents reported different patterns of improvement with guanfacine."],
@@ -292,6 +293,10 @@ function findingDetail(a,p){
  add(panel,'b','What this means');
  add(panel,'p',why||descriptions[level]);
  if(p.pending)return;
+ if(p.extendedURL){
+  link(panel,'Read the original article',p.extendedURL);
+  link(panel,'See the full-text checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/EXTENDED.md');
+ }
  if(p.checkedSection)add(panel,'p','Full text checked · '+p.checkedSection);
  if(source)link(panel,p.pmid==='25998281'?'Compare the separate cohort study':'Check the source','https://pmc.ncbi.nlm.nih.gov/articles/'+source);
  if(p.deepReview){

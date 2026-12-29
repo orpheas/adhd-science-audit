@@ -158,7 +158,11 @@ with sync_playwright() as pw:
     page.wait_for_function("document.querySelector('#mode').value==='ranks151'")
     assert page.locator('main summary').count() == 25
     page.click('#focus .risk')
-    assert page.locator('main summary').count() == 4
+    assert page.locator('main summary').count() == 5
+    page.fill('#query','18219621')
+    page.locator('main summary').click()
+    assert '0.143' in page.inner_text('main .impact')
+    assert page.locator('main a[href*="PMC6870909"]').count() >= 1
     page.fill('#query','17185283')
     page.locator('main summary').click()
     assert '480,000' in page.inner_text('main .impact')

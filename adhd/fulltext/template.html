@@ -191,6 +191,7 @@ function olderRow(main,p){
  for(const id of p.sources.split(' '))link(a,id,'https://pmc.ncbi.nlm.nih.gov/articles/'+id+'/')
 }
 function citedScope(p){
+ if(p.extendedURL)return 'Full text';
  if(p.rank<=100)return p.pending?'Full text pending':'Full text';
  return p.source;
 }
@@ -242,7 +243,8 @@ function choose(next){
  renderStats(recent?currentStats:past?[[items.length,'cited papers'],[items.filter(p=>p.source==='full text').length,'full texts screened'],[items.filter(p=>p.source==='abstract').length,'abstracts only'],[items.filter(p=>p.flags).length,'papers with flags'],[items.filter(p=>p.historical_tests).length,'with numerical checks']]:[[items.filter(p=>!p.omissions).length,'trial rows'],[items.filter(p=>p.omissions).length,'pooled estimates'],[new Set(items.map(p=>p.figure)).size,'figures'],[items.filter(p=>+p.max_gap<=.005).length,'match within rounding']]);
  if(view==='cited'){
   el('mode').replaceChildren(...[['Top 200','all'],['Top 100 · Full texts only','top100'],['Top 100 · Awaiting full text','pending'],['Ranks 1–14 · Full texts','deep'],['Ranks 22–50','batch'],['Ranks 51–75','ranks51'],['Ranks 76–100','ranks76'],['Ranks 101–125','ranks101'],['Ranks 126–150','ranks126'],['Ranks 151–175','ranks151'],['Ranks 176–200','ranks176'],['1,000+ citations','thousand'],['Linked notices','notices'],['With numerical checks','intervals'],['Numerical flags','flags'],['Initial full-text screen','full text']].map(([label,key])=>new Option(label,key)));
-  el('note').textContent='Ranked within 10,555 papers from 1971–2019 by Europe PMC citation counts captured in December 2026. Counts vary by database and favor older work. Open a record for source links and checks. The top 100 audit uses original full texts only. Unavailable papers retain their ranks and have no verdict. Ranks 101–200 are an earlier screen.';
+  el('note').textContent='Ranked within 10,555 papers from 1971–2019 by Europe PMC citation counts captured in December 2026. Counts vary by database and favor older work. Open a record for source links and checks. The top 100 audit uses original full texts only. Unavailable papers retain their ranks and have no verdict. Ranks 101–200 include earlier screens and selected full-text updates.';
+  link(el('note'),'Eight additional full-text checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/EXTENDED.md');
   link(el('note'),'Read the top 100 audit','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_100.md');
 
  }

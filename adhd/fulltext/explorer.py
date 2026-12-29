@@ -65,6 +65,11 @@ for row in read('older_checks'):
         p['cross']=True
         result='review · 0.05 crossing · unadjusted p range '+t['p_min']+' to '+t['p_max']
     p.setdefault('historical_tests',[]).append([row['location'],row['printed'],result])
+for record in read('extended_evidence'):
+    if record['review_section']:
+        p=archive[record['pmid']]
+        assert p['rank']==int(record['rank'])>100
+        p.update(extendedURL=record['full_text'],checkedSection=record['review_section'])
 for p in archive.values():
     if p.get('rank',201)<=100:
         evidence=FULL.get(str(p['rank']))
