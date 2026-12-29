@@ -10,7 +10,7 @@ with sync_playwright() as pw:
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.set_content(Path(__file__).with_name('explorer.html').read_text())
     assert page.input_value('#mode')=='top100'
-    assert 'of 38 records' in page.inner_text('#count')
+    assert 'of 39 records' in page.inner_text('#count')
     assert page.evaluate("cited.filter(p=>p.pending).every(p=>!p.insight&&!p.deepReview&&!p.citationCheck&&!p.historical_tests&&p.finding[0]==='none')")
     page.evaluate("location.hash='issues'")
     page.wait_for_selector('#focus .risk[aria-pressed=true]')
@@ -123,16 +123,16 @@ with sync_playwright() as pw:
         assert page.evaluate('document.body.scrollWidth') == 375
     page.evaluate("location.hash='top100'")
     page.wait_for_function("document.querySelector('#mode').value==='top100'")
-    assert '38' in page.inner_text('#stats') and '62' in page.inner_text('#stats')
-    for batch,size in enumerate([25,13]):
+    assert '39' in page.inner_text('#stats') and '61' in page.inner_text('#stats')
+    for batch,size in enumerate([25,14]):
         assert page.locator('main summary').count()==size
         assert page.locator('main .citation-check').count()==size
         assert 'pending' not in page.locator('main').inner_text().lower()
         assert page.evaluate('document.body.scrollWidth') == 375
         if not batch: page.click('#next')
     page.select_option('#mode','pending')
-    assert 'of 62 records' in page.inner_text('#count')
-    for batch,size in enumerate([25,25,12]):
+    assert 'of 61 records' in page.inner_text('#count')
+    for batch,size in enumerate([25,25,11]):
         assert page.locator('main .impact.none').count()==size
         assert not page.locator('main .citation-check').count()
         if batch<2: page.click('#next')

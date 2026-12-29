@@ -22,7 +22,7 @@ rank,pmid,source_scope,explicit_tests,jpeg_files,spreadsheet_links_in_pmc_html,s
 21,17581453,Full text,0,0,0,https://www.aacap.org/App_Themes/AACAP/docs/practice_parameters/jaacap_adhd_2007.pdf
 22,30097390,Full text,0,4,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/
 23,8494063,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/8494063/
-24,15689731,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/15689731/
+24,15689731,Full text,0,0,0,https://www.klingberglab.se/pub/CompTrainWM.pdf
 25,10784477,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/10784477/
 26,2018156,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/2018156/
 27,12431845,Full text pending,0,0,0,https://pubmed.ncbi.nlm.nih.gov/12431845/

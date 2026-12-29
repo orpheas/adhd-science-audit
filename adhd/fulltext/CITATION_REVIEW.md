@@ -1,6 +1,6 @@
 # Full-text citation checks in the historical top 100
 
-One citation per eligible full-text original was checked across 34 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
+One citation per eligible full-text original was checked across 35 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
 
 **The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).
 
@@ -10,7 +10,7 @@ From [5,565 linked paragraphs](hundred_trace.csv) we prioritized explicit author
 
 Only references with both full texts qualify. The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.
 
-**Consistent** 9 · **Scope matters** 23 · **Unresolved** 2 · **Citation mismatch** 4
+**Consistent** 9 · **Scope matters** 24 · **Unresolved** 2 · **Citation mismatch** 4
 
 Consistent means the checked point agrees. Scope matters identifies a condition or limit on interpretation. Unresolved means the accessible evidence does not settle the point. Citation mismatch marks a specific discrepancy.
 
@@ -25,6 +25,7 @@ Consistent means the checked point agrees. Scope matters identifies a condition 
 | 20 | [Full text](https://doi.org/10.1192/bjp.bp.107.048827) | [PMC7376623 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7376623/#bibr30-0269881120904949) | Scope matters | The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate. |
 | 21 | [Full text](https://www.aacap.org/App_Themes/AACAP/docs/practice_parameters/jaacap_adhd_2007.pdf) | [PMC9205482 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9205482/#pone.0269495.ref006) | Scope matters | The 60–85% range matches the parameter. Its endpoint is meeting criteria during adolescence, a narrower outcome than continuing to show symptoms. |
 | 22 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6109107/) | [PMC8394071 ¶3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8394071/#B13-cells-10-02156) | Scope matters | An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts. |
+| 24 | [Full text](https://www.klingberglab.se/pub/CompTrainWM.pdf) | [PMC8573323 ¶45](https://pmc.ncbi.nlm.nih.gov/articles/PMC8573323/#ref80) | Scope matters | The trial supports improvement on the span-board task. The broader claim about behavior needs qualification. Parents reported improvement, while teacher ratings and measured head movements showed no significant benefit. |
 | 28 | [Full text](https://kclpure.kcl.ac.uk/ws/files/101894088/ADHD_in_children_and_SAYAL_Publishedonline9October2017_GREEN_AAM.pdf) | [PMC10643318 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10643318/#CR44) | Consistent | The approximate 2–7% range and 5% summary describe community prevalence. Administrative records have different denominators. |
 | 29 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7067282/) | [PMC11162428 ¶17](https://pmc.ncbi.nlm.nih.gov/articles/PMC11162428/#CR20) | Consistent | The guideline explicitly describes limited access to mental health clinicians. It does not quantify the local supply of parent training. |
 | 30 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4282137/) | [PMC9821724 ¶32](https://pmc.ncbi.nlm.nih.gov/articles/PMC9821724/#pone.0280131.ref031) | Scope matters | The quoted 34–70% comes from adult clinic samples. The review explicitly calls for population studies. |

@@ -7,6 +7,7 @@
 20|Scope|The joint citation gives 3–5%. Simon’s pooled point is 2.5% and Fayyad’s is 3.4%. This range omits one cited estimate.
 21|Scope|The 60–85% range matches the parameter. Its endpoint is meeting criteria during adolescence, a narrower outcome than continuing to show symptoms.
 22|Scope|An effect near 0.8 is plausible for some drugs. A standardized mean difference cannot establish the cited 70% response without a threshold and event counts.
+24|Scope|The trial supports improvement on the span-board task. The broader claim about behavior needs qualification. Parents reported improvement, while teacher ratings and measured head movements showed no significant benefit.
 28|Fits|The approximate 2–7% range and 5% summary describe community prevalence. Administrative records have different denominators.
 29|Fits|The guideline explicitly describes limited access to mental health clinicians. It does not quantify the local supply of parent training.
 30|Scope|The quoted 34–70% comes from adult clinic samples. The review explicitly calls for population studies.
