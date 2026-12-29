@@ -1,6 +1,6 @@
 # Full-text citation checks in the historical top 100
 
-One citation per eligible full-text original was checked across 38 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
+One citation per eligible full-text original was checked across 39 later papers. Four passages differ from the source. These findings concern what the later authors wrote. They do not by themselves undermine the cited studies or the main results of the citing papers.
 
 **The largest changes in meaning** involve a prevalence difference treated as an absolute rate (14), symptom-triggered evaluation recast as universal screening (17), a medication change assigned to the wrong age range (46), and outcomes counted as studies (83).
 
@@ -10,12 +10,13 @@ From [5,565 linked paragraphs](hundred_trace.csv) we prioritized explicit author
 
 Only references with both full texts qualify. The [selection file](citation_selection.csv) identifies the paragraph (one-based body paragraph order in archived PMC XML) and reference ID. The links go to the corresponding reference in the citing article. The notes paraphrase the issue and do not reproduce the source paragraph.
 
-**Consistent** 9 · **Scope matters** 28 · **Unresolved** 2 · **Citation mismatch** 4
+**Consistent** 10 · **Scope matters** 28 · **Unresolved** 2 · **Citation mismatch** 4
 
 Consistent means the checked point agrees. Scope matters identifies a condition or limit on interpretation. Unresolved means the accessible evidence does not settle the point. Citation mismatch marks a specific discrepancy.
 
 | Rank | Original evidence | Later article and paragraph | Assessment | What the comparison shows |
 |---:|---|---|---|---|
+| 1 | [Full text](https://doi.org/10.1037/0033-2909.121.1.65) | [PMC8170979 ¶35](https://pmc.ncbi.nlm.nih.gov/articles/PMC8170979/#CR73) | Consistent | The later review accurately calls the three-part inhibition account a proposal. Barkley limited it to hyperactive-impulsive and combined ADHD. A personality scale is not a direct test of the proposed mechanism. |
 | 3 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2859678/) | [PMC8785267 ¶1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8785267/#bibr19-10870547211020073) | Scope matters | The US adult figure is 4.4% for ages 18–44. The 11% child figure comes from the companion citation. |
 | 4 | [Full text](https://www.academia.edu/70257729/The_World_Health_Organization_Adult_ADHD_Self_Report_Scale_ASRS_a_short_screening_scale_for_use_in_the_general_population) | [PMC8987425 ¶27](https://pmc.ncbi.nlm.nih.gov/articles/PMC8987425/#B15) | Scope matters | Kessler tested the ASRS against clinical assessments. Requiring both WURS and ASRS to be positive was the later study’s decision. The calibration paper did not validate that combined rule. |
 | 6 | [Full text](https://helab.bnu.edu.cn/wp-content/uploads/pdf/Zang-Brain%20&%20Develop-2007.pdf) | [PMC9529483 ¶3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9529483/#B7) | Scope matters | The listed directions correspond to selected peaks in Table 1. A separate cluster spanning left cerebellum and fusiform gyrus went in the opposite direction. These exploratory results do not describe the whole cerebellum. |

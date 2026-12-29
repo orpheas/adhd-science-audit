@@ -1,6 +1,14 @@
 # Full-text checks among the first fourteen ranks
 
-[All ranks and pending originals](TOP_100.md) · Only ranks 3, 4, 6, 7, 11, 13 and 14 have eligible originals here.
+[All ranks and pending originals](TOP_100.md) · Only ranks 1, 3, 4, 6, 7, 11, 13 and 14 have eligible originals here.
+
+## Rank 1
+
+### Barkley · Must inhibition problems come first?
+
+[Original paper](https://doi.org/10.1037/0033-2909.121.1.65) · [Evidence and calculations](BARKLEY.md)
+
+Barkley proposed that poor inhibition contributes to later executive difficulties in hyperactive-impulsive and combined ADHD. Group differences alone cannot establish that sequence. In a later sample, at least 11 of 41 children in these presentations met the working memory impairment threshold without meeting the inhibition threshold. This result depends on the tasks and cutoffs used.
 
 ## Rank 3
 
