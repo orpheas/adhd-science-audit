@@ -4,7 +4,7 @@ The ranking uses the [Europe PMC citation snapshot](impact.csv) for 10,555 paper
 
 **[Four publisher originals](PUBLISHER.md)**. At rank 43 two DAT1 associations fall short of .05 with two-sided tests. The authors disclosed their directional tests. We also checked ranks 15, 27 and 59.
 
-**[Beyond the top 100](EXTENDED.md)**. We located 31 complete articles at ranks 101–250 and checked selected findings in eight. These are counted separately.
+**[Beyond the top 100](EXTENDED.md)**. We checked selected findings in 31 complete articles at ranks 101–250. These are counted separately.
 
 **[MTA trial and 2015 primer](MTA_PRIMER.md).** At rank 8 one printed parent rating points against the modeled benefit of combined treatment. At rank 18 the prevalence interval agrees with the original. A later citation changes it.
 
