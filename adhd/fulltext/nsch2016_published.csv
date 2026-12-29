@@ -1,0 +1,33 @@
+measure,ratio,lower95,upper95
+boys vs girls ever,2.29,2.04,2.58
+boys vs girls current,2.27,2.01,2.56
+boys vs girls medication,1.09,0.98,1.22
+boys vs girls behavior,1.16,1.01,1.33
+2-5 vs 6-11 ever,0.25,0.17,0.39
+2-5 vs 6-11 current,0.24,0.16,0.36
+2-5 vs 6-11 medication,0.27,0.14,0.49
+2-5 vs 6-11 behavior,1.16,0.83,1.61
+12-17 vs 6-11 ever,1.41,1.26,1.58
+12-17 vs 6-11 current,1.34,1.19,1.5
+12-17 vs 6-11 medication,0.91,0.83,0.99
+12-17 vs 6-11 behavior,0.81,0.71,0.92
+Black vs White ever,1.27,1.06,1.52
+Black vs White current,1.27,1.06,1.52
+Black vs White medication,0.98,0.85,1.13
+Black vs White behavior,1.3,1.09,1.54
+Other vs White ever,0.76,0.62,0.92
+Other vs White current,0.78,0.63,0.96
+Other vs White medication,0.88,0.73,1.07
+Other vs White behavior,1.21,0.99,1.49
+Hispanic vs non-Hispanic ever,0.65,0.54,0.79
+Hispanic vs non-Hispanic current,0.66,0.54,0.8
+Hispanic vs non-Hispanic medication,0.78,0.64,0.96
+Hispanic vs non-Hispanic behavior,1.14,0.93,1.39
+Spanish vs English ever,0.36,0.22,0.6
+Spanish vs English current,0.37,0.21,0.63
+Spanish vs English medication,0.51,0.26,0.99
+Spanish vs English behavior,1.06,0.6,1.86
+other language vs English ever,0.13,0.08,0.2
+other language vs English current,0.12,0.07,0.19
+other language vs English medication,0.6,0.34,1.04
+other language vs English behavior,1.16,0.75,1.77

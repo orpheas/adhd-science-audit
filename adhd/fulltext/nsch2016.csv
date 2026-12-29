@@ -1,0 +1,95 @@
+release,unit,measure,domain_n,events_or_reference_n,estimate,lower95,upper95
+original,percent,ever,45736,4734,9.367185,,
+original,percent,current,45736,4259,8.374936,,
+original,percent,medication,4236,2750,61.985308,,
+original,percent,behavior,4244,1931,46.684589,,
+original,percent,current among ever,4734,4259,89.407182,,
+original,percent,medication all ages 2-17,46100,2750,5.095622,,
+original,percent,medication analytic sample,45736,2750,5.164861,,
+original,percent,current complete cases,45642,4259,8.398684,,
+original,percent,both,4222,1358,31.725569,,
+original,percent,medication alone,4222,1385,30.335131,,
+original,percent,behavior alone,4222,562,14.918590,,
+original,percent,neither,4222,917,23.020711,,
+original,ratio,boys vs girls ever,23400,22336,2.292575,2.036692,2.580607
+original,ratio,boys vs girls current,23400,22336,2.267723,2.005446,2.564301
+original,ratio,boys vs girls medication,2917,1319,1.094558,0.984770,1.216586
+original,ratio,boys vs girls behavior,2919,1325,1.157728,1.005904,1.332468
+original,ratio,2-5 vs 6-11 ever,10320,14873,0.252724,0.165579,0.385732
+original,ratio,2-5 vs 6-11 current,10320,14873,0.236004,0.155700,0.357727
+original,ratio,2-5 vs 6-11 medication,137,1558,0.265639,0.144632,0.487887
+original,ratio,2-5 vs 6-11 behavior,137,1561,1.158832,0.833520,1.611110
+original,ratio,12-17 vs 6-11 ever,20543,14873,1.411240,1.260782,1.579654
+original,ratio,12-17 vs 6-11 current,20543,14873,1.335320,1.189392,1.499152
+original,ratio,12-17 vs 6-11 medication,2541,1558,0.906156,0.833007,0.985730
+original,ratio,12-17 vs 6-11 behavior,2546,1561,0.811816,0.714340,0.922594
+original,ratio,Black vs White ever,2827,35470,1.269990,1.062811,1.517556
+original,ratio,Black vs White current,2827,35470,1.270845,1.064707,1.516892
+original,ratio,Black vs White medication,312,3398,0.978271,0.846151,1.131022
+original,ratio,Black vs White behavior,311,3407,1.297737,1.093935,1.539507
+original,ratio,Other vs White ever,7439,35470,0.757785,0.622210,0.922902
+original,ratio,Other vs White current,7439,35470,0.782471,0.634949,0.964269
+original,ratio,Other vs White medication,526,3398,0.882505,0.725735,1.073141
+original,ratio,Other vs White behavior,526,3407,1.213137,0.987233,1.490733
+original,ratio,Hispanic vs non-Hispanic ever,4990,40746,0.654744,0.541589,0.791542
+original,ratio,Hispanic vs non-Hispanic current,4990,40746,0.657709,0.537581,0.804681
+original,ratio,Hispanic vs non-Hispanic medication,421,3815,0.784078,0.642283,0.957176
+original,ratio,Hispanic vs non-Hispanic behavior,423,3821,1.136709,0.932019,1.386354
+original,ratio,Spanish vs English ever,1256,42581,0.363768,0.221688,0.596906
+original,ratio,Spanish vs English current,1256,42581,0.368384,0.214703,0.632069
+original,ratio,Spanish vs English medication,61,4111,0.511730,0.264710,0.989260
+original,ratio,Spanish vs English behavior,62,4118,1.055648,0.600218,1.856647
+original,ratio,other language vs English ever,1565,42581,0.127842,0.082437,0.198253
+original,ratio,other language vs English current,1565,42581,0.117133,0.073235,0.187344
+original,ratio,other language vs English medication,34,4111,0.595838,0.342722,1.035892
+original,ratio,other language vs English behavior,34,4118,1.155001,0.752029,1.773904
+original,points,2-5 behavior alone minus neither,137,,9.847921,-28.384172,48.080015
+original,points,6-11 both minus medication alone,1554,,5.783889,-1.857978,13.425756
+original,points,12-17 medication alone minus both,2531,,2.805275,-3.363580,8.974131
+revised,percent,ever,45736,4734,9.139607,,
+revised,percent,current,45736,4259,8.172140,,
+revised,percent,medication,4236,2750,61.995478,,
+revised,percent,behavior,4244,1931,47.553234,,
+revised,percent,current among ever,4734,4259,89.414566,,
+revised,percent,medication all ages 2-17,46100,2750,4.973415,,
+revised,percent,medication analytic sample,45736,2750,5.040379,,
+revised,percent,current complete cases,45642,4259,8.194132,,
+revised,percent,both,4222,1358,32.644255,,
+revised,percent,medication alone,4222,1385,29.480641,,
+revised,percent,behavior alone,4222,562,14.825139,,
+revised,percent,neither,4222,917,23.049965,,
+revised,ratio,boys vs girls ever,23400,22336,2.298193,2.043632,2.584464
+revised,ratio,boys vs girls current,23400,22336,2.270260,2.010785,2.563219
+revised,ratio,boys vs girls medication,2917,1319,1.101565,0.992796,1.222252
+revised,ratio,boys vs girls behavior,2919,1325,1.163641,1.015115,1.333897
+revised,ratio,2-5 vs 6-11 ever,10320,14873,0.253026,0.166507,0.384502
+revised,ratio,2-5 vs 6-11 current,10320,14873,0.233683,0.156333,0.349302
+revised,ratio,2-5 vs 6-11 medication,137,1558,0.295612,0.165036,0.529498
+revised,ratio,2-5 vs 6-11 behavior,137,1561,1.164510,0.867172,1.563800
+revised,ratio,12-17 vs 6-11 ever,20543,14873,1.378721,1.233191,1.541424
+revised,ratio,12-17 vs 6-11 current,20543,14873,1.294184,1.152589,1.453173
+revised,ratio,12-17 vs 6-11 medication,2541,1558,0.895520,0.823161,0.974239
+revised,ratio,12-17 vs 6-11 behavior,2546,1561,0.788861,0.695534,0.894710
+revised,ratio,Black vs White ever,2949,36573,1.351513,1.133780,1.611060
+revised,ratio,Black vs White current,2949,36573,1.349081,1.133101,1.606230
+revised,ratio,Black vs White medication,322,3471,1.028505,0.897852,1.178170
+revised,ratio,Black vs White behavior,320,3481,1.300051,1.102749,1.532653
+revised,ratio,Other vs White ever,6214,36573,0.828753,0.692512,0.991796
+revised,ratio,Other vs White current,6214,36573,0.846214,0.700746,1.021880
+revised,ratio,Other vs White medication,443,3471,0.948319,0.806882,1.114548
+revised,ratio,Other vs White behavior,443,3481,1.206721,1.004991,1.448944
+revised,ratio,Hispanic vs non-Hispanic ever,4983,40753,0.651930,0.540921,0.785720
+revised,ratio,Hispanic vs non-Hispanic current,4983,40753,0.649654,0.532793,0.792147
+revised,ratio,Hispanic vs non-Hispanic medication,420,3816,0.786336,0.647126,0.955494
+revised,ratio,Hispanic vs non-Hispanic behavior,422,3822,1.142319,0.945634,1.379914
+revised,ratio,Spanish vs English ever,1256,42581,0.373919,0.232851,0.600450
+revised,ratio,Spanish vs English current,1256,42581,0.367011,0.216938,0.620900
+revised,ratio,Spanish vs English medication,61,4111,0.518850,0.269253,0.999824
+revised,ratio,Spanish vs English behavior,62,4118,1.010148,0.572139,1.783481
+revised,ratio,other language vs English ever,1565,42581,0.124929,0.080360,0.194215
+revised,ratio,other language vs English current,1565,42581,0.113790,0.071198,0.181860
+revised,ratio,other language vs English medication,34,4111,0.631857,0.368267,1.084113
+revised,ratio,other language vs English behavior,34,4118,1.081843,0.688803,1.699158
+revised,points,2-5 behavior alone minus neither,137,,10.570742,-25.400126,46.541610
+revised,points,6-11 both minus medication alone,1554,,8.404108,0.812223,15.995994
+revised,points,12-17 medication alone minus both,2531,,2.011898,-4.137652,8.161447
