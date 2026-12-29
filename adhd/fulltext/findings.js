@@ -185,7 +185,7 @@ const judgments={
  39850178:['verify','The review repeats a malformed lower bound from an earlier abstract.','Verify the value printed as 044 in PMID 30986731. Repetition adds no independent support.'],
  19738093:['risk','Five plotted slopes disagree in sign with the printed correlations.','The direction of the association needs verification before reuse. The archived figure and text disagree, and the correction’s scope remains open.','PMC2958516/#F3'],
  28219628:['verify','Missing decimal points may distort extracted brain-volume estimates.','Check the typeset tables and erratum before quoting the flagged effect sizes.'],
- 24342384:['match','The public survey records reproduce the 8.8% current ADHD estimate.','The 175 missing answers explain why multiplying the two headline figures gave a different estimate.'],
+ 24342384:['context','Reported diagnoses rose from 7.75% to 10.98% across the 2003 and 2011 surveys.','The increase persists when restricted to the landline sample. These records cannot tell how much underlying symptoms changed.'],
  29363986:['context','The original data reproduce 8.4% current ADHD. Revised Census weights give 8.2%.','The change reflects revised weights for the same children. Two subgroup comparisons are sensitive to the revision.'],
  26504617:['context','A recalculated test differs, but both results remain below p = .01.','The standard calculation assumes independent observations. A different testing method could explain the gap.'],
  12509574:['risk','A larger follow-up review found no clear protective association.','Treat the earlier protection claim as uncertain. The later analysis separated outcomes and used a different study set.','PMC6688478'],

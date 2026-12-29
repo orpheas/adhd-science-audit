@@ -18,6 +18,32 @@ Of 8,463 ever diagnosed, 175 lacked a valid current-status answer. They represen
 
 We used ages 4–17, valid sex and lifetime responses, and NSCHWT. The sex restriction is inferred from Table 1. Keeping the 96 additional records with missing sex gives 8.844%, still 8.8% rounded. We excluded unanswered current status from the current denominator. The medication column matches the printed sample size when only 12 current cases with missing medication status drop out. This reconstruction does not establish the authors' exact code. One small difference remains in the sex breakdown. Boys' current diagnosis gives 12.048% versus 12.1% printed.
 
+### Does the reported 42% rise hold up?
+
+**Yes, for parent reports that a clinician had ever diagnosed ADHD.** The 2003, 2007 and 2011 surveys cover separate samples of children aged 4–17. The change from 7.749% to 10.976% is 3.23 percentage points, or 41.65% relative to 2003. These surveys cannot isolate changes in underlying symptoms from changes in recognition, access to care and reporting.
+
+[Original Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4473855/#T2) · [Published ratios](nsch_table2.csv) · [Recalculated ratios](nsch_ratios.csv) · [Rates](nsch_rates.csv) · [Trend tests](nsch_age.csv) · [Python](nsch_trend.py)
+
+| Outcome | 2003 | 2007 | 2011 | 2011 landline sample only |
+|---|---:|---:|---:|---:|
+| Ever diagnosed | 7.749% | 9.480% | 10.976% | 10.482% |
+| Current ADHD | — | 7.208% | 8.840% | 8.374% |
+| Current ADHD and medication | — | 4.757% | 6.083% | 5.790% |
+
+The lifetime analyses include 79,264, 73,123 and 76,015 respondents. All 24 selected prevalence ratios and their 48 confidence limits agree at printed precision across the overall, sex and age rows. A small rounding difference remains for the 2003 rate. The public file gives 7.7487%, which rounds directly to 7.7%, while Table 2 gives 7.8%. Rounding first to 7.75% could explain this.
+
+**Phone sampling matters.** The first two surveys used landlines. With 2011 restricted to the landline sample, the increase in lifetime diagnosis since 2007 falls from 15.8% to 10.6% (ratio 1.106, 95% CI 1.024–1.194). Standardizing both years to the 2007 distribution across 51 jurisdictions, two sex categories and three age groups gives 9.48% in 2007 versus 10.32% for 2011 landline respondents. The increase persists. These checks retain the released weights. The phone number sampled does not identify all phone services a household used. The exercise cannot recover households missed in 2007 or determine how much of the rise sampling caused.
+
+### A qualification for ages 15–17
+
+The Results describe similar increases in the two intervals for all but two subgroups. The same paragraph separately reports that growth leveled off among older teens. The data support that latter observation. Among ages 15–17 the rates were 9.57%, 13.60% and 14.02%. The first increase was 4.03 points and the second was 0.42 points.
+
+We compared successive four-year changes with the contrast [1, −2, 1]. On the log-odds scale this reproduces both named exceptions, with F = 4.05 for a high school education and F = 7.30 for the combined “other” race category. It also reproduces the joint age-by-year test (F = 2.57, p = .0359). On this scale the older teen contrast gives F = 7.02, p = .00805. On the percentage-point scale it gives p = .0218. This is a further nominal exception to the general wording. It does not overturn the national trend. These tests are exploratory, with many possible subgroup comparisons. A nonsignificant contrast alone cannot establish equal slopes.
+
+We treated waves as independent, linearized weighted proportions within state and sampling frame, and used log-scale intervals for prevalence ratios. The joint test uses the full covariance across age groups. We infer the log-odds model from the reported statistics. Our subgroup denominator degrees of freedom use valid subgroup records minus 204 strata. They are 50 lower than printed for each named exception, with no change to the nominal decisions. We used the highest valid parent or respondent education, and combined the separate multiracial and other categories in the earlier surveys. These broad categories may differ in composition across years.
+
+To reproduce, place the [2003](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/slaits/nsch/data/nschpuf3.zip), [2007](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/slaits/nsch07/3_Dataset/nsch_2007_puf.zip) and [2011–12](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/slaits/nsch_2011_2012/03_Dataset/nsch_2011_2012_puf.zip) CDC ZIPs in a single directory. Run `python nsch_trend.py /path/to/data` from this folder with pandas, NumPy and SciPy, then `python -m unittest test_nsch`. The script checks file hashes and regenerates the three aggregate output files.
+
 ## Rank 41 · What changed when Census revised the weights?
 
 [Danielson et al., Tables 1–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5834391/#T1) · [2016 calculations](nsch2016.py) · [Results](nsch2016.csv) · [Published ratios](nsch2016_published.csv)

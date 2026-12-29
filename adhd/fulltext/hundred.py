@@ -23,7 +23,7 @@ EXTRA = {
     83: [('Figure 5','PMC3520745/#F5')],
     90: [('Figure 3','PMC2958516/#F3'),('JAMA correction record','https://doi.org/10.1001/jama.302.13.1420-a')]
 }
-STATUS = {15:'none',16:'verify',20:'verify',23:'verify',29:'verify',36:'match',45:'risk',46:'verify',47:'risk',48:'verify',
+STATUS = {15:'none',16:'verify',20:'verify',23:'verify',29:'verify',36:'context',45:'risk',46:'verify',47:'risk',48:'verify',
           49:'verify',53:'match',55:'verify',76:'verify',78:'risk',83:'context',90:'risk'}
 
 
