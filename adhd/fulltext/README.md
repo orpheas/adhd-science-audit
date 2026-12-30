@@ -1,6 +1,6 @@
 # ADHD full-text audit | 2020–2025
 
-[ADHD and neuroinflammation | 15 full texts and a reanalysis of blood TNF-α](NEUROINFLAMMATION.md)
+[ADHD and neuroinflammation | 22 full texts and a reanalysis of blood TNF-α](NEUROINFLAMMATION.md)
 
 [Browse the historical extension, 1971–2019](HISTORY.md)
 
