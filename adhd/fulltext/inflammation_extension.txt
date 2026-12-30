@@ -1,0 +1,15 @@
+ADHD minimum possible mean 1.2038 upper rounding bound 1.135 Q1 <= median False Q3 <= maximum False
+Control minimum possible mean 1.5521 upper rounding bound 1.185 Q1 <= median False Q3 <= maximum False
+Meijer DGAT1 FDR as labeled -0.0111 estimate/SE 0.642
+Chang SJ model df assuming complete data 181
+df 181 TNF and IL-17 p 0.0993 0.4683
+df 219 TNF and IL-17 p 0.0986 0.4679
+31745072 full text hash matches
+32256407 full text hash matches
+33936305 full text hash matches
+31312974 full text hash matches
+35887652 full text hash matches
+35935444 full text hash matches
+41062488 full text hash matches
+PMC lines after header, 12-field rows, unique sites, hits (2923, 2918, 2847, [])
+Springer lines after header, 12-field rows, unique sites, hits (2923, 2918, 2847, [])

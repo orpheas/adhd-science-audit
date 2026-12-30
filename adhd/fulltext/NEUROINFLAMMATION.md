@@ -1,5 +1,7 @@
 # ADHD and neuroinflammation | 15 full texts
 
+[Seven additional reviews, including postmortem brain tissue and inconsistent TNF-α summaries](INFLAMMATION_FOLLOWUP.md)
+
 **The most consequential finding is weaker evidence for lower blood TNF-α in young people with ADHD.** A three-study meta-analysis reports p = 0.004 twice. Its own figure and our reconstruction give approximately 0.044. Removing any one study makes the confidence interval include zero. The direction stays the same. This changes confidence in one biomarker claim.
 
 **Does ADHD involve inflammation in the brain?** This set cannot resolve that question. Human studies here measured blood, prenatal exposures or later symptoms. Blood markers can change for many reasons and cannot localize inflammation to the brain. The direct human [microglial PET paper](https://pubmed.ncbi.nlm.nih.gov/32439845/) was available only as a preview and is excluded. No finding here establishes falsification.
