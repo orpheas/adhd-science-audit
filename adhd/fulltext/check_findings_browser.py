@@ -213,5 +213,18 @@ with sync_playwright() as pw:
     assert not page.locator("#images .mark:visible").count()
     page.click("[data-view=reviews]")
     assert page.locator("#records").is_visible()
+    page.click('[data-view=inflammation]')
+    assert page.locator('main details').count() == 22
+    assert page.evaluate('document.body.scrollWidth <= innerWidth')
+    for term, evidence in [('Meijer','DGAT1'),('33936305','1.48'),('10.1038/s41398-021-01550-0','257 participants')]:
+        page.fill('#query',term)
+        page.locator('main summary').click()
+        assert evidence in page.inner_text('main article')
+        assert page.locator('main article a').count() == 2
+    page.fill('#query','')
+    page.click('#focus .risk')
+    assert page.locator('main details').count() == 3
+    page.click('[data-view=cited]')
+    assert page.is_visible('#mode')
     assert not errors, errors
     browser.close()

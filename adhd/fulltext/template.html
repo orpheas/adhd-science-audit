@@ -40,7 +40,7 @@ main summary:hover{color:#08665d}
 </style>
 <small>ADHD RESEARCH &nbsp; / &nbsp; 1971–2025</small>
 <h1>ADHD research explorer</h1>
-<nav id="views"><button data-view="reviews">Abstract archive</button><button data-view="cited">Most cited</button><button data-view="history">Earlier papers · 1971–2019</button>
+<nav id="views"><button data-view="reviews">Abstract archive</button><button data-view="cited">Most cited</button><button data-view="inflammation">Inflammation · 22</button><button data-view="history">Earlier papers · 1971–2019</button>
 <button data-view="trials">NICE comparisons · 1980–2017</button>
 <button data-view="current">Full texts · 2020–2025</button><button data-view="images">Image forensics</button></nav>
 <section id="images" hidden><!--IMAGE_REPORT--></section>
@@ -62,6 +62,7 @@ main summary:hover{color:#08665d}
 </div><footer>Automated checks can miss errors or flag valid results. This research tool does not give medical advice.<br>
 <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd">Methods and data</a> · <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd/mta">MTA follow-up</a> · <a href="https://github.com/orpheas/adhd-science-audit/tree/main/adhd/medication">Medication audit</a></footer>
 <script>
+const inflammation=/*INFLAMMATION*/;
 const reviews=/*REVIEWS*/;
 const data=/*DATA*/;
 const el=id=>document.getElementById(id), add=(parent,tag,text='')=>{let n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
@@ -108,6 +109,17 @@ function renderRows(rows){
  const main=document.querySelector('main');main.replaceChildren();
  el('count').textContent=rows.length?(start+1)+'–'+Math.min(start+25,rows.length)+' of '+rows.length+' records':'No matching records';
  for(const p of rows.slice(start,start+25)){
+ if(view==='inflammation'){
+  const box=add(main,'details'), title=add(box,'summary',p.title);
+  add(title,'span',[p.author,p.year,p.citations+' citations','PMID '+p.pmid].join(' · '));
+  findingSummary(title,p);
+  const a=add(box,'article'), panel=add(a,'section');
+  panel.className='impact '+p.finding[0];
+  add(panel,'b','What this means');add(panel,'p',p.finding[2]);
+  link(a,'Read the full paper',p.url);
+  link(a,'Review evidence and calculations','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/'+p.report);
+  continue
+ }
  if(view!=='current'){olderRow(main,p);continue}
  const box=add(main,'details'),s=add(box,'summary',p.title);
  add(s,'span',[p.year,p.pmc,p.status==='ok'?p.tests.length+' checks':p.status,p.flags+' for review',p.linked_notices?'linked notice':''].filter(Boolean).join(' · '));
@@ -206,6 +218,10 @@ function draw(){
   renderStats([[items.length,'ranked papers'],[items.filter(p=>p.citations>=1000).length,'with 1,000+ citations'],[items.filter(p=>p.historical_tests).length,'with numerical checks'],[items.filter(p=>p.notices).length,'with notices']]);
   }
  }
+ if(view==='inflammation'){
+  const clean=t=>t.toLowerCase().replace(/α/g,'alpha').replace(/[^a-z0-9]/g,'');
+  return renderRows(items.filter(p=>(!year||p.year===year)&&clean([p.title,p.author,p.year,p.pmid,p.doi,p.url,...p.finding,'neuroinflammation'].join(' ')).includes(clean(q))))
+ }
  const firstRank=Number(m.match(/^ranks([0-9]+)$/)?.[1]);
  const rows=items.filter(p=>(p.years||p.year).split(' ').some(y=>(!year||y===year)&&(!d||y.startsWith(d)))&&
  (view==='reviews'?[p.title,p.pmid,p.topics,p.doi,...p.finding]:(view==='history'||view==='cited')?[p.title,p.author,p.journal,p.pmid,p.sources,p.insight,...p.finding]:[p.study,p.caption,p.arms,p.figure,...p.finding,...(p.omissions||[]).map(r=>r.omitted)]).join(' ').toLowerCase().includes(q)
@@ -217,12 +233,21 @@ function years(){
  for(const year of [...new Set(items.map(p=>p.year))].sort())if(year.startsWith(d))el('year').add(new Option(year,year))
 }
 function choose(next){
- focus='all';view=next;items=view==='cited'?cited:view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
+ focus='all';view=next;items=view==='inflammation'?inflammation:view==='cited'?cited:view==='reviews'?reviews:view==='history'?earlier:view==='trials'?plots:data;
  for(const btn of document.querySelectorAll('#views button'))btn.setAttribute('aria-pressed',String(btn.dataset.view===view));
  el('images').hidden=view!=='images';
  el('records').hidden=view==='images';
  if(view==='images')return;
  el('guide').hidden=view!=='reviews';
+ el('mode').hidden=view==='inflammation';
+ if(view==='inflammation'){
+  el('query').value='';el('query').placeholder='Search author, title, marker, PMID or DOI';
+  el('query').setAttribute('aria-label',el('query').placeholder);
+  el('decade').hidden=true;el('decade').value='';years();
+  renderStats([[items.length,'full texts reviewed'],...['risk','verify','context'].map(k=>[items.filter(p=>p.finding[0]===k).length,labels[k]])]);
+  el('note').textContent='ADHD and neuroinflammation · These reviews cover brain tissue, blood markers and developmental exposures. Blood measurements alone cannot establish inflammation in the brain. Select a paper for the evidence and its limits.';
+  start=0;draw();return
+ }
  if(view==='reviews'){
   el('query').value='';el('query').placeholder='Search title, topic, PMID or DOI';el('query').setAttribute('aria-label',el('query').placeholder);
   el('decade').hidden=true;el('decade').value='';years();
@@ -244,7 +269,7 @@ function choose(next){
  if(view==='cited'){
   el('mode').replaceChildren(...[['Top 200','all'],['Top 100 · Full texts only','top100'],['Top 100 · Awaiting full text','pending'],['Ranks 1–14 · Full texts','deep'],['Ranks 22–50','batch'],['Ranks 51–75','ranks51'],['Ranks 76–100','ranks76'],['Ranks 101–125','ranks101'],['Ranks 126–150','ranks126'],['Ranks 151–175','ranks151'],['Ranks 176–200','ranks176'],['1,000+ citations','thousand'],['Linked notices','notices'],['With numerical checks','intervals'],['Numerical flags','flags'],['Initial full-text screen','full text']].map(([label,key])=>new Option(label,key)));
   el('note').textContent='Ranked within 10,555 papers from 1971–2019 by Europe PMC citation counts captured in December 2026. Counts vary by database and favor older work. Open a record for source links and checks. The top 100 audit uses original full texts only. Unavailable papers retain their ranks and have no verdict. Ranks 101–200 include earlier screens and selected full-text updates.';
-  link(el('note'),'ADHD and inflammation (22 papers)','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/NEUROINFLAMMATION.md');
+  add(el('note'),'a','Browse 22 inflammation reviews').href='#inflammation';
   link(el('note'),'31 additional full-text checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/EXTENDED.md');
   link(el('note'),'Read the top 100 audit','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/TOP_100.md');
 
@@ -262,6 +287,6 @@ function route(){if(location.hash==='#issues'){
  choose('cited');el('mode').value=location.hash.slice(1);draw()
 }else if(location.hash==='#models'){
  choose('trials');el('mode').value='switch';draw()
-}else choose(['history','cited','trials','current','images'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
+}else choose(['history','cited','trials','current','images','inflammation'].includes(location.hash.slice(1))?location.hash.slice(1):'reviews')}
 window.onhashchange=route;route()
 </script></html>
