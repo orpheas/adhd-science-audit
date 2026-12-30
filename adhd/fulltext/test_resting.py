@@ -20,3 +20,14 @@ class Resting(unittest.TestCase):
     def test_demographics(self):
         self.assertEqual(tomasi(),[(197,50),(162,142)])
         self.assertAlmostEqual(f.sf(.99,2,54),.3782,places=4)
+
+    def test_subgroup_and_figure_checks(self):
+        from pathlib import Path
+        from imaging_recheck import medication_counts, output
+        from wang_figure import ROWS, reconstruct, report
+        self.assertEqual(medication_counts(), ((174, 182), 187, 60))
+        self.assertEqual(len(ROWS), 11)
+        self.assertTrue(all(reconstruct(r)[0]*r[-1]>0 for r in ROWS))
+        self.assertEqual(sum(abs(reconstruct(r)[0]-r[-1])<.1 for r in ROWS), 10)
+        for file, text in [('imaging_recheck.txt',output()), ('wang_figure.csv',report())]:
+            self.assertEqual(Path(__file__).with_name(file).read_text(), text)

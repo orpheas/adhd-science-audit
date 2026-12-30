@@ -1,0 +1,12 @@
+region,printed_t,plot_t,abs_lower,abs_upper,inside_outer_bounds
+IFGtriang.L,-3.26,-3.32,2.89,3.83,True
+IFGtriang.R,-2.57,-2.57,2.30,2.87,True
+PAL.L,-2.16,-2.12,1.86,2.43,True
+ORBmed.R,3.41,3.41,3.11,3.75,True
+REC.L,2.38,2.40,2.15,2.68,True
+CAL.L,2.10,2.11,1.92,2.33,True
+LING.L,2.18,2.18,1.97,2.42,True
+MTG.L,2.37,2.43,2.13,2.78,True
+MTG.R,2.16,2.17,1.94,2.44,True
+TPOmid.L,2.22,2.55,2.28,2.85,False
+ITG.R,2.24,2.27,2.05,2.51,True

@@ -1,0 +1,12 @@
+246 known status after exclusions if labels unchanged: 174 to 182
+246 Figure 5 known status: 187
+246 excess relative to possible totals: 5 to 13
+246 implied missing if retained cohort used: 60
+160 Bonferroni sensitivity for smallest local efficiency p (.016)
+1 thresholds: 0.016
+2 thresholds: 0.032
+3 thresholds: 0.048
+4 thresholds: 0.064
+10 thresholds: 0.160
+160 outside conservative 1px bounds: ['TPOmid.L']
+160 outside conservative 2px bounds: []
