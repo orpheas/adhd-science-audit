@@ -1,0 +1,21 @@
+Two-sided p from Z=2.01: 0.044431
+Figure 3 omission, g, lower 95%, upper 95%, p, Q, tau^2
+none 0.32373 0.00826 0.63919 0.04429 2.65154 0.02006
+Oades 0.40660 -0.05378 0.86699 0.08345 2.17701 0.06158
+Verlaet 0.42432 -0.12959 0.97824 0.13324 1.91319 0.07664
+Chang 0.18752 -0.11667 0.49170 0.22695 0.06262 0.00000
+Oades Table 3 substitution omission, g, lower 95%, upper 95%, p, Q, tau^2
+none 0.32670 0.00865 0.64474 0.04408 2.62652 0.01993
+Oades 0.40660 -0.05378 0.86699 0.08345 2.17701 0.06158
+Verlaet 0.43136 -0.12431 0.98703 0.12812 1.82627 0.07349
+Chang 0.18839 -0.11951 0.49630 0.23044 0.06240 0.00000
+Anand rows 10 and 11, listed vs source ADHD totals: 38 35
+Allred nominal results / comparisons: 0.05185185185185185
+Allred VEGF family: 0.19047619047619047
+Chang four-marker Bonferroni sensitivity: 0.1771614537351094
+Ferencova TNF SD implied by subgroup SEMs
+0.828
+0.981
+Verlaet Table 4 IgE 0.37963
+Verlaet Table 4 IgG 0.67049
+Verlaet Table 4 TNF 0.32102
