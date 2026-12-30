@@ -2,7 +2,9 @@
 
 [31 full-text links](#article-links) · [Evidence register](extended_evidence.csv) · [Calculation script](extended_checks.py) · [Results](extended_checks.txt) · [Top 100](TOP_100.md)
 
-Two findings affect how specific results should be used. **The parent inattention cutoff at rank 110 is less informative than the abstract suggests. At rank 160, none of 11 reported brain regions clears a correction for 90 regional tests.** Neither check establishes data fabrication.
+**[Imaging follow-up](IMAGING_RECHECK.md)**. The medication subgroup counts at rank 246 conflict with Figure 5. At rank 160 the strongest network result is sensitive to correction across densities.
+
+Two other findings affect how specific results should be used. **The parent inattention cutoff at rank 110 is less informative than the abstract suggests. At rank 160, none of 11 reported brain regions clears a correction for 90 regional tests.** Neither check establishes data fabrication.
 
 ## Rank 110 · What does a high parent SNAP-IV score predict?
 
@@ -26,7 +28,7 @@ Motion exclusions removed 10 of 29 boys with ADHD and 7 of 27 controls. The anal
 
 The largest absolute regional statistic was 3.41 in the right medial orbitofrontal cortex. Assuming a two-sided pooled t test with 37 degrees of freedom gives p≈0.00158. The Bonferroni threshold for 90 regions is 0.000556. Even this strongest result falls short (adjusted p≈0.143). None of the other ten reported regions can pass that threshold. The correction is conservative for correlated regions and does not account for the choice of network density.
 
-Treat the anatomical locations as exploratory. This calculation does not test the separate whole-network results. Only summary statistics were checked. We could not assess residual motion or scan integrity from those statistics.
+Treat the anatomical locations as exploratory. A [separate check of the whole-network results](IMAGING_RECHECK.md) considers how the authors chose the network density. Only summary statistics were checked. We could not assess residual motion or scan integrity from those statistics.
 
 ## Four studies measure persistence differently
 
@@ -139,9 +141,9 @@ Diagnosed prevalence increased from 6.1% to 10.2%, a rise of 4.1 percentage poin
 
 The listed rs2295426 p of 10⁻⁵ is 200 times the 5×10⁻⁸ threshold. The 909 GAIN/IMAGE trios also appear at rank 214. Treat overlapping cohorts as dependent evidence.
 
-**[Rank 246](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479644/) · Table 1 and exclusions**
+**[Rank 246](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479644/) · Table 1, exclusions and Figure 5**
 
-Four sites contributed 255 ADHD and 316 control scans. Eight motion exclusions and 12 control exclusions related to medication records reconcile the final 247 and 304. Matching average displacement alone cannot rule out residual motion effects.
+Four sites contributed 255 ADHD and 316 control scans. Eight motion exclusions and 12 control exclusions related to medication records reconcile the final 247 and 304. Matching average displacement alone cannot rule out residual motion effects. [Figure 5](IMAGING_RECHECK.md) lists at least five more children with known medication status than expected.
 
 ## Retrieval and limits
 
@@ -167,7 +169,7 @@ Citation counts come from the historical snapshot. A section name indicates what
 | 156 | 387 | [Clinical and functional outcome of childhood attention-deficit/hyperactivity disorder 33 years later.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3597443/) | Follow-up and Table 2 |
 | 157 | 385 | [Varieties of attention-deficit/hyperactivity disorder-related intra-individual variability.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1236991/) | Spectral analysis |
 | 159 | 383 | [Brain Imaging of the Cortex in ADHD: A Coordinated Analysis of Large-Scale Clinical and Population-Based Samples.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6879185/) | Table 1 and age strata |
-| 160 | 382 | [Altered small-world brain functional networks in children with attention-deficit/hyperactivity disorder.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6870909/) | Preprocessing and Table II |
+| 160 | 382 | [Altered small-world brain functional networks in children with attention-deficit/hyperactivity disorder.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6870909/) | Preprocessing, Figures 1, 3–4 and Table II |
 | 164 | 374 | [Medication for attention deficit-hyperactivity disorder and criminality.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3664186/) | Table 2 and longer-term analysis |
 | 170 | 368 | [Exposures to environmental toxicants and attention deficit hyperactivity disorder in U.S. children.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1764142/) | Table 3 |
 | 174 | 365 | [Rare chromosomal deletions and duplications in attention-deficit hyperactivity disorder: a genome-wide analysis.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2965350/) | Table 1 |
@@ -185,4 +187,4 @@ Citation counts come from the historical snapshot. A section name indicates what
 | 230 | 318 | [How persistent is ADHD? A controlled 10-year follow-up study of boys with ADHD.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2881837/) | Results and Table 1 |
 | 232 | 318 | [Twenty-Year Trends in Diagnosed Attention-Deficit/Hyperactivity Disorder Among US Children and Adolescents, 1997-2016.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6324288/) | Tables 1–2 |
 | 245 | 308 | [Genome-wide association studies in ADHD.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3774416/) | Table 1 and GAIN discussion |
-| 246 | 308 | [Abnormal functional connectivity in children with attention-deficit/hyperactivity disorder.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479644/) | Table 1 and exclusions |
+| 246 | 308 | [Abnormal functional connectivity in children with attention-deficit/hyperactivity disorder.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3479644/) | Table 1, exclusions and Figure 5 |

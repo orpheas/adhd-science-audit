@@ -103,7 +103,7 @@ const judgments={
  20728873:["context", "No Figure 2 connection survived correction for multiple comparisons.", "The authors clearly label these results as exploratory in the text. Twelve regions allow 66 pairs. The separate Figure 1 voxel analysis passed correction.", "PMC2997893/"],
  23382713:["verify", "One classifier reports 77.0% accuracy where the rates imply 76.0%.", "For the combined subtype under procedure 5, sensitivity and specificity imply 79 correct out of 104. Check the averaging rule. The other five comparisons differ by less than 0.062 percentage points.", "PMC3563110/#T3"],
  24565362:["verify", "Subgroup counts leave 25 outside the analysis, yet the text says 26 excluded.", "The primary motion exclusions reconcile. Separately, the sex comparison gives p = .378 versus .038 printed. The recalculation supports the authors’ description of no significant sex difference.", "PMC3961844/#T1"],
- 22153589:["match", "All 551 participants in the final analysis are accounted for.", "Eight ADHD participants were excluded for motion and twelve controls for medication information or use. Boys made up 80% versus 53%. The model adjusted for gender, age and movement.", "PMC3479644/#T1"],
+ 22153589:["risk", "Figure 5 lists 187 children with known medication status. The text accounts for at most 182.", "The main 551-person analysis reconciles. The cerebellum plot marks both ADHD groups as different from controls, contrary to the text for unmedicated children. For short-range connectivity the direct medication comparison had p > .1. The study does not establish normalization with medication.", "PMC3479644/#F5"],
  26109476:["verify", "Head motion gives p ≈ .22 versus .25, with no change at .05.", "Both standard independent tests give about .22. The authors report a .99 correlation between brain maps with and without motion adjustment. We did not reproduce those maps.", "PMC4562390/#T1"],
  23696790:["risk", "Only one of three regions showed a significant change over time.", "The abstract lists all three beside a 24% increase. Only ventral striatum changed significantly within ADHD. Caudate and putamen differed between groups at follow-up. The percentage uncertainty needs clarification.", "PMC3655054/#pone-0063023-t003"],
  24586543:["verify", "The right ventral interaction gives p = .086 despite a bilateral claim.", "The table marks it as a trend. Left ventral and left dorsal interactions pass .05. This concerns the difference between reward anticipation and delivery.", "PMC3935853/#pone-0089129-t002"],
@@ -293,6 +293,7 @@ function findingDetail(a,p){
  add(panel,'b','What this means');
  add(panel,'p',why||descriptions[level]);
  if(p.pending)return;
+ if(['22153589','18219621'].includes(String(p.pmid)))link(panel,'Check the scan figures and counts','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/IMAGING_RECHECK.md');
  if(p.extendedURL){
   link(panel,'Read the original article',p.extendedURL);
   link(panel,'See the full-text checks','https://github.com/orpheas/adhd-science-audit/blob/main/adhd/fulltext/EXTENDED.md');

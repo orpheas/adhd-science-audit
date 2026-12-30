@@ -35,6 +35,8 @@ The sex comparison reports F(2,54) = 0.99 with p = .038. The F distribution give
 
 **The 551-person analysis reconciles.** Eight high-motion exclusions left 247 of 255 ADHD participants. Twelve medication-related exclusions left 304 of 316 controls. The reported exclusions imply 197/247 boys (79.8%) versus 162/304 (53.3%). The authors included gender, age and mean displacement in their model. The imbalance alone cannot establish residual bias. Motion-related exclusions differed by group.
 
+**The medication analysis requires separate verification.** [Figure 5 and the text](IMAGING_RECHECK.md) disagree on medication counts and a cerebellar comparison. The short-range results do not demonstrate normalization with medication.
+
 ## [Kucyi et al. · Cerebellar connectivity, Table I](https://pmc.ncbi.nlm.nih.gov/articles/PMC4562390/#T1)
 
 **Small discrepancy with no .05 decision change.** Motion averaged 0.091 ± 0.073 and 0.066 ± 0.063 mm in groups of 23. Independent pooled and Welch tests both give p ≈ .220 versus .25 reported. Testing all 16 rounding corners gives approximately .199–.243. Clarify the exact inputs or test. The authors report a map correlation of .99 after adding motion to the model. We did not independently verify those maps.

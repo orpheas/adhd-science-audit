@@ -50,7 +50,7 @@ with sync_playwright() as pw:
         ('history','20728873','context','No Figure 2 conn'),
         ('history','23382713','verify','One classifier r'),
         ('history','24565362','verify','Subgroup counts '),
-        ('history','22153589','match','All 551 particip'),
+        ('history','22153589','risk','Figure 5 lists 187'),
         ('history','26109476','verify','Head motion give'),
         ('history','23696790','risk','Only one of thre'),
         ('history','24586543','verify','The right ventra'),
@@ -162,6 +162,7 @@ with sync_playwright() as pw:
     page.fill('#query','18219621')
     page.locator('main summary').click()
     assert '0.143' in page.inner_text('main .impact')
+    assert page.locator('main a[href*="IMAGING_RECHECK.md"]').count()==1
     assert page.locator('main a[href*="PMC6870909"]').count() >= 1
     page.fill('#query','17185283')
     page.locator('main summary').click()
